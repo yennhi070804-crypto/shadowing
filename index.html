@@ -73,12 +73,10 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .chk label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
 /* Thư viện */
 .in{max-width:1080px;margin-inline:auto;padding-inline:16px}
-.hero{background:var(--head);padding-block:clamp(24px,4vw,44px)}
-.hero .in{display:grid;gap:14px 40px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,64px);line-height:1}.hero #stat{margin-top:8px;font-size:17px}
-.hero svg.art{width:100%;height:auto;max-height:230px;stroke:none}
-@media(min-width:760px){.hero .in{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}.hero .add{grid-column:1/-1}}
-@media(max-width:759px){.hero svg.art{max-height:150px}}
+.hero{background:var(--head);padding-block:clamp(16px,3vw,32px) clamp(24px,4vw,44px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) clamp(140px,36vw,380px);gap:0 12px;align-items:center}
+.hero h1{font-size:clamp(29px,8vw,76px);line-height:1}.hero #stat{margin-top:10px;font-size:17px}
+.hero svg.art{display:block;width:100%;height:auto;stroke:none;align-self:end}.hero .add{grid-column:1/-1;position:relative}
 .low{padding-block:28px 48px;display:grid;gap:20px}#home .link input{background:var(--card);border-color:var(--ink)}#home .link .fill{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .link{display:flex;flex-wrap:wrap;gap:10px}.link input{flex:1 1 260px;min-height:54px}.link button{min-height:54px}
 #panel{display:grid;gap:14px;margin-top:14px}#panel ol{list-style:decimal;padding-left:22px;display:grid;gap:8px;align-content:start}#panel li{display:list-item}
@@ -110,7 +108,24 @@ form.g{display:grid;gap:12px}
   <div class="tabs"><button data-tab="shadow">Shadowing</button><button data-tab="dict">Chép chính tả</button><button data-tab="listen">Nghe</button></div></header>
 <main>
 <div id="home"><section class="hero"><div class="in">
-  <div><h1>Shadowing</h1><p id="stat"></p></div><svg class="art" viewBox="0 0 440 230" aria-hidden="true"><path d="M150 62h230a34 34 0 0134 34v66a34 34 0 01-34 34h-8l6 30-44-30H150a34 34 0 01-34-34V96a34 34 0 0134-34z" fill="#ffd93b"/><path d="M60 14h232a34 34 0 0134 34v70a34 34 0 01-34 34H106l-46 34 8-34h-8a34 34 0 01-34-34V48a34 34 0 0134-34z" fill="#fff"/><g fill="#e8285a"><rect x="58" y="74.0" width="10" height="18" rx="5"/><rect x="78" y="63.0" width="10" height="40" rx="5"/><rect x="98" y="48.0" width="10" height="70" rx="5"/><rect x="118" y="66.0" width="10" height="34" rx="5"/><rect x="138" y="40.0" width="10" height="86" rx="5"/><rect x="158" y="56.0" width="10" height="54" rx="5"/><rect x="178" y="70.0" width="10" height="26" rx="5"/><rect x="198" y="52.0" width="10" height="62" rx="5"/><rect x="218" y="37.0" width="10" height="92" rx="5"/><rect x="238" y="61.0" width="10" height="44" rx="5"/><rect x="258" y="73.0" width="10" height="20" rx="5"/><rect x="278" y="58.0" width="10" height="50" rx="5"/></g><g fill="#3b0a24"><rect x="340" y="106.0" width="9" height="46" rx="4.5"/><rect x="358" y="93.0" width="9" height="72" rx="4.5"/><rect x="376" y="114.0" width="9" height="30" rx="4.5"/></g><circle cx="398" cy="34" r="16" fill="#5bb8ff"/><circle cx="360" cy="22" r="7" fill="#e8285a"/></svg>
+  <div><h1>Shadowing</h1><p id="stat"></p></div><svg class="art" viewBox="20 14 390 286" aria-hidden="true">
+<path d="M70 300C70 248 104 226 142 220L142 206C96 200 78 160 80 118C82 62 120 30 170 30C220 30 258 62 260 118C262 160 244 200 198 206L198 220C236 226 270 248 270 300Z" fill="#ff86b3" transform="translate(-34 6)"/>
+<path d="M80 118C82 62 120 28 170 28C220 28 258 62 260 118C262 158 262 196 250 222C226 232 114 232 90 222C78 196 78 158 80 118Z" fill="#3b0a24"/>
+<path d="M66 300C68 250 104 230 142 224H198C236 230 272 250 274 300Z" fill="#ffd93b"/>
+<path d="M66 300C68 262 88 244 112 234C104 256 102 278 102 300Z" fill="#f2bd1d"/>
+<path d="M146 188H194V222C194 246 146 246 146 222Z" fill="#f3aa8c"/>
+<path d="M136 226C146 256 194 256 204 226L212 230C202 268 138 268 128 230Z" fill="#fff3c4"/>
+<path d="M112 118C112 82 136 66 170 66C204 66 228 82 228 118C228 168 204 204 170 204C136 204 112 168 112 118Z" fill="#ffd3bd"/>
+<path d="M108 126C104 84 128 56 172 56C214 56 234 86 232 126C222 112 214 98 208 84C184 104 140 108 122 104C116 110 112 118 108 126Z" fill="#3b0a24"/>
+<path d="M124 62C138 44 160 40 180 42" fill="none" stroke="#7a2a50" stroke-width="7"/>
+<g fill="none" stroke="#3b0a24" stroke-width="5"><path d="M133 137q9-10 18 0"/><path d="M189 137q9-10 18 0"/></g>
+<g fill="#ff9db0"><ellipse cx="131" cy="158" rx="11" ry="7"/><ellipse cx="209" cy="158" rx="11" ry="7"/></g>
+<path d="M152 164H190C190 184 181 192 171 192C161 192 152 184 152 164Z" fill="#8c1238"/><path d="M160 186C164 179 178 179 182 186C179 190 175 192 171 192C167 192 163 190 160 186Z" fill="#ff6f8d"/><path d="M155 164H187V168Q171 172 155 168Z" fill="#fff"/>
+<path d="M84 128C78 58 118 20 170 20C222 20 262 58 256 128" fill="none" stroke="#e8285a" stroke-width="12"/>
+<rect x="68" y="108" width="34" height="58" rx="17" fill="#e8285a"/><rect x="238" y="108" width="34" height="58" rx="17" fill="#e8285a"/><rect x="68" y="108" width="13" height="58" rx="6.5" fill="#b81545"/><rect x="246" y="118" width="7" height="24" rx="3.5" fill="#ff7d9c"/>
+<path d="M258 160C258 190 232 200 206 194" fill="none" stroke="#b81545" stroke-width="6"/><rect x="194" y="185" width="22" height="15" rx="7.5" fill="#b81545"/>
+<g fill="#fff"><rect x="296" y="139.0" width="9" height="22" rx="4.5"/><rect x="313" y="126.0" width="9" height="48" rx="4.5"/><rect x="330" y="107.0" width="9" height="86" rx="4.5"/><rect x="347" y="121.0" width="9" height="58" rx="4.5"/><rect x="364" y="98.0" width="9" height="104" rx="4.5"/><rect x="381" y="130.0" width="9" height="40" rx="4.5"/><rect x="398" y="141.0" width="9" height="18" rx="4.5"/></g>
+</svg>
   <div class="add"><form class="link" id="yl"><input type="text" id="yu" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây"><button class="fill">Thêm video</button></form>
   <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p></div>
   <div id="panel" class="card" hidden>
