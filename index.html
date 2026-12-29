@@ -83,7 +83,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 #panel{display:grid;gap:14px;margin-top:14px}#panel ol{list-style:decimal;padding-left:22px}#panel li{display:list-item}
 #top,#go{display:flex;align-items:center;justify-content:space-between;gap:10px}#where{color:var(--dim)}
 .q{border-color:transparent;color:var(--dim);padding-inline:12px}.q:hover{color:var(--ink);border-color:transparent;background:var(--side)}#talk .row button:not(.q):not(.fill){background:var(--card)}
-.eyes{justify-content:center;gap:2px;margin-top:18px}.eyes .q{font-size:15px}.eyes [aria-pressed=false]{text-decoration:line-through;opacity:.7}.eyes [aria-pressed=true]{color:var(--ink)}#tr{color:var(--pink)}
+.eyes{justify-content:center;gap:2px;margin-top:18px}.eyes .q{font-size:15px}.eyes [aria-pressed=false]{text-decoration:line-through;opacity:.7}.eyes [aria-pressed=true]{color:var(--ink)}#tr,#long,#undo{color:var(--pink)}
 #mid,#talk{width:100%;max-width:820px;margin-inline:auto;text-align:center}
 #talk{display:grid;gap:12px;justify-items:center;background:var(--talk);border-radius:24px;padding:28px 20px}#recT{margin-top:6px}#talk>.row{justify-content:center}
 #recT{color:var(--dim);font-weight:500}#df{width:100%;text-align:left}
@@ -129,10 +129,10 @@ form.g{display:grid;gap:12px}
 <div id="tv">
   <div id="vid" hidden><div id="ytp"></div></div>
   <section id="work">
-    <div id="top"><p id="where"></p><div class="row"><button class="q" id="edit" hidden>Chỉnh câu</button><button class="q" id="set">Cài đặt</button></div></div>
+    <div id="top"><p id="where"></p><div class="row"><button class="q" id="undo" hidden>Hoàn tác</button><button class="q" id="edit" hidden>Chỉnh câu</button><button class="q" id="set">Cài đặt</button></div></div>
     <div id="mid">
       <div id="sent" lang="en"></div><p id="vi"></p><p id="tip"></p>
-      <div class="row eyes"><button class="q sh" data-eye="hideT">Câu</button><button class="q" data-eye="ipa">Phiên âm</button><button class="q" data-eye="showV">Nghĩa</button><button class="q" id="tr" hidden>Dịch cả bài</button></div>
+      <div class="row eyes"><button class="q sh" data-eye="hideT">Câu</button><button class="q" data-eye="ipa">Phiên âm</button><button class="q" data-eye="showV">Nghĩa</button><button class="q" id="tr" hidden>Dịch cả bài</button><button class="q" id="long" hidden>Tách câu dài này</button></div>
     </div>
     <div id="talk">
       <button id="rec" class="sh" aria-labelledby="recT"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
@@ -160,7 +160,7 @@ form.g{display:grid;gap:12px}
       <div class="row" id="nud"><button id="n0">Ngắt sớm hơn</button><button id="n1">Ngắt muộn hơn</button></div>
       <form id="ef" class="g"><label>Câu tiếng Anh<textarea id="ee" rows="2" lang="en"></textarea></label><label>Nghĩa tiếng Việt<input type="text" id="ev"></label>
       <div class="two" id="et"><label>Bắt đầu (giây)<input type="number" id="ea" step="any" min="0"></label><label>Kết thúc (giây)<input type="number" id="eb" step="any" min="0"></label></div>
-      <p id="efm" role="status"></p><div class="row"><button class="fill">Lưu</button><button type="button" id="em">Gộp câu sau</button><button type="button" id="ex">Xóa câu</button></div></form></dialog>
+      <p id="efm" role="status"></p><div class="row"><button class="fill">Lưu</button><button type="button" id="em">Gộp câu sau</button><button type="button" id="es">Tách thành từng câu</button><button type="button" id="ec">Tách tại con trỏ</button><button type="button" id="ex">Xóa câu</button></div></form></dialog>
   </section>
   <section id="side"><div class="sp"><b id="pg"></b><span id="acc" style="color:var(--dim)"></span></div><div class="bar"><i id="pb"></i></div><ol id="list"></ol></section>
 </div>
@@ -225,7 +225,7 @@ function hi(n){
  h.style.cssText=`opacity:1;width:${e.offsetWidth}px;height:${e.offsetHeight}px;transform:translate(${e.offsetLeft}px,${e.offsetTop}px)`}
 // Từ đang đọc ở giây t của video, ước theo độ dài từ và chỗ ngắt hơi
 function track(t){
- const c=cur();if(!c[0])return;const a=c[3]+.1,b=endOf(S.i),ws=words(),w=ws.map(x=>norm(x).length+1.5+(/[.!?…]["”’)]*$/.test(x)?5:/[,;:]$/.test(x)?3:0));
+ const c=cur();if(!c[0])return;const a=c[3]+.1,b=endOf(S.i),ws=words(),w=wt(ws);
  w[w.length-1]=norm(ws[ws.length-1]).length+1.5;
  let p=(t-a)/Math.max(.2,b-a)*w.reduce((x,y)=>x+y,0),i=0;while(i<w.length-1&&p>=w[i])p-=w[i++];hi(i)}
 function stats(){
@@ -383,7 +383,27 @@ $('ycut').onclick=()=>{addV(Array.from({length:60},(_,i)=>['','','',i*5,i*5+5]),
 $('yno').onclick=()=>{$('panel').hidden=true};
 $('yf').onchange=async e=>{const f=e.target.files[0];if(f)$('yx').value=await f.text()};
 // Chỉnh câu
-function editor(){const o=S.own.includes(les()),c=cur();$('edit').hidden=$('em').hidden=!o;if(!o)return;$('ee').value=plain(c[0]);$('ev').value=c[1]||'';$('et').hidden=!les().v;$('ea').value=c[3]??'';$('eb').value=c[4]??'';$('em').disabled=S.i>=les().s.length-1;$('ex').disabled=les().s.length<2}
+function editor(){const o=S.own.includes(les()),c=cur(),many=pieces(plain(c[0])).length>1||!!c[5];$('es').disabled=!many;$('long').hidden=!(o&&many&&words().length>24);$('undo').hidden=!undo.length||JSON.parse(undo[undo.length-1])[0]!==les().id;$('edit').hidden=$('em').hidden=!o;if(!o)return;$('ee').value=plain(c[0]);$('ev').value=c[1]||'';$('et').hidden=!les().v;$('ea').value=c[3]??'';$('eb').value=c[4]??'';$('em').disabled=S.i>=les().s.length-1;$('ex').disabled=les().s.length<2}
+const wt=ws=>ws.map(x=>norm(x).length+1.5+(/[.!?…]["”’)]*$/.test(x)?5:/[,;:]$/.test(x)?3:0));
+// Các câu nằm trong một câu dài
+const pieces=t=>{const o=[];let g=[];const ws=t.split(' ');ws.forEach((w,i)=>{if(!g.length&&/[.!?…]$/.test(w)&&o.length&&o[o.length-1].split(' ').length<=3)return void(o[o.length-1]+=' '+w);g.push(w);const left=ws.length-1-i;if(/[.!?…]["”’)]*$/.test(w)&&g.length>=2||/[,;:]$/.test(w)&&g.length>=12&&left>=3){o.push(g.join(' '));g=[]}});if(g.length)o.push(g.join(' '));return o};
+// Chia giờ theo độ dài từng phần
+function timed(ps,c){const w=ps.map(p=>wt(p.split(' ')).reduce((x,y)=>x+y,0)),sum=w.reduce((x,y)=>x+y,0);let p=0;
+ return ps.map((x,i)=>{const o=[x.replace(/([,;:]) /g,'$1 / '),'',''];if(les().v){const at=v=>c[3]+(c[4]-c[3])*v/sum;o[3]=+Math.max(0,at(p)-(i?.1:0)).toFixed(2);p+=w[i];o[4]=+(i<ps.length-1?at(p):c[4]).toFixed(2)}return o})}
+const undo=[];
+const snap=()=>{const l=les(),pick=o=>Object.fromEntries(Object.entries(o).filter(([k])=>k.startsWith(l.id+':')));undo.push(JSON.stringify([l.id,S.i,l.s,pick(S.best),pick(S.self)]));if(undo.length>30)undo.shift()};
+function doUndo(){if(!idle()||!undo.length)return;const[id,i,x,b,f]=JSON.parse(undo[undo.length-1]);if(id!==les().id)return;undo.pop();les().s=x;
+ for(const[o,v]of[[S.best,b],[S.self,f]]){for(const k in o)if(k.startsWith(id+':'))delete o[k];Object.assign(o,v)}shut();go(i);say('Đã hoàn tác.')}
+function splitTo(ps){const l=les(),k=S.i,n=ps.length-1;if(n<1||!idle())return;snap();
+ for(const o of[S.best,S.self]){delete o[key(k)];for(let i=l.s.length-1;i>k;i--)if(o[key(i)]!=null){o[key(i+n)]=o[key(i)];delete o[key(i)]}}
+ l.s.splice(k,1,...ps);delete l.cut;shut();go(k);say('Đã tách thành '+ps.length+' câu.')}
+// Câu gộp từ bản này trở đi nhớ các câu gốc, nên tách ra lấy lại đúng giờ cũ
+function splitAll(){const c=cur(),q=c[5];
+ if(q&&q.map(x=>x[0]).join(' ').trim()===c[0]){const ps=q.map(x=>x.slice());if(les().v){ps[0][3]=c[3];const z=ps[ps.length-1];if(c[4]>z[3]+.3)z[4]=c[4]}return splitTo(ps)}
+ splitTo(timed(pieces(plain(c[0])),c))}
+$('es').onclick=$('long').onclick=splitAll;$('undo').onclick=doUndo;
+$('ec').onclick=()=>{const v=$('ee').value,k=$('ee').selectionStart,at=v.lastIndexOf(' ',k),i=k>0&&/\s/.test(v[k-1])?k:at,ps=[v.slice(0,i),v.slice(i)].map(x=>x.replace(/\s+/g,' ').trim());
+ if(i<1||!ps[0]||!ps[1])return void($('efm').textContent='Bấm vào trước chữ bắt đầu câu mới trong ô “Câu tiếng Anh”, rồi bấm lại nút này.');splitTo(timed(ps,cur()))};
 const cutAt=k=>{const l=les();l.s.splice(k,1);delete l.cut;for(const o of[S.best,S.self]){delete o[key(k)];for(let i=k+1;i<=l.s.length;i++)if(o[key(i)]!=null){o[key(i-1)]=o[key(i)];delete o[key(i)]}}};
 const idle=()=>busy!=='rec'&&busy!=='wait';
 $('ef').onsubmit=e=>{e.preventDefault();if(!idle())return;const c=cur(),a=+$('ea').value,b=+$('eb').value;if(les().v&&!(b>a))return void($('efm').textContent='Giây kết thúc phải lớn hơn giây bắt đầu.');
@@ -391,8 +411,8 @@ $('ef').onsubmit=e=>{e.preventDefault();if(!idle())return;const c=cur(),a=+$('ea
  c[0]=t.replace(/([,;:]) /g,'$1 / ');c[1]=$('ev').value.trim();if(les().v){c[3]=a;c[4]=b}shut();go(S.i);say('Đã lưu câu.')};
 $('n0').onclick=()=>nudge(-.2);$('n1').onclick=()=>nudge(.2);
 function nudge(d){if(!idle())return;const c=cur(),n=les().s[S.i+1],e=endOf(S.i),x=+Math.max(c[3]+.4,e+d).toFixed(2);if(n&&n[3]<e+.5)n[3]=+(x-.1).toFixed(2);c[4]=x;save();hush();busy=null;editor();play();say('Câu này giờ ngắt ở giây '+x.toLocaleString('vi')+'.')}
-$('em').onclick=()=>{const c=cur(),n=les().s[S.i+1];if(!n||!idle())return;c[0]=(c[0]+' '+n[0]).trim();c[1]=[c[1],n[1]].filter(Boolean).join(' ');if(les().v)c[4]=n[4];delete S.best[key(S.i)];delete S.self[key(S.i)];cutAt(S.i+1);shut();go(S.i)};
-$('ex').onclick=()=>{if(les().s.length<2||!idle())return;cutAt(S.i);shut();go(Math.min(S.i,les().s.length-1))};
+$('em').onclick=()=>{const c=cur(),n=les().s[S.i+1];if(!n||!idle())return;snap();c[5]=[...(c[5]||[c.slice(0,5)]),...(n[5]||[n.slice(0,5)])];c[0]=(c[0]+' '+n[0]).trim();c[1]=[c[1],n[1]].filter(Boolean).join(' ');if(les().v)c[4]=n[4];delete S.best[key(S.i)];delete S.self[key(S.i)];cutAt(S.i+1);shut();go(S.i);say('Đã gộp. Bấm “Hoàn tác” nếu gộp nhầm.')};
+$('ex').onclick=()=>{if(les().s.length<2||!idle())return;snap();cutAt(S.i);shut();go(Math.min(S.i,les().s.length-1))};
 
 // Thu âm
 let R=null;
