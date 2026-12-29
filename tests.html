@@ -8,18 +8,18 @@
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button" style="margin-left:auto"></button></nav>
-<header class="top" id="top"><div class="in"><h1 id="h"></h1><p id="d"></p><div id="art"></div></div></header>
-<main class="in"><ul id="items"></ul>
-<section class="own"><div><h2>Có đề riêng?</h2><p class="dim" id="od"></p></div><a class="btn" href="mine.html">Chọn file</a></section>
+<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button"></button></nav>
+<main class="in page">
+<h1 id="h"></h1>
+<ul id="items" class="rows"></ul>
+<ul class="rows" style="border-top:0"><li><a class="test" href="mine.html"><span><b>Đề của bạn</b><small id="od"></small></span><span>Chọn file</span></a></li></ul>
 <footer>Đề trên trang là đề tự soạn, không phải đề thi thật. Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Kết quả chỉ lưu trong trình duyệt này.</footer>
 </main>
-<template id="a1"><svg viewBox="0 0 290 230" aria-hidden="true"><path d="M52 176V140C52 78 94 34 150 34S248 78 248 140V176" fill="none" stroke="#3b0a24" stroke-width="20" stroke-linecap="round"/><path d="M70 100C82 70 112 52 146 52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/><rect x="24" y="126" width="62" height="100" rx="30" fill="#e8285a"/><rect x="24" y="126" width="24" height="100" rx="12" fill="#b81545"/><rect x="214" y="126" width="62" height="100" rx="30" fill="#e8285a"/><rect x="252" y="126" width="24" height="100" rx="12" fill="#b81545"/><g fill="#fff"><rect x="106" y="156" width="11" height="34" rx="5.5"/><rect x="125" y="138" width="11" height="70" rx="5.5"/><rect x="144" y="120" width="11" height="106" rx="5.5"/><rect x="163" y="144" width="11" height="58" rx="5.5"/><rect x="182" y="158" width="11" height="30" rx="5.5"/></g></svg></template><template id="a2"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M160 66C128 42 74 36 22 46V196C74 186 128 192 160 212C192 192 246 186 298 196V46C246 36 192 42 160 66Z" fill="#1d5fa8"/><path d="M160 54C132 32 86 26 36 34V180C86 172 132 178 160 198Z" fill="#fff"/><path d="M160 54C188 32 234 26 284 34V180C234 172 188 178 160 198Z" fill="#eaf5ff"/><g fill="none" stroke="#9cc3e6" stroke-width="6" stroke-linecap="round"><path d="M56 62C84 58 112 62 136 74M56 86C84 82 112 86 136 98M56 134C84 130 112 134 136 146M184 74C208 62 236 58 264 62M184 122C208 110 236 106 264 110M184 146C208 134 236 130 264 134"/></g><path d="M56 110C84 106 104 109 120 116" fill="none" stroke="#ffd93b" stroke-width="14" stroke-linecap="round"/><path d="M184 98C204 88 222 85 240 85" fill="none" stroke="#ff8fbb" stroke-width="14" stroke-linecap="round"/><path d="M232 20H258V84L245 72L232 84Z" fill="#e8285a"/></svg></template>
 <script src="site.js"></script>
 <script>
 {const $=i=>document.getElementById(i),r=new URLSearchParams(location.search).get('s')==='reading',R=store();
- document.title=$('h').textContent=r?'Reading':'Listening';$(r?'nr':'nl').setAttribute('aria-current','page');$('top').style.background=r?'#b9defc':'#ffd93b';$('art').append($(r?'a2':'a1').content);
- $('d').textContent=r?'Đọc, trả lời, rồi xem dẫn chứng trong bài.':'Nghe, trả lời, rồi xem lời thoại.';$('od').textContent=r?'Làm bài đọc từ file PDF trên máy.':'Làm đề nghe từ file PDF và MP3 trên máy.';
+ document.title=$('h').textContent=r?'Reading':'Listening';$(r?'nr':'nl').setAttribute('aria-current','page');
+ $('od').textContent=r?'Làm bài đọc từ file PDF trên máy.':'Làm đề nghe từ file PDF và MP3 trên máy.';
  load(r?'reading':'listening').then(d=>{$('items').innerHTML=d.map(x=>{const s=R[x.id],n=count(x),b=s?.best!=null;
   return`<li><a class="test" href="practice.html?id=${x.id}"><span><b lang="en">${esc(x.t)}</b><small>${esc((x.part?x.part+'. ':'')+x.kind)}. ${esc(x.lv)}, ${n} câu</small></span><span class="${b?'got':''}">${b?s.best+'/'+n:s?.mode?'Đang làm':'Làm bài'}</span></a></li>`}).join('')},()=>{$('items').innerHTML='<li style="padding:20px 4px">Không tải được danh sách bài. Kiểm tra mạng rồi mở lại trang.</li>'})}
 </script>

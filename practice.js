@@ -39,13 +39,13 @@ const word=s=>esc(s).replace(/[A-Za-z][A-Za-z’'-]*(?![^&;]*;)/g,'<w>$&</w>');
 // Bài đọc hoặc lời thoại; k là dẫn chứng cần tô
 function text(k){
  const body=s=>{const i=k?s.indexOf(k):-1;return i<0?word(s):word(s.slice(0,i))+'<mark>'+word(k)+'</mark>'+word(s.slice(i+k.length))};
- if(!LI)$('text').innerHTML=`<h2 class="h">${esc(X.t)}</h2>`+X.paras.map(p=>`<p>${p[0]?`<span class="L">${p[0]}</span>`:''}${body(p[1])}</p>`).join('');
+ if(!LI)$('text').innerHTML=X.paras.map(p=>`<p>${p[0]?`<span class="L">${p[0]}</span>`:''}${body(p[1])}</p>`).join('');
  else if(R.done){let who='';$('text').innerHTML=`<h2 class="h" lang="vi">Lời thoại</h2><ol>`+X.lines.map((l,i)=>{const h=l[0]!==who?`<b>${esc(l[0])}</b><br>`:'';who=l[0];
   return`<li data-i="${i}"><button type="button" aria-label="Nghe câu ${i+1}">▶</button><span>${h}${body(l[1])}</span></li>`}).join('')+'</ol>'}}
 
 function questions(){
  const D=!!R.done,ok=Q.filter(right).length;let h='';
- if(D)h+=`<div id="score"><p><b>${ok}/${Q.length}</b></p><p>${ok===Q.length?'Đúng hết.':'Xem lại các câu sai bên dưới, bấm “Xem trong bài” để thấy dẫn chứng.'}</p><div class="row">${LI?`<a class="btn fill" href="shadowing.html#lesson=${id}">Luyện shadowing bài này</a>`:''}<button type="button" id="again">Làm lại</button><a class="btn" href="tests.html?s=${LI?'listening':'reading'}">Chọn bài khác</a></div></div>`;
+ if(D)h+=`<div id="score"><p><b>${ok}/${Q.length}</b></p><p>${ok===Q.length?'Đúng hết.':`Xem lại các câu sai bên dưới, bấm “${LI?'Nghe lại chỗ này':'Xem trong bài'}” để thấy dẫn chứng.`}</p><div class="row">${LI?`<a class="btn fill" href="shadowing.html#lesson=${id}">Luyện shadowing bài này</a>`:''}<button type="button" id="again">Làm lại</button><a class="btn" href="tests.html?s=${LI?'listening':'reading'}">Chọn bài khác</a></div></div>`;
  let n=0;for(const g of X.groups){
   h+=`<section class="grp"><h2>${esc(g.title)}</h2><p>${esc(g.how)}</p>`;
   if(g.type==='match')h+=`<ol class="heads" lang="en">${g.o.map((o,i)=>`<li><b>${ROMAN[i]}</b><span>${esc(o)}</span></li>`).join('')}</ol>`;
