@@ -97,6 +97,7 @@ dialog::backdrop{background:#0009}dialog .sp{align-items:center;margin-bottom:14
 #chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#chips span{border:1.5px solid var(--line);border-radius:12px;padding:8px 14px;letter-spacing:.12em;color:var(--dim)}
 #chips span{background:var(--card)}#chips .k{letter-spacing:0;color:var(--ok);border-color:var(--ok);background:var(--okbg);font-weight:700}
 .g{display:grid;gap:12px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 32px}.steps p{margin:4px 0 12px;color:var(--dim)}
+#kSay{color:var(--dim)}#kSay.warn{color:var(--pink);font-weight:700}
 .btn{display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;font-weight:700}#bm{cursor:grab}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
 form.g{display:grid;gap:12px}
@@ -111,13 +112,20 @@ form.g{display:grid;gap:12px}
 <div id="home"><section class="hero"><div class="in">
   <div><h1>Shadowing</h1><p id="stat"></p></div><svg class="art" viewBox="0 0 440 230" aria-hidden="true"><path d="M150 62h230a34 34 0 0134 34v66a34 34 0 01-34 34h-8l6 30-44-30H150a34 34 0 01-34-34V96a34 34 0 0134-34z" fill="#ffd93b"/><path d="M60 14h232a34 34 0 0134 34v70a34 34 0 01-34 34H106l-46 34 8-34h-8a34 34 0 01-34-34V48a34 34 0 0134-34z" fill="#fff"/><g fill="#e8285a"><rect x="58" y="74.0" width="10" height="18" rx="5"/><rect x="78" y="63.0" width="10" height="40" rx="5"/><rect x="98" y="48.0" width="10" height="70" rx="5"/><rect x="118" y="66.0" width="10" height="34" rx="5"/><rect x="138" y="40.0" width="10" height="86" rx="5"/><rect x="158" y="56.0" width="10" height="54" rx="5"/><rect x="178" y="70.0" width="10" height="26" rx="5"/><rect x="198" y="52.0" width="10" height="62" rx="5"/><rect x="218" y="37.0" width="10" height="92" rx="5"/><rect x="238" y="61.0" width="10" height="44" rx="5"/><rect x="258" y="73.0" width="10" height="20" rx="5"/><rect x="278" y="58.0" width="10" height="50" rx="5"/></g><g fill="#3b0a24"><rect x="340" y="106.0" width="9" height="46" rx="4.5"/><rect x="358" y="93.0" width="9" height="72" rx="4.5"/><rect x="376" y="114.0" width="9" height="30" rx="4.5"/></g><circle cx="398" cy="34" r="16" fill="#5bb8ff"/><circle cx="360" cy="22" r="7" fill="#e8285a"/></svg>
   <div class="add"><form class="link" id="yl"><input type="text" id="yu" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây"><button class="fill">Thêm video</button></form>
-  <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p><button class="q" id="inst" type="button" style="color:var(--ink);text-decoration:underline">Cài nút lấy lời thoại</button></div>
+  <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p><button class="q" id="inst" type="button" style="color:var(--ink);text-decoration:underline">Mã lấy lời thoại</button></div>
   <div id="panel" class="card" hidden>
-    <div class="sp" style="align-items:center"><h2>Lấy lời thoại tự động</h2><button class="sq q" id="yno" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="sp" style="align-items:center"><h2>Chỉ cần dán link</h2><button class="sq q" id="yno" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p id="kSay"></p>
+    <div class="steps" id="kBox">
+      <div><b>1. Lấy mã miễn phí</b><p>Bấm nút dưới, đăng nhập bằng Google rồi sao chép mã. Mỗi ngày lấy được 10 video.</p><a class="btn" target="_blank" rel="noopener" href="https://youtube-transcript.ai/get-api-key">Lấy mã miễn phí</a></div>
+      <form id="kf"><b>2. Dán mã vào đây</b><p>Mã chỉ lưu trong trình duyệt này và chỉ gửi tới youtube-transcript.ai khi lấy lời thoại.</p><div class="link"><input type="text" id="kin" aria-label="Mã lấy lời thoại" autocomplete="off" spellcheck="false" placeholder="Dán mã"><button class="fill">Lưu</button></div></form>
+    </div>
+    <details><summary>Cách không cần mã: nút trên thanh dấu trang</summary>
     <div class="steps">
       <div><b>Cài nút, chỉ làm một lần</b><p>Kéo nút hồng này lên thanh dấu trang của Chrome. Chưa thấy thanh đó thì bấm Cmd + Shift + B (Windows: Ctrl + Shift + B).</p><a id="bm" class="btn fill" href="#">Lấy lời thoại</a><p id="bmMsg" role="status"></p></div>
       <div><b>Mỗi khi muốn học một video</b><p>Mở video trên YouTube, đợi trang tải xong, rồi bấm “Lấy lời thoại” trên thanh dấu trang. Bài luyện sẽ tự được tạo.</p><a id="ytgo" class="btn" target="_blank" rel="noopener" hidden>Mở video này trên YouTube</a></div>
     </div>
+    </details>
     <details id="hand"><summary>Hoặc dán tay, chọn file phụ đề</summary><div class="g">
     <ol><li>Mở video trên YouTube bằng máy tính, bấm “…thêm” ở phần mô tả rồi chọn “Hiện bản chép lời”.</li><li>Bôi đen cả bản chép lời, gồm cả mốc thời gian, rồi sao chép.</li><li>Dán vào ô dưới. Trang tự ghép thành từng câu và canh giờ.</li></ol>
     <label>Lời thoại có mốc thời gian<textarea id="yx" rows="8" lang="en" placeholder="0:00&#10;Hi everyone, welcome back.&#10;0:03&#10;Today we're talking about sleep."></textarea></label>
@@ -178,7 +186,7 @@ form.g{display:grid;gap:12px}
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),wait=ms=>new Promise(r=>setTimeout(r,ms));
 const NONE={id:'',t:'',l:'',s:[['','','']]}; // khi chưa có bài nào
-let S={les:'',i:0,mode:'echo',rate:1,mic:'',reps:'1',voice:'',cap:/Android/i.test(navigator.userAgent)?'asr':'both',hideT:false,showV:true,ipa:true,auto:false,dark:false,tab:'shadow',view:'home',best:{},self:{},log:{},own:[],nt:'',nx:''};
+let S={les:'',i:0,mode:'echo',rate:1,mic:'',reps:'1',voice:'',cap:/Android/i.test(navigator.userAgent)?'asr':'both',hideT:false,showV:true,ipa:true,auto:false,dark:false,tab:'shadow',view:'home',best:{},self:{},log:{},own:[],nt:'',nx:'',key:''};
 try{S={...S,...JSON.parse(localStorage.getItem('shadowing')||'{}')}}catch{}
 S.rate=[.5,.75,1,1.25,1.5].reduce((a,b)=>Math.abs(b-S.rate)<Math.abs(a-S.rate)?b:a);
 const theme=()=>{document.documentElement.dataset.theme=S.dark?'dark':'light'};theme();
@@ -389,8 +397,26 @@ function split(cs){
  W.forEach((x,i)=>{g.push(x);const n=g.length,gap=W[i+1]&&W[i+1].a-x.b>1.2;
   if(punct?(stop(x.w)&&n>=3)||(x.z&&/[.!?…]$/.test(x.w))||gap||(n>=12&&/[,;:]$/.test(x.w))||(n>=16&&x.z)||n>=24:(x.z&&n>=7)||gap||n>=16)put()});put();return out}
 let pend='';
-$('yl').onsubmit=e=>{e.preventDefault();pend=ytid($('yu').value)||'';$('ylMsg').textContent=pend?'':'Link này không phải video YouTube. Ví dụ đúng: https://www.youtube.com/watch?v=… hoặc https://youtu.be/…';if(pend)ask();else $('panel').hidden=true};
-const ask=()=>{$('panel').hidden=false;$('hand').hidden=$('ytgo').hidden=!pend;if(pend)$('ytgo').href='https://www.youtube.com/watch?v='+pend;$('panel').scrollIntoView({block:'nearest'})};
+$('yl').onsubmit=e=>{e.preventDefault();pend=ytid($('yu').value)||'';$('ylMsg').textContent=pend?'':'Link này không phải video YouTube. Ví dụ đúng: https://www.youtube.com/watch?v=… hoặc https://youtu.be/…';if(!pend)$('panel').hidden=true;else if(S.key)grab($('ylMsg'));else ask()};
+const ask=(why='')=>{$('kSay').textContent=why||(S.key?'Đã lưu mã. Dán link rồi bấm “Thêm video” là có lời thoại. Muốn đổi mã thì dán mã mới.':'Nhập mã một lần, từ đó dán link là trang tự lấy lời thoại.');$('kSay').className=why?'warn':'';$('panel').hidden=false;$('hand').hidden=$('ytgo').hidden=!pend;if(pend)$('ytgo').href='https://www.youtube.com/watch?v='+pend;$('panel').scrollIntoView({block:'nearest'})};
+// Lấy lời thoại qua youtube-transcript.ai bằng mã riêng của người dùng
+let grabbing=false;
+async function grab(out){
+ if(grabbing)return;const id=pend,stop=m=>{out.textContent='';if(S.view!=='home'){view('home');draw()}pend=id;ask(m)};
+ grabbing=true;out.textContent='Đang lấy lời thoại…';
+ try{
+  const q=await fetch('https://youtube-transcript.ai/transcript/'+id+'.txt?lang=en',{headers:{Authorization:'Bearer '+S.key},signal:AbortSignal.timeout(45000)}),x=await q.text();
+  if(q.status===401||q.status===403)return stop('Mã không đúng hoặc đã hết hạn. Hãy dán lại mã.');
+  if(q.status===429)return stop('Đã dùng hết lượt miễn phí hôm nay, 7 giờ sáng mai sẽ có lại. Trong lúc chờ, dùng một trong hai cách bên dưới.');
+  const c=q.ok?split(cues(x)):[];
+  if(!c.length)return stop('Không lấy được lời thoại của video này. Có thể video không có phụ đề hoặc để riêng tư.');
+  if(busy==='rec'||busy==='wait')return;
+  const t=(x.match(/^# Transcript: (.+)$/m)||[])[1],g=(x.match(/^Language: ([\w-]+)/m)||[])[1]||'en';
+  pend=id;addV(c,t?{t:t.slice(0,80),auto:0}:{});out.textContent=out===$('msg')?out.textContent:'';
+  say(/^(a-)?en\b/.test(g)?'Đã tạo '+c.length+' câu. Giờ từng câu là ước lượng, câu nào lệch thì mở “Chỉnh câu”.':'Video này không có phụ đề tiếng Anh, lời thoại lấy về là tiếng '+esc(g)+'.')
+ }catch{stop('Không kết nối được tới nơi lấy lời thoại. Kiểm tra mạng rồi bấm “Thêm video” lại.')}
+ finally{grabbing=false}}
+$('kf').onsubmit=e=>{e.preventDefault();const k=$('kin').value.trim().replace(/^Bearer\s+/i,'');if(!/^[\x21-\x7e]{8,}$/.test(k))return void($('kSay').textContent='Mã chưa đúng. Hãy sao chép lại cả mã.');S.key=k;$('kin').value='';save();if(pend){$('panel').hidden=true;grab($('ylMsg'))}else ask()};
 // Bài cùng video mà chưa có lời thì được thay lời, không tạo bài trùng
 const addV=(s,x)=>{if(busy==='wait')return;let l=S.own.find(l=>l.v===pend&&l.s.every(c=>!c[0]));
  if(l){for(const o of[S.best,S.self])for(const k in o)if(k.startsWith(l.id+':'))delete o[k];l.s=s;delete l.cut;Object.assign(l,x)}
@@ -413,7 +439,7 @@ const GRAB=async function(SITE){
 $('bm').href='javascript:'+encodeURIComponent('void('+GRAB+')('+JSON.stringify(location.origin+location.pathname)+')');
 $('bm').onclick=e=>{e.preventDefault();$('bmMsg').textContent='Đừng bấm ở đây. Hãy giữ chuột và kéo nút lên thanh dấu trang.'};
 $('inst').onclick=()=>{pend=ytid($('yu').value)||'';ask()};
-$('getx').onclick=()=>{if(busy==='rec'||busy==='wait')return;pend=les().v;hush();busy=null;view('home');draw();ask()};
+$('getx').onclick=()=>{if(busy==='rec'||busy==='wait')return;pend=les().v;hush();busy=null;label();if(S.key)return grab($('msg'));view('home');draw();ask()};
 function takeImport(){
  if(!location.hash.startsWith('#import='))return;let d;try{d=JSON.parse(decodeURIComponent(location.hash.slice(8)))}catch{}
  history.replaceState(null,'',location.pathname);if(!d||!/^[\w-]{11}$/.test(d.v)||typeof d.x!=='string')return;
