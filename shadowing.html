@@ -72,7 +72,7 @@ body[data-tab=dict] .sh,body[data-tab=listen] .sh,body:not([data-tab=dict]) .di{
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500}
 .chk label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
 .nav{background:var(--head);display:flex;flex-wrap:wrap;gap:0 4px;padding:8px max(4px,calc((100vw - 1080px)/2 + 4px))}.nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none}.nav b{font-weight:800;font-size:18px}.nav a:hover,.nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
-@media(max-width:560px){.nav a{padding-inline:9px}}
+@media(max-width:560px){.nav a:nth-of-type(n+4){order:2}.nav a,.nav button{padding-inline:6px;font-size:14.5px}.nav a:first-of-type{font-size:16px}.nav,.nav .in{column-gap:2px}}
 /* Thư viện */
 .in{max-width:1080px;margin-inline:auto;padding-inline:16px}
 .hero{background:var(--head);padding-block:clamp(16px,3vw,32px) clamp(24px,4vw,44px)}
