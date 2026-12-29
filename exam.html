@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng thi</title>
+<link rel="stylesheet" href="exam.css">
+</head>
+<body>
+<header id="top"><a id="exit" href="mine.html">Thoát</a><b id="name"></b><button id="clock" type="button" hidden aria-label="Ẩn hoặc hiện đồng hồ"></button>
+ <div class="tools"><label id="volL" hidden>Âm lượng<input type="range" id="vol" min="0" max="1" step="0.05" value="1"></label><button id="size" type="button">Cỡ chữ</button><button id="orig" type="button" hidden>Xem file PDF</button><button id="give" type="button" class="go" hidden>Nộp bài</button></div></header>
+<section id="intro"><p id="load" role="status">Đang mở đề…</p></section>
+<div id="exam" hidden>
+ <div id="part"><div><b id="pn"></b><span id="pi"></span></div><div id="aud" hidden><button id="pp" type="button">Nghe</button><button id="bk" type="button">Lùi 5 giây</button><input type="range" id="seek" min="0" max="1" step="0.1" value="0" aria-label="Vị trí trong bài nghe"><span id="tm"></span><select id="rt" aria-label="Tốc độ"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option></select></div><span id="live" hidden></span></div>
+ <p id="warn" role="status"></p>
+ <div id="pane"><article id="left" lang="en" tabindex="0" aria-label="Bài đọc"></article><div id="bar" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Kéo để đổi độ rộng"></div><form id="right" autocomplete="off" aria-label="Câu hỏi"></form></div>
+ <button id="flip" type="button"></button>
+ <nav id="nav" aria-label="Các câu hỏi"><div id="nums"></div><button id="mark" type="button" aria-pressed="false">Đánh dấu</button><button id="prev" type="button" aria-label="Câu trước">←</button><button id="next" type="button" aria-label="Câu sau">→</button></nav>
+</div>
+<button id="hl" type="button" hidden>Tô sáng</button>
+<dialog id="dlg"><h2 id="dh"></h2><p id="dp"></p><div class="row" id="db"></div></dialog>
+<script type="module" src="exam.js"></script>
+</body>
+</html>
