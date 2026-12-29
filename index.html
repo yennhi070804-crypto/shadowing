@@ -57,7 +57,7 @@ li{display:flex;align-items:center}
 #sent button:focus-visible{outline:3px solid var(--pink)}
 #sent small{font-size:16px;font-weight:400;color:var(--dim);margin-top:4px;line-height:1.3}
 #hl{position:absolute;left:0;top:0;z-index:-1;border-radius:10px;background:#ffd93b;opacity:0}
-#sent button{transition:color .1s}#sent .on,#sent .on span,#sent .on small{color:#2a1a00}
+#sent .on,#sent .on span,#sent .on small{color:#2a1a00}
 #sent .miss span{color:var(--red);text-decoration:underline wavy 2px;text-underline-offset:5px}
 #sent .good span{color:var(--ok)}
 #sent.hide span{filter:blur(.28em);user-select:none}#sent.hide small{visibility:hidden}
@@ -83,7 +83,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
 form.g{display:grid;gap:12px}
 @media(max-width:600px){#spd{order:9}#ctl{padding:8px;gap:8px}.tabs button{padding-inline:11px;font-size:15px;white-space:nowrap}#work>.row button{padding-inline:10px;font-size:14px}#work>.card .row{gap:8px}}
-@media(prefers-reduced-motion:no-preference){#hl.go{transition:transform .14s ease-out,width .14s ease-out,height .14s ease-out}.bar i{transition:width .3s}}
+@media(prefers-reduced-motion:no-preference){#hl.go{transition:transform .07s ease-out,width .07s ease-out,height .07s ease-out}.bar i{transition:width .3s}}
 </style>
 </head>
 <body>
@@ -280,7 +280,7 @@ async function compare(model){if(busy==='rec'||busy==='wait')return;hush();busy=
 // Video YouTube
 let yt=null,ytP=null,ytId='',ytErr='';
 const clock=t=>{t=Math.floor(t||0);const h=Math.floor(t/3600),m=Math.floor(t/60)%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(t%60).padStart(2,'0')};
-const fail=()=>les().v?(ytErr||'Video chưa phát được. Kiểm tra mạng, tắt trình chặn quảng cáo rồi bấm “Nghe mẫu” lại.'):NOVOICE;
+const fail=()=>les().v?(ytErr||'Video chưa phát được. Kiểm tra mạng, tắt trình chặn quảng cáo rồi bấm “Nghe câu này” lại.'):NOVOICE;
 const ytSay=c=>c===101||c===150?'Chủ video không cho phát ngoài YouTube. Hãy chọn video khác.':c===100?'Video đã bị xóa hoặc để riêng tư.':c===153?'YouTube từ chối vì trang đang mở trực tiếp từ file. Hãy mở qua một địa chỉ web (xem file HUONG-DAN.txt).':'YouTube báo lỗi '+c+'. Kiểm tra lại link.';
 function player0(id){
  return ytP??=new Promise((ok,no)=>{
@@ -356,7 +356,7 @@ function split(cs){
   if(punct?(stop(x.w)&&n>=3)||(x.z&&/[.!?…]$/.test(x.w))||gap||(n>=12&&/[,;:]$/.test(x.w))||(n>=16&&x.z)||n>=24:(x.z&&n>=7)||gap||n>=16)put()});put();return out}
 let pend='';
 $('yl').onsubmit=e=>{e.preventDefault();pend=ytid($('yu').value)||'';$('ylMsg').textContent=pend?'':'Link này không phải video YouTube. Ví dụ đúng: https://www.youtube.com/watch?v=… hoặc https://youtu.be/…';$('panel').hidden=!pend;if(pend)$('yx').focus()};
-const addV=(s,x)=>{if(busy==='wait')return;const id='own'+Date.now();S.own.unshift({id,t:'Video YouTube',auto:1,l:'Của bạn',v:pend,s,...x});$('panel').hidden=true;$('yu').value=$('yx').value=$('yf').value=$('yMsg').textContent='';ytErr='';go(0,id);say('Đã tạo '+s.length+' câu. Bấm “Nghe mẫu” để bắt đầu.')};
+const addV=(s,x)=>{if(busy==='wait')return;const id='own'+Date.now();S.own.unshift({id,t:'Video YouTube',auto:1,l:'Của bạn',v:pend,s,...x});$('panel').hidden=true;$('yu').value=$('yx').value=$('yf').value=$('yMsg').textContent='';ytErr='';go(0,id);say('Đã tạo '+s.length+' câu. Bấm “Nghe câu này” để bắt đầu.')};
 $('ymake').onclick=()=>{const s=split(cues($('yx').value));if(!s.length)return void($('yMsg').textContent='Chưa thấy mốc thời gian nào. Lời thoại cần có dạng 0:03 trước mỗi dòng, hoặc là file .srt, .vtt.');addV(s)};
 $('ycut').onclick=()=>{addV(Array.from({length:60},(_,i)=>['','','',i*5,i*5+5]),{cut:1});say('Đã cắt mỗi 5 giây. Số đoạn sẽ khớp độ dài video sau lần phát đầu.')};
 $('yno').onclick=()=>{$('panel').hidden=true};
