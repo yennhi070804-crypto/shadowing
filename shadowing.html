@@ -108,7 +108,7 @@ form.g{display:grid;gap:12px}
 <header id="bar"><button class="sq" id="back" aria-label="Về danh sách bài"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg></button><h1 id="lt"></h1>
   <div class="tabs"><button data-tab="shadow">Shadowing</button><button data-tab="dict">Chép chính tả</button><button data-tab="listen">Nghe</button></div></header>
 <main>
-<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="./#listening">Listening</a><a href="./#reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="mine.html">Đề của bạn</a></nav><section class="hero"><div class="in">
+<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="mine.html">Đề của bạn</a></nav><section class="hero"><div class="in">
   <div><h1>Shadowing</h1><p id="stat"></p></div><svg class="art" viewBox="20 14 390 286" aria-hidden="true">
 <path d="M70 300C70 248 104 226 142 220L142 206C96 200 78 160 80 118C82 62 120 30 170 30C220 30 258 62 260 118C262 160 244 200 198 206L198 220C236 226 270 248 270 300Z" fill="#ff86b3" transform="translate(-34 6)"/>
 <path d="M80 118C82 62 120 28 170 28C220 28 258 62 260 118C262 158 262 196 250 222C226 232 114 232 90 222C78 196 78 158 80 118Z" fill="#3b0a24"/>
@@ -597,6 +597,8 @@ addEventListener('keydown',e=>{if(S.view!=='study'||document.querySelector('dial
  if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();play()}else if(e.key.toLowerCase()==='r'&&S.tab==='shadow')rec();else if(e.key==='ArrowLeft')jump(S.i-1);else if(e.key==='ArrowRight')jump(S.i+1)});
 loadVoices();if('speechSynthesis'in self)speechSynthesis.addEventListener?.('voiceschanged',loadVoices);
 self.claude?.use?.('tts').then(t=>{tts=t;loadVoices()}).catch(()=>{});
+// Bài nghe đã lưu từ trước đổi sang tên tiếng Anh
+for(const l of S.own)l.t={'Đăng ký lớp làm gốm':'Booking a pottery class','Tình nguyện viên ở khu đất ngập nước':'Volunteering at Marlow Wetlands'}[l.t]||l.t;
 view(S.own.length?S.view:'home');draw();takeImport();takeLink();
 if(location.protocol==='file:')$('ylMsg').textContent='Bạn đang mở trực tiếp từ file nên YouTube sẽ không phát. Xem HUONG-DAN.txt để đưa trang lên mạng.';
 }

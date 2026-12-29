@@ -15,7 +15,7 @@ async function boot(){
  catch{$('title').textContent='Không tải được bài';$('sub').textContent='Kiểm tra mạng rồi mở lại trang.';return}
  if(!X){$('title').textContent='Không có bài này';$('sub').innerHTML='<a href="./">Về danh sách bài</a>';return}
  let n=0;Q=X.groups.flatMap(g=>g.items.map(q=>({...q,g,n:n++})));
- document.title=X.t;$('title').textContent=X.t;$('title').lang=LI?'vi':'en';$(LI?'nl':'nr').setAttribute('aria-current','true');
+ document.title=X.t;$('title').textContent=X.t;$('title').lang='en';$(LI?'nl':'nr').setAttribute('aria-current','true');
  $('sub').textContent=(X.part?X.part+', ':'')+Q.length+' câu';
  R=store()[id]||{ans:{}};R.ans??={};R.mode?run():intro()}
 
@@ -45,7 +45,7 @@ function text(k){
 
 function questions(){
  const D=!!R.done,ok=Q.filter(right).length;let h='';
- if(D)h+=`<div id="score"><p><b>${ok}/${Q.length}</b></p><p>${ok===Q.length?'Đúng hết.':'Xem lại các câu sai bên dưới, bấm “Xem trong bài” để thấy dẫn chứng.'}</p><div class="row">${LI?`<a class="btn fill" href="shadowing.html#lesson=${id}">Luyện shadowing bài này</a>`:''}<button type="button" id="again">Làm lại</button><a class="btn" href="./#${LI?'listening':'reading'}">Chọn bài khác</a></div></div>`;
+ if(D)h+=`<div id="score"><p><b>${ok}/${Q.length}</b></p><p>${ok===Q.length?'Đúng hết.':'Xem lại các câu sai bên dưới, bấm “Xem trong bài” để thấy dẫn chứng.'}</p><div class="row">${LI?`<a class="btn fill" href="shadowing.html#lesson=${id}">Luyện shadowing bài này</a>`:''}<button type="button" id="again">Làm lại</button><a class="btn" href="tests.html?s=${LI?'listening':'reading'}">Chọn bài khác</a></div></div>`;
  let n=0;for(const g of X.groups){
   h+=`<section class="grp"><h2>${esc(g.title)}</h2><p>${esc(g.how)}</p>`;
   if(g.type==='match')h+=`<ol class="heads" lang="en">${g.o.map((o,i)=>`<li><b>${ROMAN[i]}</b><span>${esc(o)}</span></li>`).join('')}</ol>`;

@@ -10,28 +10,22 @@
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>Học IELTS</b></a><a href="#listening">Listening</a><a href="#reading">Reading</a><a href="shadowing.html">Shadowing</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button" style="margin-left:auto"></button></nav>
-<header class="hero"><div class="in"><div><h1>Học IELTS</h1><p id="say">Làm bài, xem vì sao đúng sai, rồi nói theo.</p><a class="btn" id="cont" href="practice.html?id=l1"></a></div><img src="art.svg" alt="" width="390" height="286"></div></header>
+<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button" style="margin-left:auto"></button></nav>
+<header class="hero"><div class="in"><div><h1>Học IELTS</h1><p>Làm bài, xem vì sao đúng sai, rồi nói theo.</p><a class="btn" id="cont" href="tests.html?s=listening">Bắt đầu học</a></div><img src="art.svg" alt="" width="390" height="286"></div></header>
 <main class="in">
-<div class="skills">
-  <section id="listening"><h2>Listening</h2><p class="dim">Nghe, trả lời, rồi xem lời thoại.</p><ul></ul><p style="margin-top:14px"><a href="mine.html">Làm đề của bạn từ file PDF và MP3</a></p></section>
-  <section id="reading"><h2>Reading</h2><p class="dim">Đọc, trả lời, rồi xem dẫn chứng trong bài.</p><ul></ul><p style="margin-top:14px"><a href="mine.html">Làm bài đọc của bạn từ file PDF</a></p></section>
+<div class="doors">
+  <a class="door dl" href="tests.html?s=listening"><h2>Listening</h2><p>Nghe và trả lời câu hỏi.</p><small id="pl"></small><svg viewBox="0 0 290 230" aria-hidden="true"><path d="M52 176V140C52 78 94 34 150 34S248 78 248 140V176" fill="none" stroke="#3b0a24" stroke-width="20" stroke-linecap="round"/><path d="M70 100C82 70 112 52 146 52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/><rect x="24" y="126" width="62" height="100" rx="30" fill="#e8285a"/><rect x="24" y="126" width="24" height="100" rx="12" fill="#b81545"/><rect x="214" y="126" width="62" height="100" rx="30" fill="#e8285a"/><rect x="252" y="126" width="24" height="100" rx="12" fill="#b81545"/><g fill="#fff"><rect x="106" y="156" width="11" height="34" rx="5.5"/><rect x="125" y="138" width="11" height="70" rx="5.5"/><rect x="144" y="120" width="11" height="106" rx="5.5"/><rect x="163" y="144" width="11" height="58" rx="5.5"/><rect x="182" y="158" width="11" height="30" rx="5.5"/></g></svg></a>
+  <a class="door dr" href="tests.html?s=reading"><h2>Reading</h2><p>Đọc và tìm dẫn chứng.</p><small id="pr"></small><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M160 66C128 42 74 36 22 46V196C74 186 128 192 160 212C192 192 246 186 298 196V46C246 36 192 42 160 66Z" fill="#1d5fa8"/><path d="M160 54C132 32 86 26 36 34V180C86 172 132 178 160 198Z" fill="#fff"/><path d="M160 54C188 32 234 26 284 34V180C234 172 188 178 160 198Z" fill="#eaf5ff"/><g fill="none" stroke="#9cc3e6" stroke-width="6" stroke-linecap="round"><path d="M56 62C84 58 112 62 136 74M56 86C84 82 112 86 136 98M56 134C84 130 112 134 136 146M184 74C208 62 236 58 264 62M184 122C208 110 236 106 264 110M184 146C208 134 236 130 264 134"/></g><path d="M56 110C84 106 104 109 120 116" fill="none" stroke="#ffd93b" stroke-width="14" stroke-linecap="round"/><path d="M184 98C204 88 222 85 240 85" fill="none" stroke="#ff8fbb" stroke-width="14" stroke-linecap="round"/><path d="M232 20H258V84L245 72L232 84Z" fill="#e8285a"/></svg></a>
+  <a class="door ds" href="shadowing.html"><h2>Shadowing</h2><p>Nói theo từng câu của video YouTube.</p><small id="ps"></small><svg viewBox="0 0 520 220" aria-hidden="true"><path d="M250 74H468A34 34 0 0 1 502 108V166A34 34 0 0 1 468 200H458L470 220H420L404 200H250A34 34 0 0 1 216 166V108A34 34 0 0 1 250 74Z" fill="#ffd93b"/><path d="M50 18H290A34 34 0 0 1 324 52V116A34 34 0 0 1 290 150H112L76 184L80 150H50A34 34 0 0 1 16 116V52A34 34 0 0 1 50 18Z" fill="#ff8fbb"/><g fill="#3b0a24"><rect x="48" y="72.0" width="12" height="24" rx="6"/><rect x="69" y="58.0" width="12" height="52" rx="6"/><rect x="90" y="40.0" width="12" height="88" rx="6"/><rect x="111" y="61.0" width="12" height="46" rx="6"/><rect x="132" y="34.0" width="12" height="100" rx="6"/><rect x="153" y="52.0" width="12" height="64" rx="6"/><rect x="174" y="69.0" width="12" height="30" rx="6"/><rect x="195" y="48.0" width="12" height="72" rx="6"/><rect x="216" y="36.0" width="12" height="96" rx="6"/><rect x="237" y="57.0" width="12" height="54" rx="6"/><rect x="258" y="65.0" width="12" height="38" rx="6"/><rect x="279" y="74.0" width="12" height="20" rx="6"/></g><g fill="#3b0a24"><rect x="350" y="124.0" width="12" height="26" rx="6"/><rect x="371" y="108.0" width="12" height="58" rx="6"/><rect x="392" y="93.0" width="12" height="88" rx="6"/><rect x="413" y="113.0" width="12" height="48" rx="6"/><rect x="434" y="102.0" width="12" height="70" rx="6"/><rect x="455" y="121.0" width="12" height="32" rx="6"/></g></svg></a>
 </div>
-<section class="shadow"><h2>Shadowing</h2><p class="dim">Nói theo từng câu của một video YouTube.</p>
-  <form id="yt"><input type="text" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây" required><button class="fill">Thêm video</button></form><p><a href="shadowing.html">Mở các bài shadowing của bạn</a></p></section>
+<section class="own"><div><h2>Đề của bạn</h2><p class="dim">Làm đề từ file PDF và MP3 có sẵn trên máy.</p></div><a class="btn" href="mine.html">Chọn file</a></section>
 <footer>Đề trên trang là đề tự soạn, không phải đề thi thật. Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Kết quả chỉ lưu trong trình duyệt này.</footer>
 </main>
 <script src="site.js"></script>
 <script>
-{const $=i=>document.getElementById(i),R=store();
- Promise.all(['listening','reading'].map(async k=>{
-  const ul=document.querySelector('#'+k+' ul');
-  try{const d=await load(k);ul.innerHTML=d.map(x=>{const r=R[x.id],n=count(x);
-   return`<li><a class="test" href="practice.html?id=${x.id}"><span><b lang="${k==='reading'?'en':'vi'}">${esc(x.t)}</b><small>${esc((x.part?x.part+'. ':'')+x.kind)}. ${esc(x.lv)}, ${n} câu</small></span><span class="${r?.best!=null?'got':''}">${r?.best!=null?r.best+'/'+n:r?.mode?'Đang làm':'Làm bài'}</span></a></li>`}).join('');return d}
-  catch{ul.innerHTML='<li style="padding:14px 4px">Không tải được danh sách bài. Kiểm tra mạng rồi mở lại trang.</li>';return[]}
- })).then(a=>{const d=a.flat(),x=d.find(x=>R[x.id]?.mode&&!R[x.id].done)||d.find(x=>R[x.id]?.best==null);
-  if(x){$('cont').href='practice.html?id='+x.id;$('cont').textContent=(R[x.id]?.mode?'Làm tiếp: ':'Bắt đầu: ')+x.t}else $('cont').hidden=true});
- $('yt').onsubmit=e=>{e.preventDefault();location.href='shadowing.html#yt='+encodeURIComponent(e.target.elements[0].value.trim())};}
+{const $=i=>document.getElementById(i),R=store(),own=read('shadowing').own?.length;if(own)$('ps').textContent=own+' bài đã lưu';
+ Promise.all(['listening','reading'].map(k=>load(k).then(d=>{const n=d.filter(x=>R[x.id]?.best!=null).length;if(n)$(k==='listening'?'pl':'pr').textContent=`Đã làm ${n}/${d.length} bài`;return d},()=>[]))).then(a=>{
+  const x=a.flat().find(x=>R[x.id]?.mode&&!R[x.id].done);if(x){$('cont').href='practice.html?id='+x.id;$('cont').textContent='Làm tiếp bài đang dở'}})}
 </script>
 </body>
 </html>
