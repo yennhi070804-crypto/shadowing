@@ -59,6 +59,7 @@ li{display:flex;align-items:center}
 #hl{position:absolute;left:0;top:0;z-index:-1;border-radius:10px;background:#ffd93b;opacity:0}
 #sent .on,#sent .on span,#sent .on small{color:#2a1a00}
 #sent .miss span{color:var(--red);text-decoration:underline wavy 2px;text-underline-offset:5px}
+#sent .hid span{letter-spacing:.1em}#msg .hw{letter-spacing:.1em;font-size:32px}
 #sent .good span{color:var(--ok)}
 #sent.hide span{filter:blur(.28em);user-select:none}#sent.hide small{visibility:hidden}
 #vi{font-size:17px;color:var(--dim)}#tip{color:var(--dim);font-size:15px;margin-top:8px}#tip a{color:var(--pink)}
@@ -145,7 +146,7 @@ form.g{display:grid;gap:12px}
     <div id="talk">
       <button id="rec" class="sh" aria-labelledby="recT"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
       <p id="recT" class="sh"></p><canvas id="wave" hidden aria-hidden="true"></canvas>
-      <form id="df" class="g di"><label>Nghe rồi gõ lại câu<textarea id="dt" rows="2" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label><div class="row"><button class="fill">Kiểm tra</button><button type="button" class="q" id="ds">Hiện đáp án</button></div></form>
+      <form id="df" class="g di"><label>Nghe rồi gõ lại câu<textarea id="dt" rows="2" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label><div class="row"><button class="fill">Kiểm tra</button><button type="button" id="h1">Gợi ý 1 chữ cái</button><button type="button" id="h2">Gợi ý cả từ</button><button type="button" class="q" id="ds">Hiện đáp án</button></div></form>
       <div class="sh" id="chips" lang="en" aria-hidden="true"></div>
       <p id="msg" role="status"></p>
       <div class="row sh"><button id="mine" hidden>Nghe lại tôi</button><button id="both" hidden>So với mẫu</button></div>
@@ -215,13 +216,17 @@ function ipa(w){
  a.forEach((x,i)=>{if(many&&/[12]$/.test(x)){let j=i;while(j>0&&!isV(a[j-1])&&a[j-1]!=='NG'&&(j===i||ONS.has(a.slice(j-1,i).join(' '))))j--;mk[j]=x.endsWith('1')?'ˈ':'ˌ'}});
  return a.map((x,i)=>(mk[i]||'')+(x==='AH0'?'ə':x==='ER0'?'ər':x==='IY0'?'i':PH[x.replace(/\d/,'')])).join('')}
 const loadIpa=()=>{if(cmu||!S.ipa)return;cmu={};import('https://cdn.jsdelivr.net/npm/cmu-pronouncing-dictionary@3.0.0/index.js').then(m=>{cmu=m.dictionary;if(busy!=='play'&&busy!=='rec')sent()},()=>{cmu=null})};
+// Che chữ bằng dấu *, chừa n chữ cái đầu; giữ nguyên dấu câu và dấu '
+const mask=(w,n=0)=>[...w].map(c=>/[\p{L}\p{N}]/u.test(c)&&n--<=0?'*':c).join('');
+const letters=w=>(w.match(/[\p{L}\p{N}]/gu)||[]).length;
+let dHint={},dTold=false; // số chữ cái đã gợi ý của từng từ; đã bấm Kiểm tra chưa
 let dOk=null,dShow=false; // chép chính tả: từ đã gõ đúng, đã hiện đáp án
 const words=()=>plain(cur()[0]).split(' ');
 function sent(){
  if(!cur()[0]){$('sent').className='';$('sent').textContent=`Đoạn ${clock(cur()[3])} đến ${clock(cur()[4])}`;return}
  const D=S.tab==='dict'&&!dShow;$('sent').className=S.tab==='shadow'&&S.hideT&&!miss?'hide':'';
- $('sent').innerHTML=words().map((w,i)=>{const h=D&&!dOk?.[i],c=S.tab==='dict'?(dOk?(dOk[i]?'good':'miss'):''):miss&&!miss[i]?'miss':'';
-  return`<button data-w="${esc(w)}" class="${c}"><span>${h?'•'.repeat(Math.max(1,norm(w).length)):esc(w)}</span>${S.ipa&&!h?`<small>${esc(ipa(w))}</small>`:''}</button>`}).join('')}
+ $('sent').innerHTML=words().map((w,i)=>{const h=D&&!dOk?.[i],c=S.tab==='dict'?(dOk?.[i]?'good':dTold?'miss':'')+(h?' hid':''):miss&&!miss[i]?'miss':'';
+  return`<button data-w="${esc(w)}" class="${c}"><span>${esc(h?mask(w,dHint[i]||0):w)}</span>${h?`<small>${letters(w)}</small>`:S.ipa?`<small>${esc(ipa(w))}</small>`:''}</button>`}).join('')}
 const chips=ok=>{$('chips').innerHTML=cur()[0]&&busy==='rec'?words().map((w,i)=>`<span class="${ok?.[i]?'k':''}">${ok?.[i]?esc(w):'•'.repeat(Math.max(1,norm(w).length))}</span>`).join(''):''};
 // Ô vàng trượt tới từ thứ n; n = -1 thì ẩn
 function hi(n){
@@ -246,20 +251,20 @@ function draw(){
  document.querySelectorAll('[data-tab]').forEach(b=>b.tagName==='BUTTON'&&b.setAttribute('aria-pressed',b.dataset.tab===S.tab));
  document.querySelectorAll('[data-eye]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.eye==='hideT'?!S.hideT:!!S[b.dataset.eye]));
  $('where').textContent=`Câu ${S.i+1}/${N}`+(cur()[0]?`, ${words().length} từ`:'');
- $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').textContent=cur()[2]||(cur()[0]?'Bấm vào từng từ để nghe và tra.':'Bài này chưa có lời thoại.');
+ $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').textContent=cur()[2]||(cur()[0]?S.tab==='dict'&&!dShow?`${words().length} từ, ${words().reduce((n,w)=>n+letters(w),0)} chữ cái. Mỗi dấu * là một chữ cái, bấm vào một từ để nghe riêng từ đó.`:'Bấm vào từng từ để nghe và tra.':'Bài này chưa có lời thoại.');
  $('prev').disabled=!S.i;$('next').disabled=S.i>=N-1;$('lt').textContent=L.t;$('nud').hidden=!L.v;$('getx').hidden=!L.v||L.s.some(x=>x[0]);
  $('tr').hidden=!S.own.includes(L)||!L.s.some(x=>x[0]&&!x[1]);
  const sc=L.s.map((_,i)=>S.best[key(i)]),dn=L.s.filter((_,i)=>sc[i]>=80||S.self[key(i)]).length,g=sc.filter(x=>x!=null);
  $('pg').textContent=`Đã đạt ${dn}/${N}`;$('pb').style.width=100*dn/N+'%';$('acc').textContent=g.length?`Trung bình ${Math.round(g.reduce((x,y)=>x+y,0)/g.length)}%`:'';
  const hid=i=>S.tab==='dict'&&!(sc[i]>=80)||S.tab==='shadow'&&S.hideT;
- $('list').innerHTML=L.s.map((x,i)=>`<li><button class="it" data-i="${i}" aria-current="${i===S.i}"><span><small>${i+1}${L.v?' · '+clock(x[3]):''}</small><span lang="en">${hid(i)?'••••••':esc(plain(x[0])||`Đoạn ${clock(x[3])} đến ${clock(x[4])}`)}</span></span><em class="${sc[i]<80?'lo':''}">${sc[i]!=null?sc[i]+'%':S.self[key(i)]?'Đạt':''}</em></button></li>`).join('');
+ $('list').innerHTML=L.s.map((x,i)=>`<li><button class="it" data-i="${i}" aria-current="${i===S.i}"><span><small>${i+1}${L.v?' · '+clock(x[3]):''}${S.tab==='dict'&&x[0]?' · '+plain(x[0]).split(' ').length+' từ':''}</small><span lang="en">${hid(i)?(x[0]?esc(mask(plain(x[0]))):'••••••'):esc(plain(x[0])||`Đoạn ${clock(x[3])} đến ${clock(x[4])}`)}</span></span><em class="${sc[i]<80?'lo':''}">${sc[i]!=null?sc[i]+'%':S.self[key(i)]?'Đạt':''}</em></button></li>`).join('');
  const e=$('list').children[S.i];if(e)$('list').scrollTop=e.offsetTop-$('list').clientHeight/3;
  $('lessons').innerHTML=all().map(l=>{const n=l.s.filter((_,i)=>S.best[l.id+':'+i]>=80||S.self[l.id+':'+i]).length;
   return`<li><button class="it" data-l="${esc(l.id)}" aria-current="${l.id===L.id}"><span>${esc(l.t)}<small>${l.v?'Video, ':esc(l.l)+', '}${l.s.length} câu</small></span><em>${n?n+'/'+l.s.length:''}</em></button>${l.l==='Của bạn'?`<button class="sq" data-x="${esc(l.id)}" aria-label="Xóa bài ${esc(l.t)}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`:''}</li>`}).join('')||'<li style="color:var(--dim)">Chưa có bài nào. Dán link YouTube ở trên để tạo bài đầu tiên.</li>';
  if(S.view==='study')video();editor();stats();sent();chips(miss);label();save()}
 function hush(){tok++;try{speechSynthesis.cancel()}catch{}try{tts?.stop()}catch{}halt();player.pause();pausing?.();hi(-1)}
 function go(i,l){if(busy==='wait')return;if(busy==='rec')stopRec(true);hush();busy=null;if(l)S.les=l;S.i=i;fresh();say('');if(l)view('study');draw()}
-function fresh(){miss=dOk=null;dShow=false;$('dt').value='';dropTake()}
+function fresh(){miss=dOk=null;dShow=dTold=false;dHint={};$('dt').value='';dropTake()}
 function dropTake(){if(take)URL.revokeObjectURL(take);take=null}
 
 function loadVoices(){
@@ -528,9 +533,16 @@ $('spd').onclick=e=>{const b=e.target.closest('button');if(b){S.rate=+b.dataset.
 $('back').onclick=()=>{if(busy==='wait')return;if(busy==='rec')stopRec(true);hush();busy=null;view('home');draw()};
 $('bar').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b||busy==='wait')return;S.tab=b.dataset.tab;go(S.i)};
 $('work').addEventListener('click',e=>{const b=e.target.closest('[data-eye]');if(b&&busy!=='rec'){S[b.dataset.eye]=!S[b.dataset.eye];draw()}});
-$('df').onsubmit=e=>{e.preventDefault();if(!cur()[0]||!$('dt').value.trim())return;const q=score(plain(cur()[0]),$('dt').value);dOk=q.ok;if(!dShow)mark(q.pct);draw();
- say(`<b>${q.pct}%</b> ${q.pct===100?'Đúng hết. Sang câu tiếp theo.':'Các chấm đỏ là từ còn thiếu hoặc sai. Nghe lại rồi sửa.'}`)};
-$('ds').onclick=()=>{dShow=true;dOk??=null;sent()};
+$('df').onsubmit=e=>{e.preventDefault();if(!cur()[0]||!$('dt').value.trim())return;const q=score(plain(cur()[0]),$('dt').value),ws=words(),told=ws.filter((w,i)=>(dHint[i]||0)>=letters(w)&&letters(w)).length;dOk=q.ok;dTold=true;
+ const all=q.ok.every(Boolean),pct=told?Math.min(q.pct,Math.round(100*q.ok.filter((k,i)=>k&&(dHint[i]||0)<letters(ws[i])).length/ws.length)):q.pct;if(!dShow)mark(pct);draw();
+ say(`<b>${pct}%</b> ${all?told?'Đúng hết, trong đó '+told+' từ được gợi ý nên không tính điểm.':'Đúng hết. Sang câu tiếp theo.':'Từ gạch đỏ là từ còn thiếu hoặc sai. Nghe lại, hoặc bấm gợi ý.'}`)};
+// Gõ đúng từ nào thì từ đó hiện ra ngay
+$('dt').addEventListener('input',()=>{if(!cur()[0]||S.tab!=='dict')return;dTold=false;dOk=$('dt').value.trim()?score(plain(cur()[0]),$('dt').value).ok:null;sent()});
+// Gợi ý cho từ đầu tiên chưa ra
+function hint(full){if(!cur()[0]||dShow)return;const ws=words(),i=ws.findIndex((w,i)=>!dOk?.[i]&&(dHint[i]||0)<letters(w));
+ if(i<0)return say('Không còn từ nào cần gợi ý.');dHint[i]=full?letters(ws[i]):(dHint[i]||0)+1;sent();say(`Từ thứ ${i+1}, ${letters(ws[i])} chữ cái: <b class="hw">${esc(mask(ws[i],dHint[i]))}</b>`);$('dt').focus()}
+$('h1').onclick=()=>hint();$('h2').onclick=()=>hint(true);
+$('ds').onclick=()=>{dShow=true;sent();$('tip').textContent='Bấm vào từng từ để nghe và tra.'};
 function shut(){document.querySelectorAll('dialog[open]').forEach(d=>d.close())}
 $('set').onclick=()=>$('dSet').showModal();
 $('edit').onclick=()=>{if(!idle())return;$('efm').textContent='';editor();$('dEdit').showModal()};
