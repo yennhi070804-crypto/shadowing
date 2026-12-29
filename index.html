@@ -83,7 +83,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 #panel{display:grid;gap:14px;margin-top:14px}#panel ol{list-style:decimal;padding-left:22px}#panel li{display:list-item}
 #top,#go{display:flex;align-items:center;justify-content:space-between;gap:10px}#where{color:var(--dim)}
 .q{border-color:transparent;color:var(--dim);padding-inline:12px}.q:hover{color:var(--ink);border-color:transparent;background:var(--side)}#talk .row button:not(.q):not(.fill){background:var(--card)}
-.eyes{justify-content:center;gap:2px;margin-top:18px}.eyes .q{font-size:15px}.eyes [aria-pressed=false]{text-decoration:line-through;opacity:.7}.eyes [aria-pressed=true]{color:var(--ink)}#tr,#long,#undo{color:var(--pink)}
+.eyes{justify-content:center;gap:2px;margin-top:18px}.eyes .q{font-size:15px}.eyes [aria-pressed=false]{text-decoration:line-through;opacity:.7}.eyes [aria-pressed=true]{color:var(--ink)}#tr,#long,#getx,#undo{color:var(--pink)}
 #mid,#talk{width:100%;max-width:820px;margin-inline:auto;text-align:center}
 #talk{display:grid;gap:12px;justify-items:center;background:var(--talk);border-radius:24px;padding:28px 20px}#recT{margin-top:6px}#talk>.row{justify-content:center}
 #recT{color:var(--dim);font-weight:500}#df{width:100%;text-align:left}
@@ -95,6 +95,8 @@ dialog::backdrop{background:#0009}dialog .sp{align-items:center;margin-bottom:14
 .n{color:var(--dim);font-size:15px}.ck{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
 #chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#chips span{border:1.5px solid var(--line);border-radius:12px;padding:8px 14px;letter-spacing:.12em;color:var(--dim)}
 #chips span{background:var(--card)}#chips .k{letter-spacing:0;color:var(--ok);border-color:var(--ok);background:var(--okbg);font-weight:700}
+.g{display:grid;gap:12px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 32px}.steps p{margin:4px 0 12px;color:var(--dim)}
+.btn{display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;font-weight:700}#bm{cursor:grab}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
 form.g{display:grid;gap:12px}
 @media(max-width:600px){#ctl{gap:0}.tabs button{padding-inline:11px;font-size:15px;white-space:nowrap}}
@@ -108,13 +110,19 @@ form.g{display:grid;gap:12px}
 <div id="home"><section class="hero"><div class="in">
   <div><h1>Shadowing</h1><p id="stat"></p></div><svg class="art" viewBox="0 0 440 230" aria-hidden="true"><path d="M150 62h230a34 34 0 0134 34v66a34 34 0 01-34 34h-8l6 30-44-30H150a34 34 0 01-34-34V96a34 34 0 0134-34z" fill="#ffd93b"/><path d="M60 14h232a34 34 0 0134 34v70a34 34 0 01-34 34H106l-46 34 8-34h-8a34 34 0 01-34-34V48a34 34 0 0134-34z" fill="#fff"/><g fill="#e8285a"><rect x="58" y="74.0" width="10" height="18" rx="5"/><rect x="78" y="63.0" width="10" height="40" rx="5"/><rect x="98" y="48.0" width="10" height="70" rx="5"/><rect x="118" y="66.0" width="10" height="34" rx="5"/><rect x="138" y="40.0" width="10" height="86" rx="5"/><rect x="158" y="56.0" width="10" height="54" rx="5"/><rect x="178" y="70.0" width="10" height="26" rx="5"/><rect x="198" y="52.0" width="10" height="62" rx="5"/><rect x="218" y="37.0" width="10" height="92" rx="5"/><rect x="238" y="61.0" width="10" height="44" rx="5"/><rect x="258" y="73.0" width="10" height="20" rx="5"/><rect x="278" y="58.0" width="10" height="50" rx="5"/></g><g fill="#3b0a24"><rect x="340" y="106.0" width="9" height="46" rx="4.5"/><rect x="358" y="93.0" width="9" height="72" rx="4.5"/><rect x="376" y="114.0" width="9" height="30" rx="4.5"/></g><circle cx="398" cy="34" r="16" fill="#5bb8ff"/><circle cx="360" cy="22" r="7" fill="#e8285a"/></svg>
   <div class="add"><form class="link" id="yl"><input type="text" id="yu" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây"><button class="fill">Thêm video</button></form>
-  <p id="ylMsg" role="status"></p>
+  <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p><button class="q" id="inst" type="button" style="color:var(--ink);text-decoration:underline">Cài nút lấy lời thoại</button></div>
   <div id="panel" class="card" hidden>
-    <h2 style="margin:0">Thêm lời thoại</h2>
+    <div class="sp" style="align-items:center"><h2>Lấy lời thoại tự động</h2><button class="sq q" id="yno" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="steps">
+      <div><b>Cài nút, chỉ làm một lần</b><p>Kéo nút hồng này lên thanh dấu trang của Chrome. Chưa thấy thanh đó thì bấm Cmd + Shift + B (Windows: Ctrl + Shift + B).</p><a id="bm" class="btn fill" href="#">Lấy lời thoại</a><p id="bmMsg" role="status"></p></div>
+      <div><b>Mỗi khi muốn học một video</b><p>Mở video trên YouTube, đợi trang tải xong, rồi bấm “Lấy lời thoại” trên thanh dấu trang. Bài luyện sẽ tự được tạo.</p><a id="ytgo" class="btn" target="_blank" rel="noopener" hidden>Mở video này trên YouTube</a></div>
+    </div>
+    <details id="hand"><summary>Hoặc dán tay, chọn file phụ đề</summary><div class="g">
     <ol><li>Mở video trên YouTube bằng máy tính, bấm “…thêm” ở phần mô tả rồi chọn “Hiện bản chép lời”.</li><li>Bôi đen cả bản chép lời, gồm cả mốc thời gian, rồi sao chép.</li><li>Dán vào ô dưới. Trang tự ghép thành từng câu và canh giờ.</li></ol>
     <label>Lời thoại có mốc thời gian<textarea id="yx" rows="8" lang="en" placeholder="0:00&#10;Hi everyone, welcome back.&#10;0:03&#10;Today we're talking about sleep."></textarea></label>
     <label>Hoặc chọn file phụ đề .srt, .vtt<input type="file" id="yf" accept=".srt,.vtt,.txt" style="min-height:44px"></label>
-    <div class="row"><button class="fill" id="ymake" type="button">Tạo bài luyện</button><button id="ycut" type="button">Không có lời thoại, cắt mỗi 5 giây</button><button id="yno" type="button" >Hủy</button></div>
+    <div class="row"><button class="fill" id="ymake" type="button">Tạo bài luyện</button><button id="ycut" type="button">Không cần lời, cắt mỗi 5 giây</button></div>
+    </div></details>
     <p id="yMsg" role="status"></p>
   </div>
   </div>
@@ -132,7 +140,7 @@ form.g{display:grid;gap:12px}
     <div id="top"><p id="where"></p><div class="row"><button class="q" id="undo" hidden>Hoàn tác</button><button class="q" id="edit" hidden>Chỉnh câu</button><button class="q" id="set">Cài đặt</button></div></div>
     <div id="mid">
       <div id="sent" lang="en"></div><p id="vi"></p><p id="tip"></p>
-      <div class="row eyes"><button class="q sh" data-eye="hideT">Câu</button><button class="q" data-eye="ipa">Phiên âm</button><button class="q" data-eye="showV">Nghĩa</button><button class="q" id="tr" hidden>Dịch cả bài</button><button class="q" id="long" hidden>Tách câu dài này</button></div>
+      <div class="row eyes"><button class="q sh" data-eye="hideT">Câu</button><button class="q" data-eye="ipa">Phiên âm</button><button class="q" data-eye="showV">Nghĩa</button><button class="q" id="tr" hidden>Dịch cả bài</button><button class="q" id="getx" hidden>Lấy lời thoại cho video này</button><button class="q" id="long" hidden>Tách câu dài này</button></div>
     </div>
     <div id="talk">
       <button id="rec" class="sh" aria-labelledby="recT"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
@@ -238,8 +246,8 @@ function draw(){
  document.querySelectorAll('[data-tab]').forEach(b=>b.tagName==='BUTTON'&&b.setAttribute('aria-pressed',b.dataset.tab===S.tab));
  document.querySelectorAll('[data-eye]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.eye==='hideT'?!S.hideT:!!S[b.dataset.eye]));
  $('where').textContent=`Câu ${S.i+1}/${N}`+(cur()[0]?`, ${words().length} từ`:'');
- $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').textContent=cur()[2]||(cur()[0]?'Bấm vào từng từ để nghe và tra.':'Nghe rồi nói theo. Muốn chấm từ, mở “Chỉnh câu” và gõ lời.');
- $('prev').disabled=!S.i;$('next').disabled=S.i>=N-1;$('lt').textContent=L.t;$('nud').hidden=!L.v;
+ $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').textContent=cur()[2]||(cur()[0]?'Bấm vào từng từ để nghe và tra.':'Bài này chưa có lời thoại.');
+ $('prev').disabled=!S.i;$('next').disabled=S.i>=N-1;$('lt').textContent=L.t;$('nud').hidden=!L.v;$('getx').hidden=!L.v||L.s.some(x=>x[0]);
  $('tr').hidden=!S.own.includes(L)||!L.s.some(x=>x[0]&&!x[1]);
  const sc=L.s.map((_,i)=>S.best[key(i)]),dn=L.s.filter((_,i)=>sc[i]>=80||S.self[key(i)]).length,g=sc.filter(x=>x!=null);
  $('pg').textContent=`Đã đạt ${dn}/${N}`;$('pb').style.width=100*dn/N+'%';$('acc').textContent=g.length?`Trung bình ${Math.round(g.reduce((x,y)=>x+y,0)/g.length)}%`:'';
@@ -376,8 +384,38 @@ function split(cs){
  W.forEach((x,i)=>{g.push(x);const n=g.length,gap=W[i+1]&&W[i+1].a-x.b>1.2;
   if(punct?(stop(x.w)&&n>=3)||(x.z&&/[.!?…]$/.test(x.w))||gap||(n>=12&&/[,;:]$/.test(x.w))||(n>=16&&x.z)||n>=24:(x.z&&n>=7)||gap||n>=16)put()});put();return out}
 let pend='';
-$('yl').onsubmit=e=>{e.preventDefault();pend=ytid($('yu').value)||'';$('ylMsg').textContent=pend?'':'Link này không phải video YouTube. Ví dụ đúng: https://www.youtube.com/watch?v=… hoặc https://youtu.be/…';$('panel').hidden=!pend;if(pend)$('yx').focus()};
-const addV=(s,x)=>{if(busy==='wait')return;const id='own'+Date.now();S.own.unshift({id,t:'Video YouTube',auto:1,l:'Của bạn',v:pend,s,...x});$('panel').hidden=true;$('yu').value=$('yx').value=$('yf').value=$('yMsg').textContent='';ytErr='';go(0,id);say('Đã tạo '+s.length+' câu. Bấm “Nghe câu này” để bắt đầu.')};
+$('yl').onsubmit=e=>{e.preventDefault();pend=ytid($('yu').value)||'';$('ylMsg').textContent=pend?'':'Link này không phải video YouTube. Ví dụ đúng: https://www.youtube.com/watch?v=… hoặc https://youtu.be/…';if(pend)ask();else $('panel').hidden=true};
+const ask=()=>{$('panel').hidden=false;$('hand').hidden=$('ytgo').hidden=!pend;if(pend)$('ytgo').href='https://www.youtube.com/watch?v='+pend;$('panel').scrollIntoView({block:'nearest'})};
+// Bài cùng video mà chưa có lời thì được thay lời, không tạo bài trùng
+const addV=(s,x)=>{if(busy==='wait')return;let l=S.own.find(l=>l.v===pend&&l.s.every(c=>!c[0]));
+ if(l){for(const o of[S.best,S.self])for(const k in o)if(k.startsWith(l.id+':'))delete o[k];l.s=s;delete l.cut;Object.assign(l,x)}
+ else S.own.unshift(l={id:'own'+Date.now(),t:'Video YouTube',auto:1,l:'Của bạn',v:pend,s,...x});
+ $('panel').hidden=true;$('yu').value=$('yx').value=$('yf').value=$('yMsg').textContent='';ytErr='';go(0,l.id);say('Đã tạo '+s.length+' câu. Bấm “Nghe câu này” để bắt đầu.')};
+// Nút dấu trang: chạy trên trang YouTube, đọc bản chép lời đang hiện ở đó rồi mở lại trang này
+const GRAB=async function(SITE){
+ const w=m=>new Promise(r=>setTimeout(r,m)),v=new URL(location.href).searchParams.get('v');
+ if(!/(^|\.)youtube\.com$/.test(location.hostname)||!v)return alert('Hãy mở một video trên YouTube rồi bấm nút này.');
+ const segs=()=>[...document.querySelectorAll('ytd-transcript-segment-renderer,transcript-segment-view-model')].filter(e=>e.offsetParent);
+ if(!segs().length){
+  document.querySelector('ytd-watch-metadata #expand,#description #expand')?.click();
+  for(let i=0;i<20;i++){const b=document.querySelector('ytd-video-description-transcript-section-renderer button');if(b){b.click();break}await w(250)}
+  for(let i=0;i<40&&!segs().length;i++)await w(250);
+  await w(600)}
+ let x=segs().map(e=>e.textContent.replace(/\s+/g,' ').trim()).join('\n');
+ if(!x){const p=[...document.querySelectorAll('ytd-engagement-panel-section-list-renderer')].find(p=>p.offsetParent&&/transcript/i.test(p.getAttribute('target-id')||''));x=p?p.innerText:''}
+ if(!/\d:\d\d/.test(x))return alert('Chưa lấy được lời thoại. Hãy bấm "Hiện bản chép lời" ở phần mô tả video, rồi bấm lại nút này. Nếu không thấy mục đó thì video này không có lời thoại.');
+ location.href=SITE+'#import='+encodeURIComponent(JSON.stringify({v,t:document.title.replace(/^\(\d+\) /,'').replace(/ - YouTube$/,''),x}))};
+$('bm').href='javascript:'+encodeURIComponent('void('+GRAB+')('+JSON.stringify(location.origin+location.pathname)+')');
+$('bm').onclick=e=>{e.preventDefault();$('bmMsg').textContent='Đừng bấm ở đây. Hãy giữ chuột và kéo nút lên thanh dấu trang.'};
+$('inst').onclick=()=>{pend=ytid($('yu').value)||'';ask()};
+$('getx').onclick=()=>{if(busy==='rec'||busy==='wait')return;pend=les().v;hush();busy=null;view('home');draw();ask()};
+function takeImport(){
+ if(!location.hash.startsWith('#import='))return;let d;try{d=JSON.parse(decodeURIComponent(location.hash.slice(8)))}catch{}
+ history.replaceState(null,'',location.pathname);if(!d||!/^[\w-]{11}$/.test(d.v)||typeof d.x!=='string')return;
+ const s=split(cues(d.x.slice(0,500000)));pend=d.v;
+ if(!s.length){view('home');draw();$('ylMsg').textContent='Lời thoại lấy về không đọc được. Hãy thử dán tay.';return ask()}
+ const t=String(d.t||'').slice(0,80);addV(s,t?{t,auto:0}:{})}
+addEventListener('hashchange',takeImport);
 $('ymake').onclick=()=>{const s=split(cues($('yx').value));if(!s.length)return void($('yMsg').textContent='Chưa thấy mốc thời gian nào. Lời thoại cần có dạng 0:03 trước mỗi dòng, hoặc là file .srt, .vtt.');addV(s)};
 $('ycut').onclick=()=>{addV(Array.from({length:60},(_,i)=>['','','',i*5,i*5+5]),{cut:1});say('Đã cắt mỗi 5 giây. Số đoạn sẽ khớp độ dài video sau lần phát đầu.')};
 $('yno').onclick=()=>{$('panel').hidden=true};
@@ -510,7 +548,7 @@ addEventListener('keydown',e=>{if(S.view!=='study'||document.querySelector('dial
  if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();play()}else if(e.key.toLowerCase()==='r'&&S.tab==='shadow')rec();else if(e.key==='ArrowLeft')jump(S.i-1);else if(e.key==='ArrowRight')jump(S.i+1)});
 loadVoices();if('speechSynthesis'in self)speechSynthesis.addEventListener?.('voiceschanged',loadVoices);
 self.claude?.use?.('tts').then(t=>{tts=t;loadVoices()}).catch(()=>{});
-view(S.own.length?S.view:'home');draw();
+view(S.own.length?S.view:'home');draw();takeImport();
 if(location.protocol==='file:')$('ylMsg').textContent='Bạn đang mở trực tiếp từ file nên YouTube sẽ không phát. Xem HUONG-DAN.txt để đưa trang lên mạng.';
 }
 </script>
