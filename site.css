@@ -26,16 +26,17 @@ button:hover,.btn:hover{border-color:var(--pink)}
 .door{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;min-height:300px;border-radius:28px;padding:clamp(20px,3vw,34px);color:#3b0a24;text-decoration:none}
 .door h2{font-size:clamp(28px,4.2vw,46px)}.door p{margin-top:8px;max-width:24ch;font-size:17px}.door small{margin-top:auto;font-size:15px;font-weight:700;position:relative}
 .door svg{position:absolute;right:0;bottom:0;height:auto}
-.dl{background:#ffd93b}.dl svg{width:min(56%,290px)}.dr{background:#b9defc}.dr svg{width:min(62%,320px)}.ds{background:#3b0a24;color:#fff1f6;grid-column:1/-1;min-height:230px}.ds svg{width:min(56%,520px)}
+.dl{background:#ffd93b}.dl svg{width:min(56%,290px)}.dr{background:#b9defc}.dr svg{width:min(62%,320px)}.ds{background:#3b0a24;color:#fff1f6}.ds svg{width:min(66%,350px)}.dd{background:#bdebcb}.dd svg{width:min(62%,320px)}
 :root[data-theme=dark] .ds{background:#5a1c3d}
 .own{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:24px 4px 0}.own h2{font-size:21px}
 .top{color:#3b0a24}.top .in{position:relative;overflow:hidden;min-height:210px;display:flex;flex-direction:column;justify-content:center;padding-block:28px}.top h1{font-size:clamp(34px,7vw,64px)}.top p{margin-top:8px;font-size:17px;max-width:min(34ch,58%)}
 .top svg{position:absolute;right:16px;bottom:0;width:min(40%,250px);height:auto}
 #items{padding-block:12px 0}#items li+li{border-top:1.5px solid var(--line)}#items .test{padding-block:20px}#items .test b{font-size:20px}
-@media(max-width:640px){.doors{grid-template-columns:1fr;gap:14px}.door{min-height:210px}.door p{max-width:18ch}.dl svg{width:154px}.dr svg{width:166px}.ds svg{width:220px}.hero .in>div{padding-block:8px 22px}}
+@media(max-width:640px){.doors{grid-template-columns:1fr;gap:14px}.door{min-height:210px}.door p{max-width:18ch}.dl svg{width:154px}.dr svg{width:166px}.ds svg{width:200px}.dd svg{width:180px}.hero .in>div{padding-block:8px 22px}}
 @media(prefers-reduced-motion:no-preference){.door svg{transition:transform .25s ease-out}.door:hover svg{transform:translateY(-6px)}}
 .door:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 footer{padding-block:36px 40px;color:var(--dim);font-size:15px}
+.yt{display:grid;gap:10px;padding-top:28px}.yt form{display:flex;flex-wrap:wrap;gap:10px}.yt input{flex:1 1 240px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px;font-size:16px}.yt h2{font-size:21px}
 /* Đề của bạn */
 #lib{display:grid;gap:16px;padding-bottom:48px}#lib>p{max-width:70ch}#note:empty{display:none}#note{font-weight:700}
 .drop{display:grid;gap:4px;justify-items:center;text-align:center;border:2px dashed var(--pink);border-radius:18px;background:var(--side);padding:28px 16px;cursor:pointer}.drop input{margin-top:10px;width:min(100%,280px)}
@@ -75,3 +76,4 @@ mark{background:var(--mark);color:inherit;border-radius:4px;padding:2px 0}
  body.two #text,body.two #qs{overflow-y:auto;padding:20px 28px 60px 0}body.two #qs{border-left:1.5px solid var(--line);padding:20px 4px 60px 28px}
 }
 @media(max-width:899px){body.two #swap{display:flex}body.two[data-pane=q] #text,body.two[data-pane=t] #qs{display:none}}
+@media(max-width:560px){.nav a:nth-child(n+4){order:2}.nav button{order:1}.nav a,.nav button{padding-inline:9px}.dd svg{width:160px}}
