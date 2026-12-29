@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dictation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2612291459">
 </head>
-<body>
-<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html" aria-current="page">Dictation</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button"></button></nav>
+<body data-s="d">
+<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html" aria-current="page">Dictation</a><button id="dark" type="button"></button></nav>
 <main class="in page">
 <h1>Dictation</h1>
 <section class="yt"><form id="yt"><input type="text" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube để chép" required><button class="fill">Thêm video</button></form></section>
-<h2 class="sec">Chọn bài để chép</h2>
+<h2 class="sec">Bài của bạn</h2>
 <ul id="items" class="rows"></ul>
-<footer>Đề trên trang là đề tự soạn, không phải đề thi thật. Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Kết quả chỉ lưu trong trình duyệt này.</footer>
+<footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js"></script>
+<script src="site.js?v=2612291459"></script>
 <script>
-{const S=read('shadowing'),db=S.db||{},own=(S.own||[]).filter(l=>l.s.some(x=>x[0]));
+{const S=read('shadowing'),db=S.db||{},own=(S.own||[]).filter(l=>!String(l.a||'').startsWith('audio/')&&l.s.some(x=>x[0]));
  const row=(id,t,sub,n)=>{const k=Object.keys(db).filter(x=>x.startsWith(id+':')&&db[x]>=80).length;return`<li><a class="test" href="shadowing.html#dict=${encodeURIComponent(id)}"><span><b lang="en">${esc(t)}</b><small>${sub}, ${n} câu</small></span><span class="${k?'got':''}">${k?k+'/'+n:'Bắt đầu'}</span></a></li>`};
- const show=d=>{document.getElementById('items').innerHTML=own.map(l=>row(l.id,l.t,l.v?'Video YouTube':l.a?'Bài nghe':'Đoạn văn, giọng máy đọc',l.s.length)).join('')+d.filter(x=>!own.some(l=>l.id===x.id)).map(x=>row(x.id,x.t,'Bài nghe',x.lines.length)).join('')};
- show([]);load('listening').then(show,()=>{});
+ const show=()=>{document.getElementById('items').innerHTML=own.map(l=>row(l.id,l.t,l.v?'Video YouTube':l.a?'Bài nghe':'Đoạn văn, giọng máy đọc',l.s.length)).join('')||'<li class="dim" style="padding:20px 0">Chưa có bài nào. Dán link YouTube ở trên để thêm bài đầu tiên.</li>'};
+ show();
  document.getElementById('yt').onsubmit=e=>{e.preventDefault();location.href='shadowing.html#dyt='+encodeURIComponent(e.target.elements[0].value.trim())}}
 </script>
 </body>

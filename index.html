@@ -4,31 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Học IELTS</title>
-<meta name="description" content="Tự học IELTS: làm bài Listening, Reading có giải thích từng câu, và luyện shadowing với video YouTube.">
+<meta name="description" content="Tự học IELTS: thi thử Listening, Reading với đề của bạn, luyện shadowing và chép chính tả.">
 <script>if(/^#import=/.test(location.hash))location.replace('shadowing.html'+location.hash)</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2612291459">
 </head>
-<body>
-<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button"></button></nav>
+<body class="home">
+<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><button id="dark" type="button"></button></nav>
 <main class="in page">
 <h1>Hôm nay bạn học gì?</h1>
 <a class="btn fill" id="cont" href="tests.html" hidden></a>
 <ul class="rows menu">
-<li><a class="test" href="tests.html?s=listening"><span><b>Listening</b><small>Nghe và trả lời câu hỏi</small></span><span id="pl"></span></a></li>
-<li><a class="test" href="tests.html?s=reading"><span><b>Reading</b><small>Đọc và tìm dẫn chứng</small></span><span id="pr"></span></a></li>
-<li><a class="test" href="shadowing.html"><span><b>Shadowing</b><small>Nói theo từng câu của video YouTube</small></span><span id="ps"></span></a></li>
-<li><a class="test" href="dictation.html"><span><b>Dictation</b><small>Nghe rồi gõ lại từng câu</small></span><span id="pd"></span></a></li>
-<li><a class="test" href="mine.html"><span><b>Đề của bạn</b><small>Làm đề từ file PDF và MP3 trên máy</small></span><span id="po"></span></a></li>
+<li data-s="l"><a class="test" href="tests.html?s=listening"><span><b>Listening</b><small>Nghe và trả lời câu hỏi</small></span><span id="pl"></span></a></li>
+<li data-s="r"><a class="test" href="tests.html?s=reading"><span><b>Reading</b><small>Đọc và trả lời câu hỏi</small></span><span id="pr"></span></a></li>
+<li data-s="s"><a class="test" href="shadowing.html"><span><b>Shadowing</b><small>Nói theo từng câu của video YouTube</small></span><span id="ps"></span></a></li>
+<li data-s="d"><a class="test" href="dictation.html"><span><b>Dictation</b><small>Nghe rồi gõ lại từng câu</small></span><span id="pd"></span></a></li>
 </ul>
-<footer>Đề trên trang là đề tự soạn, không phải đề thi thật. Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Kết quả chỉ lưu trong trình duyệt này.</footer>
+<footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js"></script>
+<script src="site.js?v=2612291459"></script>
 <script>
-{const $=i=>document.getElementById(i),R=store(),own=read('shadowing').own?.length;if(own)$('ps').textContent=own+' bài';
- const nd=Object.values(read('shadowing').db||{}).filter(x=>x>=80).length;if(nd)$('pd').textContent=nd+' câu đúng';
- Promise.all(['listening','reading'].map(k=>load(k).then(d=>{const n=d.filter(x=>R[x.id]?.best!=null).length;if(n)$(k==='listening'?'pl':'pr').textContent=`${n}/${d.length} bài`;return d},()=>[]))).then(a=>{
-  const x=a.flat().find(x=>R[x.id]?.mode&&!R[x.id].done);if(x){$('cont').href='practice.html?id='+x.id;$('cont').textContent='Làm tiếp: '+x.t;$('cont').hidden=false}})}
+{const $=i=>document.getElementById(i),R=store(),own=(read('shadowing').own||[]).filter(l=>!String(l.a||'').startsWith('audio/'));if(own.length)$('ps').textContent=own.length+' bài';
+ const nd=Object.entries(read('shadowing').db||{}).filter(([k,x])=>x>=80&&own.some(l=>k.startsWith(l.id+':'))).length;if(nd)$('pd').textContent=nd+' câu đúng';
+ // Đếm đề đã thêm; tạo kho nếu chưa có, giống lib.js
+ const q=indexedDB.open('ielts',1);q.onupgradeneeded=()=>q.result.createObjectStore('files');
+ q.onsuccess=()=>{const k=q.result.transaction('files').objectStore('files').getAllKeys();k.onsuccess=()=>{
+  const T=[...new Set(k.result.filter(x=>x.endsWith('|pdf')).map(x=>x.split('|')[0].replace(/^(Reading \d+), Passage.*$/,'$1')))],r=T.filter(isRead).length,l=T.length-r;
+  $('pl').textContent=l?l+' đề':'Thêm đề';$('pr').textContent=r?r+' đề':'Thêm đề';
+  const x=T.find(t=>R['my:'+t]?.mode&&!R['my:'+t].done);if(x){$('cont').href='exam.html?id='+encodeURIComponent(x);$('cont').textContent='Làm tiếp: '+x;$('cont').hidden=false}}}}
 </script>
 </body>
 </html>

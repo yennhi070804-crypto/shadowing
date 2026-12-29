@@ -10,6 +10,10 @@
 <style>
 :root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#1c1c21;--dim:#5f606b;--line:#e2e3e8;--edge:#8d8f9b;--pink:#b8145a;--on:#fff;--side:#f5f5f7;--red:#d42a4a;--ok:#0a7048;--okbg:#e3f5eb;--mark:#ffe680;--w:880px}
 :root[data-theme=dark]{color-scheme:dark;--bg:#17171b;--card:#1e1e23;--ink:#f1f1f4;--dim:#a9aab6;--line:#34353d;--edge:#74768a;--pink:#ff93bd;--on:#2b0716;--side:#212127;--red:#ff8f9f;--ok:#7fdcae;--okbg:#17382a;--mark:#6b5200}
+/* Mỗi phần một màu: đậm cho chữ và nút, nhạt cho nền */
+:root{--l:#8a5200;--lt:#ffe9a8;--r:#1257a8;--rt:#cfe5ff;--s:#b8145a;--st:#ffd3e2;--d:#0a6b45;--dt:#c5efd5;--tint:var(--st)}
+:root[data-theme=dark]{--l:#ffcf66;--lt:#463613;--r:#8fc2ff;--rt:#17344f;--s:#ff93bd;--st:#4b1c33;--d:#7fdcae;--dt:#16402c}
+[data-s=l]{--pink:var(--l);--tint:var(--lt)}[data-s=r]{--pink:var(--r);--tint:var(--rt)}[data-s=s]{--pink:var(--s);--tint:var(--st)}[data-s=d]{--pink:var(--d);--tint:var(--dt)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1{font-size:20px;font-weight:800;margin:0;line-height:1.25}h2{font-size:24px;font-weight:800;line-height:1.2;margin:0}p{margin:0}
@@ -28,9 +32,9 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--pink);margin:0}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(16px,2.2vw,28px)}
 ol,ul{list-style:none;margin:0;padding:0}
-header{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+header{background:var(--tint);display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
 header h1{flex:1 1 200px}
-.tabs{display:flex;gap:2px;background:var(--side);border-radius:8px;padding:3px}.tabs button{border-color:transparent;color:var(--dim);min-height:40px}.tabs [aria-pressed=true]{background:var(--card);border-color:var(--line);color:var(--ink);font-weight:700}
+.tabs{display:flex;gap:2px;border-radius:8px;padding:3px}.tabs button{border-color:transparent;color:var(--ink);min-height:40px}.tabs [aria-pressed=true]{background:var(--card);border-color:transparent;color:var(--pink);font-weight:700}
 /* Phòng luyện */
 #tv{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}
 #vid{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;min-height:200px;width:100%}
@@ -71,15 +75,17 @@ li{display:flex;align-items:center}
 body[data-tab=dict] .sh,body[data-tab=listen] .sh,body:not([data-tab=dict]) .di{display:none!important}body[data-tab=listen] #talk:not(:has(#msg:not(:empty))){display:none}#top .row{flex:none;flex-wrap:nowrap;gap:0}li em.lo{color:var(--dim)}
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500}
 .chk label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
-.nav{display:flex;flex-wrap:wrap;gap:0 24px;border-bottom:1px solid var(--line);padding:4px max(16px,calc((100vw - var(--w))/2 + 16px))}
-.nav a,.nav button{display:flex;align-items:center;min-height:48px;padding:0;color:var(--dim);text-decoration:none;font-weight:500;background:none;border:0;border-radius:4px;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:0 24px;background:var(--tint);padding:4px max(16px,calc((100vw - var(--w))/2 + 16px))}
+.nav a,.nav button{display:flex;align-items:center;min-height:48px;padding:0;color:var(--ink);text-decoration:none;font-weight:500;background:none;border:0;border-radius:4px;white-space:nowrap}
 .nav b{font-weight:800;font-size:18px;color:var(--ink)}.nav a:hover,.nav button:hover{color:var(--pink)}.nav [aria-current]:not(:first-child){color:var(--pink);font-weight:700}.nav button{margin-left:auto}
-@media(max-width:720px){.nav{gap:0}.nav a:first-child{flex:1 0 calc(100% - 172px)}.nav a:nth-of-type(n+2){order:2;font-size:15px;min-height:44px}.nav a:nth-of-type(n+3){margin-left:auto}.nav a:last-of-type,.nav button{order:1;width:86px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}}
+@media(max-width:720px){.nav{gap:0}.nav a:first-child{flex:1 0 calc(100% - 86px)}.nav a:nth-of-type(n+2){order:2;font-size:15px;min-height:44px}.nav a:nth-of-type(n+3){margin-left:auto}.nav button{order:1;width:86px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}}
 summary{list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";margin-left:10px;font-size:22px;line-height:1;color:var(--pink)}[open]>summary::after{content:"−"}
 @media(max-width:600px){#sent{font-size:22px;gap:8px .3em;margin:4px 0 8px}.eyes{margin-top:6px}.eyes .q{padding-inline:8px}#tip{margin-top:4px}#talk{padding:12px 0}#tv{gap:8px;padding-top:8px}}
+body[data-view=study][data-tab=dict]{--pink:var(--d);--tint:var(--dt)}body[data-view=study][data-tab=listen]{--pink:var(--l);--tint:var(--lt)}
 /* Thư viện */
 .in{max-width:var(--w);margin-inline:auto;padding-inline:16px}
-.page{padding-block:clamp(28px,6vw,56px) 40px}.page h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.02em}#stat{color:var(--dim);margin:4px 0 20px}.page h2{font-size:18px}.page>h2{margin:32px 0 10px}
+.page{padding-block:clamp(28px,6vw,56px) 40px}.page h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.02em}.page{padding-top:0}.page h1{background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax);padding:20px 0 28px}
+#stat{color:var(--dim);margin:20px 0 10px}.page h2{font-size:18px}.page>h2{margin:32px 0 10px}
 #lessons{border-top:1px solid var(--line)}#lessons li{border-bottom:1px solid var(--line);min-height:68px}#lessons li button.it{padding-inline:0;border:0;color:var(--ink);background:none;font-weight:700;font-size:18px}#lessons .it:hover{color:var(--pink)}#lessons small{font-weight:400}#lessons .sq{border-color:transparent;color:var(--dim)}
 #other{margin:20px 0}#other>summary{font-weight:600}
 .link{display:flex;flex-wrap:wrap;gap:10px}.link input{flex:1 1 240px;min-height:48px}.link button{min-height:48px}
@@ -106,11 +112,11 @@ form.g{display:grid;gap:12px}
 @media(prefers-reduced-motion:no-preference){#hl.go{transition:transform .07s ease-out,width .07s ease-out,height .07s ease-out}.bar i{transition:width .3s}}
 </style>
 </head>
-<body>
+<body data-s="s">
 <header id="bar"><button class="sq" id="back" aria-label="Về danh sách bài"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg></button><h1 id="lt"></h1>
   <div class="tabs"><button data-tab="shadow">Shadowing</button><button data-tab="dict">Chép chính tả</button><button data-tab="listen">Nghe</button></div></header>
 <main>
-<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="dictation.html">Dictation</a><a href="mine.html">Đề của bạn</a><button id="nd" type="button"></button></nav><div class="in page"><h1>Shadowing</h1><p id="stat"></p>
+<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="dictation.html">Dictation</a><button id="nd" type="button"></button></nav><div class="in page"><h1>Shadowing</h1><p id="stat"></p>
   <div class="add"><form class="link" id="yl"><input type="text" id="yu" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây"><button class="fill">Thêm video</button></form>
   <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p></div>
   <div id="panel" class="card" hidden>
@@ -185,6 +191,7 @@ let S={les:'',i:0,mode:'echo',rate:1,mic:'',reps:'1',voice:'',cap:/Android/i.tes
 try{S={...S,...JSON.parse(localStorage.getItem('shadowing')||'{}')}}catch{}
 S.rate=[.5,.75,1,1.25,1.5].reduce((a,b)=>Math.abs(b-S.rate)<Math.abs(a-S.rate)?b:a);
 const theme=()=>{document.documentElement.dataset.theme=S.dark?'dark':'light';$('nd').textContent=S.dark?'Nền sáng':'Nền tối'};$('nd').onclick=()=>$('dark').click();theme();
+S.own=S.own.filter(l=>!String(l.a||'').startsWith('audio/')); // bài tự soạn của bản trước, đã bỏ
 delete S.key; // mã của bản trước, không dùng nữa
 const save=()=>{try{localStorage.setItem('shadowing',JSON.stringify(S))}catch{}};
 const all=()=>S.own,les=()=>S.own.find(l=>l.id===S.les)||S.own[0]||NONE,cur=()=>les().s[S.i]||les().s[0];
@@ -434,11 +441,10 @@ function takeImport(){
  const t=String(d.t||'').slice(0,80);addV(s,t?{t,auto:0}:{})}
 // Mở từ trang IELTS: #lesson=mã bài nghe, hoặc #yt=link YouTube
 async function takeLink(){
- const m=location.hash.match(/^#(lesson|yt|dict|dyt)=(.+)$/);if(!m)return;history.replaceState(null,'',location.pathname);
+ const m=location.hash.match(/^#(yt|dict|dyt)=(.+)$/);if(!m)return;history.replaceState(null,'',location.pathname);
  const D=m[1][0]==='d';S.from=D?'dict':'';S.tab=D?'dict':'shadow';
  if(m[1].endsWith('yt')){view('home');draw();$('yu').value=decodeURIComponent(m[2]);return $('yl').requestSubmit()}
- if(!S.own.some(l=>l.id===m[2]))try{const L=(await(await fetch('data/listening.json')).json()).find(l=>l.id===m[2]);
-  S.own.unshift({id:L.id,t:L.t,l:'Listening',a:L.audio,s:L.lines.map((x,i)=>[x[1].replace(/([,;:]) /g,'$1 / '),'','',...L.times[i]])})}catch{view('home');draw();return void($('ylMsg').textContent='Không tải được bài nghe. Kiểm tra mạng rồi thử lại.')}
+ if(!S.own.some(l=>l.id===m[2])){view('home');return draw()}
  const l=S.own.find(l=>l.id===m[2]),k=D?Math.max(0,l.s.findIndex((x,i)=>x[0]&&!(S.db[l.id+':'+i]>=80))):0;go(k,m[2])}
 addEventListener('hashchange',()=>{takeImport();takeLink()});
 $('ymake').onclick=()=>{const s=split(cues($('yx').value));if(!s.length)return void($('yMsg').textContent='Chưa thấy lời thoại. Hãy làm theo 3 bước ở trên, rồi dán vào ô “Dán vào đây”.');addV(s)};

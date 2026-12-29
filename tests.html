@@ -5,23 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Listening</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2612291459">
 </head>
 <body>
-<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="mine.html">Đề của bạn</a><button id="dark" type="button"></button></nav>
+<nav class="nav" aria-label="Các phần"><a href="./"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><button id="dark" type="button"></button></nav>
 <main class="in page">
 <h1 id="h"></h1>
-<ul id="items" class="rows"></ul>
-<ul class="rows" style="border-top:0"><li><a class="test" href="mine.html"><span><b>Đề của bạn</b><small id="od"></small></span><span>Chọn file</span></a></li></ul>
-<footer>Đề trên trang là đề tự soạn, không phải đề thi thật. Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Kết quả chỉ lưu trong trình duyệt này.</footer>
+<div id="lib">
+  <label class="drop" id="drop"><b id="dt"></b><span class="dim">Chọn tất cả file cùng một lần</span><input type="file" id="pick" multiple><span class="btn fill">Chọn file</span></label>
+  <p id="note" role="status"></p><ul id="tests"></ul>
+  <details id="how"><summary>Cách thêm đề</summary><ol id="ol"></ol></details>
+</div>
+<footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js"></script>
-<script>
-{const $=i=>document.getElementById(i),r=new URLSearchParams(location.search).get('s')==='reading',R=store();
- document.title=$('h').textContent=r?'Reading':'Listening';$(r?'nr':'nl').setAttribute('aria-current','page');
- $('od').textContent=r?'Làm bài đọc từ file PDF trên máy.':'Làm đề nghe từ file PDF và MP3 trên máy.';
- load(r?'reading':'listening').then(d=>{$('items').innerHTML=d.map(x=>{const s=R[x.id],n=count(x),b=s?.best!=null;
-  return`<li><a class="test" href="practice.html?id=${x.id}"><span><b lang="en">${esc(x.t)}</b><small>${esc((x.part?x.part+'. ':'')+x.kind)}. ${esc(x.lv)}, ${n} câu</small></span><span class="${b?'got':''}">${b?s.best+'/'+n:s?.mode?'Đang làm':'Làm bài'}</span></a></li>`}).join('')},()=>{$('items').innerHTML='<li style="padding:20px 4px">Không tải được danh sách bài. Kiểm tra mạng rồi mở lại trang.</li>'})}
-</script>
+<script src="site.js?v=2612291459"></script>
+<script type="module" src="mine.js?v=2612291459"></script>
 </body>
 </html>

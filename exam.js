@@ -1,7 +1,7 @@
-import {get,keys,flat,ways,SHORT} from './lib.js';
-import {open,parts,crop} from './parse.js';
+import {get,keys,flat,ways,SHORT} from './lib.js?v=2612291459';
+import {open,parts,crop} from './parse.js?v=2612291459';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const id=new URLSearchParams(location.search).get('id')||'',rid='my:'+id,READ=/^Reading \d+$/.test(id);
+const id=new URLSearchParams(location.search).get('id')||'',rid='my:'+id,READ=/^Reading( \d+$|: )/.test(id),LIST='tests.html?s='+(READ?'reading':'listening');$('exit').href=LIST;
 const mmss=t=>{t=Math.max(0,Math.floor(t||0));const h=Math.floor(t/3600);return(h?h+':'+String(Math.floor(t/60)%60).padStart(2,'0'):Math.floor(t/60))+':'+String(t%60).padStart(2,'0')};
 const read=()=>{try{return JSON.parse(localStorage.getItem('ielts')||'{}')||{}}catch{return{}}};
 const save=()=>{const A=read();A[rid]=R;try{localStorage.setItem('ielts',JSON.stringify(A))}catch{}};
@@ -25,10 +25,10 @@ const score=()=>Q.filter(q=>right(q.n)).length;
 
 // ---------- Mở đề
 async function boot(){
- $('name').textContent=document.title=id;const all=await keys(),list=READ?all.filter(k=>k.startsWith(id+', Passage')&&k.endsWith('|pdf')).sort():all.filter(k=>k===id+'|pdf');
+ $('name').textContent=document.title=id.replace(/^Reading: /,'');const all=await keys(),list=READ&&!id.includes(':')?all.filter(k=>k.startsWith(id+', Passage')&&k.endsWith('|pdf')).sort():all.filter(k=>k===id+'|pdf');
  if(!list.length)throw'Không còn file của đề này trong trình duyệt.';
  for(const k of list){const d=await open(await(await get(k)).data.arrayBuffer()),ps=await parts(d,READ);Object.assign(KEY,d.key);
-  for(const p of ps){p.d=d;if(READ)p.no=+k.match(/Passage (\d)/)[1];P.push(p)}}
+  for(const p of ps){p.d=d;if(READ)p.no=+(k.match(/Passage (\d)\b.*\|pdf$/)?.[1]||P.length+1);P.push(p)}}
  if(!P.length)throw'Trang không nhận ra câu hỏi trong file PDF này. File cần có các dòng dạng “Questions 1-7” và chữ chọn được, không phải ảnh chụp.';
  P.forEach((p,pi)=>p.groups.forEach(g=>{for(let n=g.a;n<=g.b;n++)Q.push({n,g,p:pi})}));
  if(!READ)for(const k of all){const[t,s]=k.split('|');if(t===id&&s!=='pdf')urls[s]=URL.createObjectURL((await get(k)).data)}
@@ -39,7 +39,7 @@ const parted=()=>P.filter(p=>urls[p.no]);
 const mins=()=>READ?20*P.length:Math.ceil((parted().reduce((s,p)=>s+(dur[p.no]||0),0)+120)/60);
 function intro(){
  $('exam').hidden=$('give').hidden=$('clock').hidden=$('orig').hidden=true;$('intro').hidden=false;const miss=READ?[]:P.filter(p=>!urls[p.no]).map(p=>p.no),au=parted().length;
- $('intro').innerHTML=`<h1>${esc(id)}</h1><p>${P.length} phần, ${Q.length} câu.${R.best!=null?` Lần tốt nhất: <b>${R.best}/${R.of}</b>.`:''}</p>${miss.length?`<p>Chưa có file nghe phần ${miss.join(', ')}. <a href="mine.html">Thêm file nghe</a></p>`:''}
+ $('intro').innerHTML=`<h1>${esc(id)}</h1><p>${P.length} phần, ${Q.length} câu.${R.best!=null?` Lần tốt nhất: <b>${R.best}/${R.of}</b>.`:''}</p>${miss.length?`<p>Chưa có file nghe phần ${miss.join(', ')}. <a href="${LIST}">Thêm file nghe</a></p>`:''}
  <ul><li><b>Thi thật:</b> ${READ?`${mins()} phút, hết giờ tự nộp bài.`:au?`khoảng ${mins()} phút. Các phần nghe tự phát nối nhau, chỉ một lần, không dừng được. Cuối giờ có 2 phút xem lại.`:'cần có file nghe.'}</li><li><b>Luyện tập:</b> không tính giờ${READ?'':', dừng và nghe lại tùy ý'}.</li><li>Bôi đen chữ trong bài để tô sáng. Bấm số câu ở dưới để nhảy tới câu đó.</li></ul>
  <div class="row"><button class="go" data-m="exam" ${READ||au?'':'disabled'}>Vào thi</button><button data-m="study">Luyện tập</button></div>`}
 $('intro').onclick=e=>{const m=e.target.closest('[data-m]')?.dataset.m;if(!m)return;R={best:R.best,of:R.of,ans:{},flag:{},mode:m};if(m==='exam')R.end=Date.now()+(READ?mins()*6e4:(parted().reduce((s,p)=>s+(dur[p.no]||0),0)+120)*1000);save();start();if(m==='exam'&&!READ)chain(0)};
@@ -131,7 +131,7 @@ setInterval(tick,500);$('clock').onclick=()=>{hide=!hide;tick()};
 const au=new Audio();let link=null;
 function chain(i){const p=parted()[i];if(!p){link=null;$('live').textContent='Đã hết bài nghe. Xem lại câu trả lời.';R.end=Math.min(R.end,Date.now()+12e4);save();return}
  link=i;au.src=urls[p.no];au.playbackRate=1;au.play().catch(()=>{$('warn').innerHTML='Trình duyệt chặn tự phát. <button type="button" id="again">Phát bài nghe</button>';$('again').onclick=()=>{$('warn').textContent='';au.play()}});$('live').textContent='Đang phát phần '+p.no;const k=P.indexOf(p);if(k!==at)show(k)}
-function audio0(){const ex=R.mode==='exam'&&!R.done,p=P[at];$('live').hidden=READ||!ex;$('aud').hidden=READ||ex||!urls[p.no];if(!READ&&!ex&&urls[p.no]&&au.dataset.p!==String(p.no)){au.dataset.p=p.no;au.src=urls[p.no]}if(!READ&&!urls[p.no]&&!ex){au.pause();$('warn').innerHTML=`Chưa có file nghe phần ${p.no}. <a href="mine.html">Thêm file nghe</a>`}else if(!READ&&/Chưa có file/.test($('warn').textContent))$('warn').textContent=''}
+function audio0(){const ex=R.mode==='exam'&&!R.done,p=P[at];$('live').hidden=READ||!ex;$('aud').hidden=READ||ex||!urls[p.no];if(!READ&&!ex&&urls[p.no]&&au.dataset.p!==String(p.no)){au.dataset.p=p.no;au.src=urls[p.no]}if(!READ&&!urls[p.no]&&!ex){au.pause();$('warn').innerHTML=`Chưa có file nghe phần ${p.no}. <a href="${LIST}">Thêm file nghe</a>`}else if(!READ&&/Chưa có file/.test($('warn').textContent))$('warn').textContent=''}
 const bar=()=>{$('pp').textContent=au.paused?'Nghe':'Dừng';if(au.duration)$('seek').max=au.duration;$('seek').value=au.currentTime;$('tm').textContent=mmss(au.currentTime)+' / '+mmss(au.duration||0)};
 for(const k of['play','pause','timeupdate','loadedmetadata','seeked'])au.addEventListener(k,bar);
 au.addEventListener('ended',()=>{if(link!=null&&!R.done)chain(link+1)});au.addEventListener('error',()=>{if(au.src)$('warn').textContent='Không phát được file nghe này.';if(link!=null&&!R.done)chain(link+1)});
@@ -152,4 +152,4 @@ $('hl').onclick=()=>{if(!sel)return;const r=sel,root=r.commonAncestorContainer.n
  const so=r.startOffset,eo=r.endOffset,sc=r.startContainer,ec=r.endContainer;for(let t of T){const a=t===sc?so:0,b=t===ec?eo:t.length;if(b<=a)continue;if(b<t.length)t.splitText(b);if(a)t=t.splitText(a);const m=document.createElement('mark');t.replaceWith(m);m.append(t)}getSelection().removeAllRanges()};
 $('pane').addEventListener('click',e=>{const m=e.target.closest('mark');if(m&&getSelection().isCollapsed)m.replaceWith(...m.childNodes)});
 
-boot().then(()=>{if(R.done){findLines();start()}}).catch(e=>{$('intro').innerHTML=`<h1>Chưa mở được đề</h1><p>${typeof e==='string'?esc(e):'Không đọc được file PDF này.'}</p><p><a class="b" href="mine.html">Về Đề của bạn</a></p>`;if(typeof e!=='string')console.error(e)});
+boot().then(()=>{if(R.done){findLines();start()}}).catch(e=>{$('intro').innerHTML=`<h1>Chưa mở được đề</h1><p>${typeof e==='string'?esc(e):'Không đọc được file PDF này.'}</p><p><a class="b" href="${LIST}">Về danh sách đề</a></p>`;if(typeof e!=='string')console.error(e)});
