@@ -82,6 +82,9 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 summary{list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";margin-left:10px;font-size:22px;line-height:1;color:var(--pink)}[open]>summary::after{content:"−"}
 @media(max-width:600px){#sent{font-size:22px;gap:8px .3em;margin:4px 0 8px}.eyes{margin-top:6px}.eyes .q{padding-inline:8px}#tip{margin-top:4px}#talk{padding:12px 0}#tv{gap:8px;padding-top:8px}}
 body[data-view=study][data-tab=dict]{--pink:var(--d);--tint:var(--dt)}body[data-view=study][data-tab=listen]{--pink:var(--l);--tint:var(--lt)}
+body[data-tab=dict] #sent{font-size:clamp(20px,2.2vw,28px);gap:8px .35em;margin:4px 0 8px}body[data-tab=dict] #sent small{font-size:14px;margin-top:2px}body[data-tab=dict] .eyes{margin-top:4px}
+body[data-tab=dict] #talk{padding:8px 0 16px;gap:8px}body[data-tab=dict] #msg{order:-1;display:block;min-height:36px;width:100%;max-width:none;text-align:left;color:var(--ink);scroll-margin:16px}body[data-tab=dict] #msg b{display:inline;font-size:22px;margin-right:6px}body[data-tab=dict] #msg.top{color:var(--ok)}
+#scrub{flex:1 0 100%;display:flex;align-items:center;gap:12px;max-width:820px;margin-inline:auto}#scrub input{flex:1}#posT{font-variant-numeric:tabular-nums;font-size:14px;color:var(--dim);white-space:nowrap}#back2{white-space:nowrap}body[data-tab=listen] #scrub{display:none}#ctl{padding-top:4px}
 /* Thư viện */
 .in{max-width:var(--w);margin-inline:auto;padding-inline:16px}
 .page{padding-block:clamp(28px,6vw,56px) 40px}.page h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.02em}.page{padding-top:0}.page h1{background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax);padding:20px 0 28px}
@@ -160,7 +163,7 @@ form.g{display:grid;gap:12px}
       <p id="msg" role="status"></p>
       <div class="row sh"><button id="mine" hidden>Nghe lại tôi</button><button id="both" hidden>So với mẫu</button></div>
     </div>
-    <div id="ctl"><div id="go"><button class="sq q" id="prev" aria-label="Câu trước"><svg viewBox="0 0 24 24"><path d="M18 5l-9 7 9 7zM6 5v14" fill="currentColor"/></svg></button>
+    <div id="ctl"><div id="scrub"><button class="q" id="back2" type="button">Lùi 2 giây</button><input type="range" id="pos" min="0" max="1000" value="0" aria-label="Vị trí trong câu"><span id="posT"></span></div><div id="go"><button class="sq q" id="prev" aria-label="Câu trước"><svg viewBox="0 0 24 24"><path d="M18 5l-9 7 9 7zM6 5v14" fill="currentColor"/></svg></button>
       <button id="play" class="fill"><svg viewBox="0 0 24 24"><path id="pi" fill="currentColor"/></svg><span></span></button>
       <button class="sq q" id="next" aria-label="Câu sau"><svg viewBox="0 0 24 24"><path d="M6 5l9 7-9 7zM18 5v14" fill="currentColor"/></svg></button></div>
       <div id="spd" role="group" aria-label="Tốc độ"><button data-r="0.5">0,5×</button><button data-r="0.75">0,75×</button><button data-r="1">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button></div></div>
@@ -216,7 +219,7 @@ const say=h=>{$('msg').innerHTML=h;$('msg').className=/^<b>100%/.test(h)?'top':'
 const label=()=>{const li=S.tab==='listen';$('play').lastElementChild.textContent=busy==='play'||busy==='all'?'Dừng':li?'Nghe liền mạch':'Nghe câu này';
  document.querySelectorAll('#spd button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===S.rate));
  $('pi').setAttribute('d',$('play').lastElementChild.textContent==='Dừng'?'M6 5h12v14H6z':'M7 4l13 8-13 8z');
- $('recT').textContent=busy==='rec'?'Đang thu. Bấm để dừng':busy==='wait'?'Đang chấm…':'Bấm để thu giọng bạn';$('rec').disabled=busy==='wait';$('rec').toggleAttribute('data-on',busy==='rec');
+ $('recT').textContent=busy==='rec'?'Đang thu. Bấm để dừng':busy==='wait'?'Đang chấm…':'Bấm để thu giọng bạn';$('rec').disabled=busy==='wait';$('pos').disabled=$('back2').disabled=busy==='rec'||busy==='wait';$('rec').toggleAttribute('data-on',busy==='rec');
  $('mine').hidden=$('both').hidden=!take;$('all').textContent=busy==='all'?'Dừng':'Phát lần lượt, chừa lượt cho tôi'};
 // Phiên âm: từ điển CMU, tải một lần rồi đổi sang IPA
 let cmu=null;
@@ -240,16 +243,21 @@ function sent(){
   return`<button data-w="${esc(w)}" class="${c}"><span>${esc(h?mask(w,dHint[i]||0):w)}</span>${h?`<small>${letters(w)}</small>`:S.ipa?`<small>${esc(ipa(w))}</small>`:''}</button>`}).join('')}
 const chips=ok=>{$('chips').innerHTML=cur()[0]&&busy==='rec'?words().map((w,i)=>`<span class="${ok?.[i]?'k':''}">${ok?.[i]?esc(w):'•'.repeat(Math.max(1,norm(w).length))}</span>`).join(''):''};
 // Ô vàng trượt tới từ thứ n; n = -1 thì ẩn
-function hi(n){
+const hi=n=>hiAt(n);
+function hiAt(n){
  const box=$('sent'),bs=box.querySelectorAll('button'),e=bs[n];let h=$('hl');
  if(!e){h?.remove();return bs.forEach(b=>b.classList.remove('on'))}
  if(e.classList.contains('on')&&h)return;
  bs.forEach(b=>b.classList.toggle('on',b===e));
  if(!h){h=document.createElement('i');h.id='hl';box.append(h)}else h.className='go';
  h.style.cssText=`opacity:1;width:${e.offsetWidth}px;height:${e.offsetHeight}px;transform:translate(${e.offsetLeft}px,${e.offsetTop}px)`}
+// Thanh tua: vị trí 0 đến 1 trong câu đang mở. Câu không có video thì ước độ dài theo số từ
+let drag=false;const span=()=>{const c=cur();return les().v?Math.max(.4,endOf(S.i)-c[3]):Math.max(1,words().length*.4)};
+const posText=f=>{const n=x=>x.toFixed(1).replace('.',',');$('posT').textContent=les().v?`${n(f*span())} / ${n(span())} giây`:''};
+const prog=f=>{if(drag)return;f=Math.min(1,Math.max(0,f||0));$('pos').value=Math.round(f*1000);posText(f)};
 // Từ đang đọc ở giây t của video, ước theo độ dài từ và chỗ ngắt hơi
 function track(t){
- const c=cur();if(!c[0])return;const a=c[3]+.1,b=endOf(S.i),ws=words(),w=wt(ws);
+ const c=cur();prog((t-c[3])/(endOf(S.i)-c[3]));if(!c[0])return;const a=c[3]+.1,b=endOf(S.i),ws=words(),w=wt(ws);
  w[w.length-1]=norm(ws[ws.length-1]).length+1.5;
  let p=(t-a)/Math.max(.2,b-a)*w.reduce((x,y)=>x+y,0),i=0;while(i<w.length-1&&p>=w[i])p-=w[i++];hi(i)}
 function stats(){
@@ -272,10 +280,10 @@ function draw(){
  const e=$('list').children[S.i];if(e)$('list').scrollTop=e.offsetTop-$('list').clientHeight/3;
  $('lessons').innerHTML=all().map(l=>{const n=l.s.filter((_,i)=>S.best[l.id+':'+i]>=80||S.self[l.id+':'+i]).length;
   return`<li><button class="it" data-l="${esc(l.id)}" aria-current="${l.id===L.id}"><span>${esc(l.t)}<small>${l.v?'Video, ':esc(l.l)+', '}${l.s.length} câu</small></span><em>${n?n+'/'+l.s.length:''}</em></button>${`<button class="sq" data-x="${esc(l.id)}" aria-label="Xóa bài ${esc(l.t)}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`}</li>`}).join('')||'<li style="color:var(--dim)">Chưa có bài nào. Dán link YouTube ở trên để tạo bài đầu tiên.</li>';
- if(S.view==='study')video();editor();stats();sent();chips(miss);label();save()}
+ posText($('pos').value/1000);if(S.view==='study')video();editor();stats();sent();chips(miss);label();save()}
 function hush(){tok++;try{speechSynthesis.cancel()}catch{}try{tts?.stop()}catch{}halt();player.pause();pausing?.();aud.pause();hi(-1)}
 function go(i,l){if(busy==='wait')return;if(busy==='rec')stopRec(true);hush();busy=null;if(l)S.les=l;S.i=i;fresh();say('');if(l)view('study');draw()}
-function fresh(){miss=dOk=null;dShow=dTold=false;dHint={};$('dt').value='';dropTake()}
+function fresh(){miss=dOk=null;dShow=dTold=false;dHint={};$('dt').value='';dropTake();drag=false;prog(0)}
 function dropTake(){if(take)URL.revokeObjectURL(take);take=null}
 
 function loadVoices(){
@@ -285,8 +293,9 @@ function loadVoices(){
  $('voice').innerHTML=voices.map(v=>{const c=v.lang.slice(3,5).toUpperCase();return`<option value="${esc(v.voiceURI)}">${esc((nm[c]||v.lang)+': '+v.name.replace(/^(Microsoft|Google) /,'').replace(/ - English.*| \(.*\)/,''))}</option>`}).join('')+(tts||!voices.length?`<option value="claude">${tts?'Giọng Claude':'Mặc định của máy'}</option>`:'');
  $('voice').value=S.voice;if($('voice').selectedIndex<0)$('voice').selectedIndex=0}
 // Đọc một đoạn, tô từng từ; true nếu phát được
-function speak(text,mark){
- if(mark&&les().v)return clip();if(mark&&les().a)return aclip();
+function speak(text,mark,f=0){
+ if(mark&&les().v)return clip(f);if(mark&&les().a)return aclip();
+ const full=text.split(' '),k=mark?Math.min(full.length-1,Math.floor(f*full.length)):0,hi=n=>{hiAt(n<0?n:n+k);if(mark&&n>=0)prog((n+k+1)/full.length)};text=full.slice(k).join(' ');
  const my=tok,ws=text.split(' '),starts=[];let p=0;ws.forEach(w=>{starts.push(p);p+=w.length+1});
  let timer,real=false;
  const est=()=>{if(!mark)return;const t0=performance.now(),cps=14.5*S.rate;timer=setInterval(()=>{if(real||my!==tok)return clearInterval(timer);const c=(performance.now()-t0)/1000*cps;hi(Math.min(ws.length-1,starts.filter(s=>s<=c).length-1))},60)};
@@ -301,11 +310,12 @@ function speak(text,mark){
   u.onboundary=e=>{if(mark&&my===tok&&(!e.name||e.name==='word')){real=true;hi(starts.filter(s=>s<=e.charIndex).length-1)}};
   u.onend=()=>end(true);u.onerror=()=>end(my!==tok);speechSynthesis.speak(u)})}
 const NOVOICE='Máy chưa phát được giọng tiếng Anh. Thử chọn giọng khác, hoặc mở trang bằng Chrome, Edge hay Safari.';
-async function play(){
+async function play(f){
+ f=typeof f==='number'?f:null; // f: nghe từ vị trí này trong câu
  if(busy==='rec'||busy==='wait')return;if(S.tab==='listen')return les().v?listen():playAll();
- const was=busy;hush();busy=null;if(was==='play'||was==='all')return label();
- busy='play';label();const my=tok;let ok=true;
- for(let n=0;n<+S.reps&&my===tok;n++){if(n)await wait(500);if(my!==tok)return;if(!(ok=await speak(plain(cur()[0]),true))){if(my===tok)say(fail());break}}
+ const was=busy;hush();busy=null;if(f==null&&(was==='play'||was==='all'))return label();
+ prog(f);busy='play';label();const my=tok;let ok=true;
+ for(let n=0;n<+S.reps&&my===tok;n++){if(n)await wait(500);if(my!==tok)return;if(!(ok=await speak(plain(cur()[0]),true,n?0:f||0))){if(my===tok)say(fail());break}}
  if(my===tok){busy=null;label();if(ok)heardOne()}}
 const heardOne=()=>{if(S.auto&&S.tab==='shadow'&&S.mode==='echo'&&!busy)rec();else if(S.tab==='dict')$('dt').focus()};
 async function listen(){
@@ -361,17 +371,17 @@ setInterval(()=>{
  if(free){if(k>=0&&k!==S.i)move(k);if(t>=cur()[3])track(t);return}
  const e=endOf(S.i);if(t>=e-EARLY&&t<e+.8){halt();hi(-1);return heardOne()}
  if(k>=0&&k!==S.i)move(k);track(t)},40);
-async function clip(){
- const my=tok,l=les(),c=cur(),a=c[3],b=endOf(S.i);
+async function clip(f=0){
+ const my=tok,c=cur(),b=endOf(S.i),a=Math.max(c[3],Math.min(c[3]+f*(b-c[3]),b-.3));
  await video();if(my!==tok)return true;if(!yt||ytErr)return false;
  setRate();clipOn++;
  yt.seekTo(a,true);yt.playVideo();
- return new Promise(res=>{let on=false;const t0=performance.now(),iv=setInterval(()=>{
+ return new Promise(res=>{let on=false,t1=0;const t0=performance.now(),iv=setInterval(()=>{
   const end=r=>{clearInterval(iv);clipOn--;if(my===tok){halt();hi(-1)}res(r)};
   if(my!==tok)return end(true);if(ytErr)return end(false);
   const t=now(),st=yt.getPlayerState();
-  if(!on){if(st===1&&t>=a-.6&&t<b-EARLY){on=true;known()}else if(performance.now()-t0>40000)end(false);return}
-  if(t>=b-EARLY||st===0||st===2)return end(true);
+  if(!on){if(st===1&&t>=a-.6&&t<Math.min(b-EARLY,a+1.5)&&(!f||performance.now()-t0>250)){on=true;t1=performance.now();known()}else if(performance.now()-t0>40000)end(false);return}
+  if(t>=b-EARLY||st===0||st===2&&performance.now()-t1>400)return end(true);
   track(t)},40)})}
 // Bài có file nghe: phát đúng đoạn của câu
 async function aclip(){
@@ -536,7 +546,10 @@ function meter(r){
   g.clearRect(0,0,c.width,112);h.forEach((v,i)=>{const y=Math.max(5,Math.min(108,v*160));g.fillRect(i*12,56-y/2,7,y)})};r.raf=requestAnimationFrame(f)}
 
 // Sự kiện
-$('play').onclick=play;$('rec').onclick=()=>rec();$('mine').onclick=()=>compare();$('both').onclick=()=>compare(true);$('all').onclick=playAll;
+$('play').onclick=()=>play();
+$('pos').oninput=()=>{drag=true;posText($('pos').value/1000)};$('pos').onchange=()=>{drag=false;const f=$('pos').value/1000;play(f>.97?0:f)};
+$('back2').onclick=()=>play(Math.max(0,$('pos').value/1000-2/span()));
+$('rec').onclick=()=>rec();$('mine').onclick=()=>compare();$('both').onclick=()=>compare(true);$('all').onclick=playAll;
 $('done').onclick=()=>{if(busy)return;mark();S.self[key(S.i)]=1;if(S.i<les().s.length-1){jump(S.i+1)}else{draw();say('Đã xong câu cuối. Chọn một bài khác để luyện tiếp.')}};
 const jump=i=>{if(busy==='wait'||i<0||i>=les().s.length)return;go(i);play()};
 $('prev').onclick=()=>jump(S.i-1);$('next').onclick=()=>jump(S.i+1);
@@ -560,11 +573,15 @@ $('spd').onclick=e=>{const b=e.target.closest('button');if(b){S.rate=+b.dataset.
 $('back').onclick=()=>{if(busy==='wait')return;if(busy==='rec')stopRec(true);hush();busy=null;view('home');if(S.from==='dict')return void(location.href='dictation.html');draw()};
 $('bar').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b||busy==='wait')return;S.tab=b.dataset.tab;go(S.i)};
 $('work').addEventListener('click',e=>{const b=e.target.closest('[data-eye]');if(b&&busy!=='rec'){S[b.dataset.eye]=!S[b.dataset.eye];draw()}});
+const tell=h=>{say(h);$('msg').scrollIntoView({block:'nearest'})};
 $('df').onsubmit=e=>{e.preventDefault();
  // Đã đúng hết thì Enter lần nữa sang câu sau
- if(dTold&&dOk?.every(Boolean)&&S.i<les().s.length-1)return jump(S.i+1);if(!cur()[0]||!$('dt').value.trim())return;const q=score(plain(cur()[0]),$('dt').value),ws=words(),told=ws.filter((w,i)=>(dHint[i]||0)>=letters(w)&&letters(w)).length;dOk=q.ok;dTold=true;
+ if(dTold&&dOk?.every(Boolean)&&S.i<les().s.length-1)return jump(S.i+1);
+ if(!cur()[0]){tell('Video này chưa có lời thoại nên trang chưa chấm được. '+(les().v?'<button type="button" class="fill" id="addx">Thêm lời thoại</button>':''));if($('addx'))$('addx').onclick=()=>$('getx').click();return}
+ if(!$('dt').value.trim()){tell('Bạn chưa gõ gì. Nghe câu này rồi gõ lại vào ô bên dưới.');return $('dt').focus()}
+ const q=score(plain(cur()[0]),$('dt').value),ws=words(),told=ws.filter((w,i)=>(dHint[i]||0)>=letters(w)&&letters(w)).length;dOk=q.ok;dTold=true;
  const all=q.ok.every(Boolean),pct=told?Math.min(q.pct,Math.round(100*q.ok.filter((k,i)=>k&&(dHint[i]||0)<letters(ws[i])).length/ws.length)):q.pct;if(!dShow)mark(pct);draw();
- say(`<b>${pct}%</b> ${all?told?'Đúng hết, trong đó '+told+' từ được gợi ý nên không tính điểm.':S.i<les().s.length-1?'Đúng hết. Bấm Enter lần nữa để sang câu sau.':'Đúng hết. Đây là câu cuối của bài.':'Từ gạch đỏ là từ còn thiếu hoặc sai. Nghe lại, hoặc bấm gợi ý.'}`)};
+ tell(`<b>${pct}%</b> ${all?told?'Đúng hết, trong đó '+told+' từ được gợi ý nên không tính điểm.':S.i<les().s.length-1?'Đúng hết. Bấm Enter lần nữa để sang câu sau.':'Đúng hết. Đây là câu cuối của bài.':'Từ gạch đỏ là từ còn thiếu hoặc sai. Nghe lại, hoặc bấm gợi ý.'}`)};
 // Gõ đúng từ nào thì từ đó hiện ra ngay
 $('dt').addEventListener('input',()=>{if(!cur()[0]||S.tab!=='dict')return;dTold=false;dOk=$('dt').value.trim()?score(plain(cur()[0]),$('dt').value).ok:null;sent()});
 // Gợi ý cho từ đầu tiên chưa ra

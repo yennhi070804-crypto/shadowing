@@ -1,5 +1,5 @@
-import {get,keys,flat,ways,SHORT} from './lib.js?v=2612291459';
-import {open,parts,crop} from './parse.js?v=2612291459';
+import {get,keys,flat,ways,SHORT} from './lib.js?v=2612300545';
+import {open,parts,crop} from './parse.js?v=2612300545';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const id=new URLSearchParams(location.search).get('id')||'',rid='my:'+id,READ=/^Reading( \d+$|: )/.test(id),LIST='tests.html?s='+(READ?'reading':'listening');$('exit').href=LIST;
 const mmss=t=>{t=Math.max(0,Math.floor(t||0));const h=Math.floor(t/3600);return(h?h+':'+String(Math.floor(t/60)%60).padStart(2,'0'):Math.floor(t/60))+':'+String(t%60).padStart(2,'0')};
