@@ -7,6 +7,7 @@ Trang tĩnh, không cần build. Chạy tại https://yennhi070804-crypto.github
 - `mine.html`: chuyển địa chỉ cũ sang `tests.html`
 - `exam.html`, `exam.js`, `exam.css`: phòng thi; `parse.js`, `lib.js`: dựng câu hỏi từ file PDF
 - `shadowing.html`: luyện shadowing và chép chính tả
+- `vocab.js`: cụm từ, từ mới và nghĩa cho phần "Từ hay trong câu"
 - `dictation.html`: danh sách bài chép chính tả, phần chép nằm trong `shadowing.html`
 - `version.sh`: chạy trước mỗi lần đăng để trình duyệt tải đúng CSS và JS mới; `update.js` so với `version.txt` để tự tải bản mới
 - `vendor/pdfjs/`: PDF.js của Mozilla, giấy phép Apache 2.0
