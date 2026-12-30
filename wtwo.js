@@ -1,43 +1,103 @@
 // Bài học Writing Task 2. Đề và bài mẫu đều tự soạn
 (self.WR??=[]).push(String.raw`
-# t2-start :: 2 :: Bắt đầu với Task 2 :: Nhận ra dạng đề, chia 40 phút, lập dàn ý
-= Đề thi và các dạng
-Task 2 là bài luận ít nhất 250 từ, làm trong khoảng 40 phút. Nó chiếm **hai phần ba** điểm Writing, nên nhiều người làm Task 2 trước.
-## Nhìn câu hỏi, biết ngay dạng
-| Câu hỏi cuối đề | Dạng |
-| To what extent do you agree or disagree? | Đồng ý hay không |
-| Discuss both views and give your own opinion. | Bàn hai quan điểm |
-| Do the advantages outweigh the disadvantages? | Lợi và hại |
-| What problems ...? What solutions ...? | Vấn đề và giải pháp |
-| Is this a positive or negative development? | Tốt hay xấu |
-| Hai câu hỏi khác nhau (Why ...? How ...?) | Hai câu hỏi |
-## Bốn tiêu chí chấm
-| Tiêu chí | Nói đơn giản là |
-| Task Response | Trả lời đúng câu hỏi, có ý kiến rõ, ý có giải thích |
-| Coherence and Cohesion | Mỗi đoạn một ý, các câu nối nhau |
-| Lexical Resource | Từ đúng chủ đề, dùng đúng cụm |
-| Grammatical Range and Accuracy | Nhiều kiểu câu, ít lỗi |
-= Khung bài
-## Khung 4 đoạn
-1. **Mở bài** (2 câu): viết lại đề, rồi nêu câu trả lời của bạn.
-2. **Thân bài 1** (5 đến 6 câu): ý chính thứ nhất.
-3. **Thân bài 2** (5 đến 6 câu): ý chính thứ hai.
-4. **Kết bài** (1 đến 2 câu): nhắc lại câu trả lời bằng từ khác.
-## Chia 40 phút
-| Phút | Việc |
-| 0 đến 3 | Đọc kỹ đề, gạch chân từ khoá, xác định dạng |
-| 3 đến 8 | Lập dàn ý: 2 ý chính, mỗi ý có giải thích và ví dụ |
-| 8 đến 35 | Viết |
-| 35 đến 40 | Soát lỗi |
-= Tìm ý
-## Tìm ý khi bí
-Thử nghĩ ý theo từng nhóm: **cá nhân, gia đình, xã hội, kinh tế, môi trường, sức khoẻ, giáo dục**. Với mỗi nhóm hỏi: lợi gì, hại gì?
-> Đề: Should cities ban cars from their centres? :: Sức khoẻ: không khí sạch hơn. Kinh tế: cửa hàng có thể mất khách. Môi trường: ít khí thải.
-Chọn ý **dễ giải thích nhất**, không cần ý độc đáo nhất.
-= Kiểm tra
-## Tự kiểm tra
-?? "Some people think homework is useful. Others disagree. Discuss both views and give your own opinion." Đây là dạng gì? :: Lợi và hại;;*Bàn hai quan điểm;;Hai câu hỏi :: Có "Discuss both views".
-?? Việc đầu tiên sau khi đọc đề là gì? :: Viết mở bài ngay;;*Lập dàn ý;;Đếm từ :: Có dàn ý thì không bị lạc đề giữa chừng.
+# t2-start :: 2 :: Task 2: tổng quan và cách lên ý :: Các dạng đề, 4 bước làm bài, cách lên ý, đoạn P-E-E-L
+= Task 2 là gì
+Task 2 là bài luận nêu quan điểm về một vấn đề xã hội: **40 phút, tối thiểu 250 từ**. Task 2 tính gấp đôi Task 1, nên đây là phần quyết định điểm Writing.
+## Được chấm thế nào
+| Tiêu chí | Giám khảo xem gì | Để đạt band 7 |
+| **Task Response** (trả lời đề) | Trả lời đủ mọi phần của đề, quan điểm rõ | Quan điểm rõ từ mở bài đến kết bài; mỗi ý có giải thích và ví dụ |
+| **Coherence and Cohesion** (mạch lạc) | Chia đoạn, sắp xếp ý, từ nối | Mỗi đoạn 1 ý chính; từ nối đa dạng nhưng không lạm dụng |
+| **Lexical Resource** (từ vựng) | Vốn từ, kết hợp từ, chính tả | Dùng được cụm từ tự nhiên và từ ít phổ biến, ít lỗi |
+| **Grammatical Range and Accuracy** (ngữ pháp) | Đa dạng cấu trúc, độ chính xác | Nhiều câu phức; nhiều câu không có lỗi |
+! Ghi nhớ: viết hay mà trả lời thiếu một phần của đề thì điểm Task Response vẫn bị giới hạn.
+= Các dạng đề
+Nhìn vào **câu hỏi cuối đề** là biết dạng bài.
+| Dạng | Câu hỏi cuối đề | Bài phải làm |
+| **1. Opinion** | To what extent do you agree or disagree? | Nêu rõ mình đồng ý đến mức nào và vì sao |
+| **2. Discussion** | Discuss both views and give your own opinion. | Trình bày cả 2 quan điểm và nêu ý kiến của mình |
+| **3. Advantages, Disadvantages** | What are the advantages and disadvantages? Do the advantages outweigh the disadvantages? | Nêu lợi và hại; đề có outweigh thì phải chọn bên nào hơn |
+| **4. Problem / Cause, Solution** | What problems does this cause? What are the causes? What can be done? | Nêu vấn đề (hoặc nguyên nhân) và giải pháp |
+| **5. Two-part question** | Why is this happening? Is this a positive or negative development? | Trả lời lần lượt từng câu hỏi |
+! Mẹo: đề có 2 câu hỏi nhưng là lợi và hại, hay nguyên nhân và giải pháp, thì theo dạng 3 hoặc 4. Chỉ những đề có 2 câu hỏi khác kiểu mới là dạng 5.
+Câu "Is this a positive or negative development?" cũng hay **đứng một mình**. Trang này có bài riêng cho kiểu đó: Tốt hay xấu.
+= 4 bước làm bài
+| Bước | Thời gian | Làm gì |
+| **B1. Phân tích đề** | 3 phút | Gạch 3 thứ: chủ đề, ý cụ thể của đề, câu hỏi (dạng bài) |
+| **B2. Lên ý và dàn bài** | 5 phút | Chọn 2 ý chính, mỗi ý ghi: vì sao → kết quả → ví dụ |
+| **B3. Viết** | 30 phút | Mở bài 2 đến 3 câu, 2 thân bài mỗi đoạn 5 đến 7 câu, kết bài 1 đến 2 câu |
+| **B4. Soát lỗi** | 2 phút | Đuôi -s/-es, thì, mạo từ, chủ ngữ với động từ, chính tả |
+## Ví dụ bước 1
+Q Some people think that governments should tax sugary drinks in order to improve public health. To what extent do you agree or disagree?
+- **Chủ đề:** thuế đồ uống có đường.
+- **Ý cụ thể:** để cải thiện sức khoẻ cộng đồng. Cả bài phải xoay quanh sức khoẻ.
+- **Câu hỏi:** To what extent, vậy là dạng Opinion.
+! Lỗi lạc đề: viết về đồ ăn nhanh nói chung, hoặc chỉ nói thuế giúp chính phủ có thêm tiền mà không nối với sức khoẻ.
+= Cách lên ý
+Bạn không cần ý "hay". Bạn cần **2 ý rõ ràng và phát triển được** thành một đoạn. Không cần học thuộc bài mẫu.
+## Cách 1. Lướt 6 góc nhìn
+Hầu hết đề đều nghĩ được ý từ 6 góc này. Lướt qua rồi chọn 2 góc dễ viết nhất.
+| Góc nhìn | Câu hỏi gợi ý |
+| Sức khoẻ | Ảnh hưởng tốt hay xấu tới sức khoẻ thế nào? |
+| Tiền bạc, kinh tế | Ai tốn tiền, ai được lợi, có tạo việc làm không? |
+| Giáo dục, kỹ năng | Người ta học được gì, mất gì? |
+| Môi trường | Có gây ô nhiễm, rác thải, tốn tài nguyên không? |
+| Xã hội, gia đình | Quan hệ giữa người với người thay đổi ra sao? |
+| Thời gian, công nghệ | Có tiện hơn, nhanh hơn, phụ thuộc hơn không? |
+## Cách 2. Hỏi "Ai bị ảnh hưởng?"
+Cá nhân → gia đình → xã hội → chính phủ. Mỗi nhóm thường cho 1 ý.
+## Cách 3. Phát triển 1 ý theo chuỗi
+| Phần | Ví dụ với đề thuế đồ uống có đường |
+| Ý chính | Thuế làm đồ uống có đường đắt hơn |
+| Vì sao, như thế nào | Người mua, nhất là học sinh, sẽ mua ít đi và chọn nước lọc |
+| Kết quả | Giảm lượng đường → giảm nguy cơ béo phì, tiểu đường type 2 |
+| Ví dụ | Mexico áp thuế năm 2014, lượng mua giảm trong 2 năm đầu |
+! Bí ý? Nghĩ tới Việt Nam hoặc bản thân: "Ở Việt Nam, trà sữa...". Ví dụ có thể là một tình huống chung. Không bịa số liệu.
+= Đoạn P-E-E-L
+Mỗi đoạn thân bài có 4 phần theo thứ tự này.
+| Phần | Viết gì | Câu mở đầu hay dùng |
+| **P** (Point) | Câu chủ đề: nêu ý chính của đoạn | The main reason why ... is that ... / One major benefit of ... is that ... |
+| **E** (Explain) | 1 đến 2 câu giải thích vì sao, dẫn tới kết quả gì | This is because ... / As a result, ... |
+| **E** (Example) | 1 ví dụ cụ thể | For example, ... / A good example of this is ... |
+| **L** (Link) | Câu chốt, nối lại với câu hỏi của đề | Therefore, ... / For this reason, ... |
+M Đoạn mẫu, đề thuế đồ uống có đường
+P (Point)|{The main reason why} I support a tax on sugary drinks is that it would encourage people to consume less sugar.
+E (Explain)|When these drinks become more expensive, many consumers, especially teenagers with limited pocket money, {are likely to} buy them less often and choose water or milk instead. {Over time}, this could reduce the risk of obesity and type 2 diabetes.
+E (Example)|{For example}, after Mexico introduced a tax on sugary drinks in 2014, purchases of these products fell noticeably within the first two years.
+L (Link)|{Therefore}, such a tax could be an effective way to improve public health.
+
+! Ghi nhớ: mỗi đoạn chỉ 1 ý chính. Muốn nói ý khác thì sang đoạn mới.
+= Luyện tập
+## Cấp 1. Nhận diện dạng đề
+?? Some people believe that university education should be free for everyone. To what extent do you agree or disagree? :: *Opinion;;Discussion;;Two-part question :: Có "To what extent do you agree or disagree".
+?? Some people think children should learn to cook at school, while others think this is the job of parents. Discuss both views and give your own opinion. :: Opinion;;*Discussion;;Advantages, Disadvantages :: Có "Discuss both views".
+?? More and more people are using online doctors instead of visiting a clinic. Do the advantages of this outweigh the disadvantages? :: Two-part question;;Opinion;;*Advantages, Disadvantages :: Có outweigh, nên phải chọn bên nào hơn.
+?? Many young people today eat too much fast food. What are the causes of this, and what can be done to solve the problem? :: *Cause, Solution;;Two-part question;;Discussion :: Có causes và what can be done.
+?? Nowadays, many people choose to live alone. Why is this happening? Is this a positive or negative trend? :: Cause, Solution;;*Two-part question;;Advantages, Disadvantages :: Hai câu hỏi khác kiểu: Why và positive or negative.
+?? In many cities, people spend a lot of time travelling to work. What problems does this cause, and what solutions can you suggest? :: Discussion;;Opinion;;*Problem, Solution :: Có problems và solutions.
+## Cấp 2. Phân tích đề và lên ý
+Q Some people believe that university education should be free for everyone. To what extent do you agree or disagree?
+Viết ra: chủ đề, ý cụ thể, dạng bài. Sau đó viết 2 ý chính, mỗi ý theo chuỗi Vì sao → Kết quả → Ví dụ. Ghi tiếng Việt cũng được. Làm trong 8 phút.
+T plan :: Dàn ý của bạn
+A **Chủ đề:** giáo dục đại học. **Ý cụ thể:** miễn phí cho **tất cả mọi người**. **Dạng:** Opinion.
+A **Hướng:** đồng ý một phần.
+A **Ý 1 (đồng ý):** người nghèo có cơ hội học → có việc làm tốt hơn, thoát nghèo → ví dụ: sinh viên giỏi ở nông thôn bỏ học vì học phí.
+A **Ý 2 (không đồng ý):** miễn phí cho tất cả tốn rất nhiều tiền thuế → bớt tiền cho y tế, giáo dục phổ thông → nên miễn phí cho sinh viên nghèo hoặc học giỏi.
+## Cấp 3. Viết 1 đoạn thân bài P-E-E-L
+Viết đoạn cho ý mạnh nhất ở Cấp 2, 100 đến 150 từ, có ít nhất 1 câu dùng mệnh đề quan hệ. Viết xong mới mở bài mẫu.
+T peel :: Đoạn thân bài của bạn
+A **P** One major benefit of free university education is that it would give talented students from poor families a fair chance to succeed.
+A **E** At present, many young people who achieve excellent results at school cannot afford tuition fees, so they have to leave education and take low-paid jobs. If university were free, these students could gain the qualifications that employers require and eventually earn higher salaries.
+A **E** For example, in rural areas of Vietnam, a lot of capable students give up their studies simply because their parents cannot pay the fees.
+A **L** Therefore, removing tuition fees would help to reduce inequality in society.
+= Thẻ ghi nhớ
+Tự trả lời trong đầu, rồi bấm vào câu hỏi để xem đáp án.
+N Task 2 làm bao lâu, tối thiểu bao nhiêu từ? :: 40 phút, 250 từ. Tính gấp đôi Task 1.
+N 4 tiêu chí chấm Writing? :: Task Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy.
+N Các dạng đề Task 2? :: Opinion, Discussion, Advantages and Disadvantages, Problem hoặc Cause and Solution, Two-part question. Thêm kiểu hỏi tốt hay xấu đứng một mình.
+N Phân tích đề cần gạch 3 thứ nào? :: Chủ đề, ý cụ thể của đề, câu hỏi (dạng bài).
+N 6 góc nhìn để lên ý? :: Sức khoẻ, tiền bạc, giáo dục, môi trường, xã hội và gia đình, thời gian và công nghệ.
+N Đoạn P-E-E-L gồm gì? :: Point (câu chủ đề), Explain (giải thích), Example (ví dụ), Link (câu chốt).
+N Chia 40 phút Task 2 thế nào? :: 3 phút phân tích đề, 5 phút lên ý, 30 phút viết, 2 phút soát lỗi.
 
 # t2-para :: 2 :: Viết mở bài, thân bài, kết bài :: Công thức cho từng đoạn
 = Mở bài
@@ -48,14 +108,14 @@ Q Some people believe that children should start learning a foreign language at 
 > I completely agree with this view because young children learn quickly and the skill benefits them later in life. :: Câu 2: ý kiến + 2 lý do sẽ viết ở thân bài
 Tránh câu học thuộc như "Nowadays, in this modern world, this is a controversial issue". Câu đó không nói được gì.
 = Thân bài
-## Thân bài: công thức 4 phần
+## Thân bài: 4 phần P-E-E-L
 | Phần | Việc | Mở bằng |
-| Ý chính | Một câu nói rõ cả đoạn về gì | The main reason is that ... |
-| Giải thích | Vì sao đúng | This is because ... |
-| Ví dụ | Một trường hợp cụ thể | For example, ... |
-| Kết quả | Dẫn tới điều gì | As a result, ... |
+| **P**: ý chính | Một câu nói rõ cả đoạn về gì | The main reason is that ... |
+| **E**: giải thích | Vì sao đúng, dẫn tới điều gì | This is because ... As a result, ... |
+| **E**: ví dụ | Một trường hợp cụ thể | For example, ... |
+| **L**: câu chốt | Nối lại với câu hỏi của đề | Therefore, ... |
 M Một đoạn thân bài hoàn chỉnh
-Thân bài|{The main reason} for starting early is that young children pick up new sounds easily. {This is because} they are not afraid of making mistakes and enjoy copying what they hear. {For example}, a six-year-old who sings English songs in class often develops clearer pronunciation than an adult who studies grammar books. {As a result}, early learners tend to speak with more confidence when they reach secondary school.
+Thân bài|{The main reason} for starting early is that young children pick up new sounds easily. {This is because} they are not afraid of making mistakes and enjoy copying what they hear. {For example}, a six-year-old who sings English songs in class often develops clearer pronunciation than an adult who studies grammar books. {Therefore}, starting at primary school gives children a clear advantage.
 
 ## Ba cách làm ý dài ra
 1. Hỏi **vì sao?** Trả lời bằng because, since.

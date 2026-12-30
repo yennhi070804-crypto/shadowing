@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dictation - IELTS</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css?v=2612301734">
+<link rel="stylesheet" href="site.css?v=2612301736">
 </head>
 <body data-s="d">
 <nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html" aria-current="page">Dictation</a><a href="writing.html">Writing</a><button id="dark" type="button"></button></nav>
@@ -16,7 +16,7 @@
 <ul id="items" class="rows"></ul>
 <footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js?v=2612301734"></script>
+<script src="site.js?v=2612301736"></script>
 <script>
 {const S=read('shadowing'),db=S.db||{},own=(S.own||[]).filter(l=>!String(l.a||'').startsWith('audio/')&&l.s.some(x=>x[0]));
  const row=(id,t,sub,n)=>{const k=Object.keys(db).filter(x=>x.startsWith(id+':')&&db[x]>=80).length;return`<li><a class="test" href="shadowing.html#dict=${encodeURIComponent(id)}"><span><b lang="en">${esc(t)}</b><small>${sub}, ${n} câu</small></span><span class="${k?'got':''}">${k?k+'/'+n:'Bắt đầu'}</span></a></li>`};
@@ -24,6 +24,6 @@
  show();
  document.getElementById('yt').onsubmit=e=>{e.preventDefault();location.href='shadowing.html#dyt='+encodeURIComponent(e.target.elements[0].value.trim())}}
 </script>
-<script src="update.js?v=2612301734"></script>
+<script src="update.js?v=2612301736"></script>
 </body>
 </html>
