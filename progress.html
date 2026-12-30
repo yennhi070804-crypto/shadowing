@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiến độ - IELTS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="site.css?v=2612301756">
+<link rel="stylesheet" href="progress.css?v=2612301756">
+</head>
+<body data-s="p">
+<nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="writing.html">Writing</a><a class="pr" href="progress.html" aria-current="page">Tiến độ</a><button id="dark" type="button"></button></nav>
+<main class="in page">
+<h1>Tiến độ học</h1>
+<div id="out"></div>
+<section><h2>Thêm điểm bên ngoài</h2><p class="dim" style="margin-bottom:12px">Dùng khi bạn làm đề giấy, hoặc có giáo viên chấm Writing, Speaking.</p>
+<form class="add" id="add"><label>Kỹ năng<select id="xs"><option value="l">Listening, số câu đúng trên 40</option><option value="r">Reading, số câu đúng trên 40</option><option value="wb">Writing, band</option><option value="sb">Speaking, band</option></select></label><label>Điểm<input id="xv" type="number" inputmode="decimal" min="0" max="40" step="1" required></label><label>Ngày<input id="xd" type="date" required></label><button class="fill">Thêm điểm</button></form><p id="am" role="status"></p></section>
+<section><h2>Sao lưu</h2><p class="dim" style="margin-bottom:12px">Tiến độ chỉ nằm trong trình duyệt này. Muốn chuyển sang máy khác hoặc phòng khi mất dữ liệu, hãy lưu ra file.</p>
+<div class="row"><button type="button" id="ex">Lưu ra file</button><button type="button" id="im">Mở file đã lưu</button><button type="button" id="rs">Xóa hết tiến độ</button><input type="file" id="fi" accept=".json,application/json" hidden></div><p id="bm" role="status"></p></section>
+<footer>Đánh giá dựa trên kết quả bạn làm trên trang, chỉ để tham khảo, không phải điểm thi chính thức.</footer>
+</main>
+<script src="site.js?v=2612301756"></script><script src="track.js?v=2612301756"></script><script src="progress.js?v=2612301756"></script>
+<script src="update.js?v=2612301756"></script>
+</body>
+</html>

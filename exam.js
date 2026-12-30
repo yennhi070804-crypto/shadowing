@@ -1,5 +1,5 @@
-import {get,keys,flat,ways,SHORT} from './lib.js?v=2612301747';
-import {open,parts,crop} from './parse.js?v=2612301747';
+import {get,keys,flat,ways,SHORT} from './lib.js?v=2612301756';
+import {open,parts,crop} from './parse.js?v=2612301756';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const id=new URLSearchParams(location.search).get('id')||'',rid='my:'+id,READ=/^Reading( \d+$|: )/.test(id),LIST='tests.html?s='+(READ?'reading':'listening');$('exit').href=LIST;
 const mmss=t=>{t=Math.max(0,Math.floor(t||0));const h=Math.floor(t/3600);return(h?h+':'+String(Math.floor(t/60)%60).padStart(2,'0'):Math.floor(t/60))+':'+String(t%60).padStart(2,'0')};
@@ -19,8 +19,7 @@ function right(n){
  // Có file ghi đề là TRUE, FALSE nhưng đáp án lại là YES, NO
  return g?.kind==='tf'&&w.includes({true:'yes',false:'no',yes:'true',no:'false'}[v])}
 const did=n=>{const g=multi(n);return g?.kind==='multi'?(R.ans['m'+g.a]||[]).length>n-g.a:!!val(n)};
-// Bảng quy đổi tham khảo, chỉ dùng cho đề đủ 40 câu
-const band=s=>{const T=READ?[[39,9],[37,8.5],[35,8],[33,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4]]:[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4]];return T.find(t=>s>=t[0])?.[1]};
+const band=s=>diary.band(s,READ);
 const score=()=>Q.filter(q=>right(q.n)).length;
 
 // ---------- Mở đề
@@ -112,12 +111,15 @@ $('right').addEventListener('input',e=>{const t=e.target;if(!t.name||R.done)retu
  if(t.type==='checkbox'){const g=P[at].groups.find(g=>'m'+g.a===t.name),c=[...$('right').querySelectorAll(`[name="${t.name}"]:checked`)];if(c.length>g.b-g.a+1){t.checked=false;$('warn').textContent=`Câu này chỉ chọn ${g.b-g.a+1} đáp án.`;return}$('warn').textContent='';R.ans[t.name]=c.map(x=>x.value)}
  else R.ans[t.name]=t.value;save();nav()});
 $('right').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.type==='text'){e.preventDefault();$('next').click()}});$('right').onsubmit=e=>e.preventDefault();
-$('right').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.j)jump(+b.dataset.j);else if(b.dataset.f){const n=+b.dataset.f,y=$('right').scrollTop;(R.fix??={})[n]=right(n)?0:1;R.best=Math.max(R.best??0,score());save();show(at).then(()=>{$('right').scrollTop=y});}};
+$('right').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.j)jump(+b.dataset.j);else if(b.dataset.f){const n=+b.dataset.f,y=$('right').scrollTop;(R.fix??={})[n]=right(n)?0:1;R.best=Math.max(R.best??0,score());save();note();show(at).then(()=>{$('right').scrollTop=y});}};
 
 // ---------- Nộp bài
+// Ghi vào nhật ký tiến độ: điểm và số câu đúng theo từng dạng
+function note(){if(!R.done||!Object.keys(KEY).length)return;const q={};for(const x of Q){const a=q[x.g.kind]??=[0,0];a[1]++;if(right(x.n))a[0]++}diary.test(READ?'r':'l',id,R.done,score(),Q.length,R.mode,q)}
+diary.on(()=>R.mode&&!R.done?(READ?'r':'l'):'',()=>!au.paused);
 function ask(h,p,bs){$('dh').textContent=h;$('dp').innerHTML=p;$('db').innerHTML='';for(const[t,f,c]of bs){const b=document.createElement('button');b.textContent=t;b.className=c||'';b.onclick=()=>{$('dlg').close();f?.()};$('db').append(b)}if(!$('dlg').open)$('dlg').showModal()}
 $('give').onclick=()=>{const m=Q.filter(q=>!did(q.n)).length;ask('Nộp bài?',m?`Còn ${m} câu chưa làm. Nộp rồi thì không sửa được nữa.`:'Bạn đã trả lời hết. Nộp rồi thì không sửa được nữa.',[['Nộp bài',()=>submit(),'go'],['Làm tiếp']])};
-function submit(late){au.pause();R.done=Date.now();const s=score();R.best=Math.max(R.best??0,s);R.of=Q.length;save();findLines();delete $('left').dataset.p;delete $('left').dataset.pdf;$('orig').textContent='Xem file PDF';start();result(late)}
+function submit(late){au.pause();R.done=Date.now();const s=score();R.best=Math.max(R.best??0,s);R.of=Q.length;save();note();findLines();delete $('left').dataset.p;delete $('left').dataset.pdf;$('orig').textContent='Xem file PDF';start();result(late)}
 function result(late){const s=score(),b=Q.length===40&&band(s);if(!Object.keys(KEY).length)return ask('Đã nộp bài','Không tìm thấy bảng đáp án trong file PDF nên trang không chấm được. Bạn có thể tự bấm “Tính là đúng” ở từng câu.',[['Xem bài làm',null,'go']]);
  ask(late?'Hết giờ':'Kết quả',`<b style="font-size:40px;line-height:1.2">${s}/${Q.length}</b><br>${b?`Tương đương khoảng band ${String(b).replace('.',',')}. Đây là quy đổi tham khảo.`:''}`,[['Xem lại từng câu',null,'go'],['Làm lại',()=>{R={best:R.best,of:R.of,ans:{}};save();intro()}]])}
 $('name').onclick=()=>R.done&&result();
