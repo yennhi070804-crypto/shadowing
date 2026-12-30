@@ -9,6 +9,6 @@ Trang tĩnh, không cần build. Chạy tại https://yennhi070804-crypto.github
 - `shadowing.html`: luyện shadowing và chép chính tả
 - `vocab.js`: cụm từ, từ mới và nghĩa cho phần "Từ hay trong câu"
 - `dictation.html`: danh sách bài chép chính tả, phần chép nằm trong `shadowing.html`
-- `writing.html`, `writing.js`, `writing.css`: trang Writing. Nội dung: `wone.js` (Task 1), `wtwo.js` (Task 2), `wgram.js` (ngữ pháp, từ vựng), `wtest.js` (đề cho phòng viết), `wchart.js` (biểu đồ). Cách ghi nội dung nằm ở đầu `writing.js`
+- `writing.html`, `writing.js`, `writing.css`: trang Writing. Nội dung: `wone.js` (Task 1), `wtwo.js` (Task 2), `wbase.js`, `wgram.js` (ngữ pháp, từ vựng), `wtest.js` (đề cho phòng viết), `wchart.js` (biểu đồ). Cách ghi nội dung nằm ở đầu `writing.js`
 - `version.sh`: chạy trước mỗi lần đăng để trình duyệt tải đúng CSS và JS mới; `update.js` so với `version.txt` để tự tải bản mới
 - `vendor/pdfjs/`: PDF.js của Mozilla, giấy phép Apache 2.0

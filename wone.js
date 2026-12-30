@@ -50,6 +50,149 @@ Bắt đầu bằng **Overall,** rồi trả lời hai câu hỏi: cái gì lớ
 ?? Câu nào **không** nên có trong Task 1? :: The figure doubled to 40%.;;*This is probably because fuel was expensive.;;Car use was the highest. :: Task 1 chỉ tả số liệu, không đoán nguyên nhân.
 ? Đổi cách nói: the number of students = how ___ students :: many :: "How many" đi với danh từ đếm được số nhiều.
 
+# t1-para :: 1 :: Paraphrase mở bài Task 1 :: Viết lại đề bằng từ khác, có mẫu cho từng dạng
+= Cách làm
+**Paraphrase** là viết lại cùng một ý bằng từ khác. Mở bài Task 1 chỉ là **một câu viết lại đề**.
+## Công thức
+F Loại hình + động từ + cái được đo + ở đâu + khi nào :: The line graph illustrates how many tourists visited Vietnam between 2000 and 2020. :: Biểu đồ đường cho biết bao nhiêu khách du lịch đến Việt Nam từ 2000 đến 2020.
+## Đổi 4 chỗ
+| Chỗ | Trong đề | Đổi thành |
+| 1. Động từ | shows | illustrates / compares / gives information about |
+| 2. Cái được đo | the number of tourists | how many tourists |
+| 3. Đối tượng, nơi chốn | in one country | in a particular country |
+| 4. Thời gian | between 2000 and 2020 | from 2000 to 2020 / over a 20-year period |
+Không cần đổi cả 4 chỗ. Đổi **2 đến 3 chỗ** mà câu vẫn đúng là đủ.
+## Được đổi và phải giữ nguyên
+| Được đổi | Phải giữ nguyên |
+| Động từ: show, compare | Tên riêng: Vietnam, London |
+| the number of, the percentage of | Con số và năm |
+| between ... and ... | Tên hạng mục khó: carbon dioxide, public transport |
+| Trật tự các phần trong câu | Nghĩa của đề |
+! Mẹo: không chắc từ mới có đúng nghĩa không thì giữ từ cũ. Dùng sai từ mất điểm nặng hơn lặp từ.
+= Các bước
+Làm trong 2 phút.
+B Gạch chân 4 phần :: 20 giây :: Tìm: loại hình, cái được đo, đối tượng và nơi chốn, thời gian. :: The bar chart shows **the number of visitors** to **three museums** in **2015 and 2020**.
+B Bỏ câu lệnh :: 5 giây :: Câu "Summarise the information ..." là yêu cầu chung, đề nào cũng có. Không viết lại câu này. :: Bỏ hẳn, không nhắc tới.
+B Đổi động từ :: 10 giây :: Có so sánh thì dùng compares. Còn lại dùng illustrates hoặc gives information about. :: shows → compares
+B Đổi cái được đo :: 30 giây :: Dùng how many cho thứ đếm được, how much cho thứ không đếm được, the proportion of cho phần trăm. :: the number of visitors → how many people visited
+B Đổi thời gian :: 10 giây :: Đổi giới từ hoặc tính khoảng cách. :: in 2015 and 2020 → in two years, 2015 and 2020
+B Ghép và soát :: 45 giây :: Đọc lại: còn đủ 4 phần không, động từ có đúng số ít, số nhiều không. :: The bar chart compares how many people visited three museums in 2015 and 2020.
+= Từ thay thế
+## Động từ mở đầu
+V illustrate :: minh hoạ, cho thấy :: The graph illustrates changes in sales.
+V compare :: so sánh :: The chart compares four countries.
+V give information about :: cho thông tin về :: The table gives information about hotel prices.
+V present data on :: đưa số liệu về :: The charts present data on energy use.
+V show changes in :: cho thấy thay đổi về :: The graph shows changes in house prices.
+## Cái được đo
+V how many + danh từ đếm được :: bao nhiêu (đếm được) :: how many people cycled to work
+V how much + danh từ không đếm được :: bao nhiêu (không đếm được) :: how much water was used
+V the proportion of :: tỉ lệ (thay the percentage of) :: the proportion of adults who smoked
+V the figures for :: các con số về :: the figures for four cities
+V how popular ... were :: phổ biến đến mức nào :: how popular three sports were
+V spending on :: chi tiêu cho :: household spending on food
+## Đối tượng và nơi chốn
+V a particular country :: một nước nào đó (thay one country) :: households in a particular country
+V four different countries :: bốn nước khác nhau :: in four different countries
+V residents of + nơi :: người dân của :: residents of London
+V age groups :: nhóm tuổi :: in three age groups
+V categories :: hạng mục :: five categories of goods
+## Thời gian
+V from A to B :: từ A đến B :: from 1990 to 2010
+V over a 20-year period :: trong khoảng 20 năm :: over a 20-year period
+V over a period of 20 years, starting in :: trong 20 năm, bắt đầu từ :: over a period of 20 years, starting in 1990
+V in two different years :: ở hai năm khác nhau :: in two different years, 1990 and 2010
+= Cấu trúc hay
+## Đề có số lượng
+F ... shows how many + danh từ + V quá khứ + thời gian :: The graph shows how many students studied abroad between 2005 and 2015. :: Biểu đồ cho biết bao nhiêu sinh viên du học từ 2005 đến 2015.
+F ... shows how much + danh từ không đếm được + was / were + V3 :: The chart shows how much coffee was consumed in five countries. :: Biểu đồ cho biết lượng cà phê tiêu thụ ở năm nước.
+## Đề có phần trăm
+F ... shows the proportion of + danh từ + who / that + V :: The chart shows the proportion of adults who owned a car. :: Biểu đồ cho biết tỉ lệ người lớn có ô tô.
+## Đề so sánh
+F ... compares + A, B and C + in terms of + tiêu chí :: The table compares four cities in terms of rent and transport costs. :: Bảng so sánh bốn thành phố về tiền thuê nhà và chi phí đi lại.
+F ... compares how + nhóm người + V :: The charts compare how men and women spent their free time. :: Biểu đồ so sánh cách nam và nữ dùng thời gian rảnh.
+## Bản đồ và quy trình
+F ... illustrate how + nơi + has changed / changed + thời gian :: The maps illustrate how the village changed between 1980 and 2010. :: Hai bản đồ cho thấy ngôi làng thay đổi thế nào từ 1980 đến 2010.
+F ... illustrates how + sản phẩm + is made / produced :: The diagram illustrates how glass is recycled. :: Sơ đồ cho thấy thuỷ tinh được tái chế thế nào.
+! Sau how, how many, how much là trật tự câu thường: how many people **visited**, không viết how many **did** people visit.
+= Mẫu từng dạng
+## 1. Biểu đồ đường
+Q The line graph shows the number of international tourists who visited three countries between 1995 and 2015.
+| Trong đề | Đổi thành |
+| shows | illustrates |
+| the number of international tourists who visited | how many people from abroad visited |
+| between 1995 and 2015 | over a 20-year period from 1995 |
+> The line graph illustrates how many people from abroad visited three countries over a 20-year period from 1995. :: Biểu đồ đường cho biết bao nhiêu người nước ngoài đến thăm ba nước trong 20 năm kể từ 1995.
+## 2. Biểu đồ cột
+Q The bar chart shows the average time men and women spent on housework in four countries in 2010.
+| Trong đề | Đổi thành |
+| shows the average time | compares how much time, on average |
+| in four countries | in four different countries |
+> The bar chart compares how much time, on average, men and women spent on housework in four different countries in 2010. :: Biểu đồ cột so sánh trung bình nam và nữ dành bao nhiêu thời gian làm việc nhà ở bốn nước năm 2010.
+## 3. Biểu đồ tròn
+Q The two pie charts show the percentage of household spending on different goods in 1980 and 2010.
+| Trong đề | Đổi thành |
+| show | compare |
+| the percentage of household spending on different goods | how families divided their spending |
+| in 1980 and 2010 | in two different years, 1980 and 2010 |
+> The two pie charts compare how families divided their spending in two different years, 1980 and 2010. :: Hai biểu đồ tròn so sánh cách các gia đình phân chia chi tiêu ở hai năm 1980 và 2010.
+## 4. Bảng số liệu
+Q The table shows the cost of renting a flat and the average salary in five cities in 2018.
+| Trong đề | Đổi thành |
+| shows | compares |
+| the cost of renting a flat and the average salary | in terms of rent and average pay |
+> The table compares five cities in terms of rent for a flat and average pay in 2018. :: Bảng so sánh năm thành phố về tiền thuê căn hộ và lương trung bình năm 2018.
+## 5. Biểu đồ kết hợp
+Q The bar chart shows the number of students at a university, and the pie chart shows the subjects they studied in 2019.
+| Trong đề | Đổi thành |
+| shows ... and shows ... | shows ..., while ... presents ... |
+| the subjects they studied | the proportion of students in each subject |
+> The bar chart shows how many students attended a university, while the pie chart presents the proportion of students in each subject in 2019. :: Biểu đồ cột cho biết số sinh viên của một trường, còn biểu đồ tròn cho biết tỉ lệ sinh viên ở mỗi ngành năm 2019.
+## 6. Bản đồ
+Q The maps show the centre of a small town in 1990 and now.
+| Trong đề | Đổi thành |
+| show the centre of a small town | illustrate how the centre of a small town has changed |
+| in 1990 and now | since 1990 |
+> The two maps illustrate how the centre of a small town has changed since 1990. :: Hai bản đồ cho thấy trung tâm một thị trấn nhỏ đã thay đổi thế nào từ năm 1990.
+Đề có chữ **now** thì dùng hiện tại hoàn thành: has changed. Cả hai năm đã qua thì dùng changed.
+## 7. Quy trình
+Q The diagram shows the process of making chocolate.
+| Trong đề | Đổi thành |
+| shows | illustrates |
+| the process of making chocolate | how chocolate is made / the stages involved in making chocolate |
+> The diagram illustrates the stages involved in making chocolate. :: Sơ đồ minh hoạ các giai đoạn làm sô cô la.
+Dạng **viết thư** không cần paraphrase đề. Câu đầu của thư nói lý do viết.
+= Lỗi hay gặp
+x The graph illustrates about the number of cars. => The graph illustrates the number of cars. :: illustrate, show không đi với about. Chỉ give information about.
+x The chart shows how many money people spent. => The chart shows how much money people spent. :: money không đếm được.
+x The graph shows how many cars did people buy. => The graph shows how many cars people bought. :: Sau how many là trật tự câu thường.
+x The chart shows the number of people who are 30% of the population. => The chart shows the proportion of people who ... :: Đơn vị là % thì dùng proportion hoặc percentage.
+x The two maps shows how the town changed. => The two maps show how the town changed. :: maps là số nhiều.
+x The line graph is illustrated the sales. => The line graph illustrates the sales. :: Biểu đồ tự "cho thấy", dùng câu chủ động.
+! Đừng thêm ý kiến hay lý do vào mở bài. Chỉ nói hình cho biết gì.
+= Luyện tập
+## Cấp 1. Chọn câu đúng
+?? Đề: "The graph shows the amount of water used in three cities." Câu nào viết lại đúng? :: The graph shows how many water was used in three cities.;;*The graph illustrates how much water was used in three cities.;;The graph illustrates about water in three cities. :: water không đếm được nên dùng how much.
+?? Đề: "The chart shows the percentage of people who own a bicycle." :: The chart illustrates how much people own a bicycle.;;The chart illustrates the number of bicycles.;;*The chart illustrates the proportion of people who have a bicycle. :: percentage đổi thành proportion.
+?? Đề: "The maps show a village in 1970 and now." :: *The maps illustrate how a village has changed since 1970.;;The maps illustrate how a village will change.;;The maps illustrate how did a village change. :: Có now nên dùng has changed.
+?? Câu nào **đổi sai nghĩa** của "between 2000 and 2010"? :: from 2000 to 2010;;over a 10-year period from 2000;;*since 2000 :: since 2000 là từ năm 2000 đến tận bây giờ.
+## Cấp 2. Điền từ
+? The bar chart ___ four countries in terms of income. (so sánh) :: compares :: Chủ ngữ số ít nên thêm s.
+? The graph shows how ___ people visited the museum. :: many :: people đếm được.
+? The graph shows how ___ electricity was used. :: much :: electricity không đếm được.
+? the percentage of women = the ___ of women :: proportion :: Hai từ dùng thay nhau được.
+? from 1990 to 2010 = over a ___ period (gõ dạng 20-year) :: 20-year/20 year/twenty-year :: Không thêm s vào year.
+? The diagram illustrates how paper ___ (make). (2 từ) :: is made :: Quy trình dùng bị động.
+## Cấp 3. Tự viết mở bài
+Viết một câu cho mỗi đề, rồi mở bài mẫu để so.
+Q 1. The line graph shows the number of books borrowed from two libraries between 2005 and 2015.
+Q 2. The table shows the percentage of adults who did different sports in 2020.
+Q 3. The maps show an island before and after hotels were built.
+T viet :: Ba mở bài của bạn
+A **1.** The line graph illustrates how many books people borrowed from two libraries over a 10-year period from 2005.
+A **2.** The table compares the proportion of adults who took part in different sports in 2020.
+A **3.** The two maps illustrate how an island changed after hotels were built there.
+
 # t1-words :: 1 :: Từ vựng tả số liệu :: Tăng, giảm, dao động, chiếm bao nhiêu
 = Tăng và giảm
 Bài này là kho từ dùng cho biểu đồ đường, cột, tròn và bảng.
@@ -170,22 +313,6 @@ F Chủ ngữ + doubled / tripled, + from A to B :: The figure doubled, from 20%
 G g-tense :: Năm đã qua (2000, 2010) thì động từ ở quá khứ đơn. "By 2015" thì dùng had + V3. :: In 2010, the figure **was** 65%. By 2015, it **had fallen**.
 G g-change :: Sau động từ dùng trạng từ (rose sharply). Trước danh từ dùng tính từ (a sharp rise). :: It **rose sharply**. = There was **a sharp rise**.
 G g-part :: Sau before và after, động từ thêm -ing khi cùng chủ ngữ. :: It peaked **before falling** to 35%.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The line graph illustrates [nội dung đề viết lại] between [năm đầu] and [năm cuối].
-K Tổng quan
-k Overall, [đường A] and [đường B] increased over the period, whereas [đường C] fell. By the end of the period, [đường cao nhất] had the highest figure.
-K Thân bài 1 (nhóm 1)
-k In [năm đầu], the figure for [đường C] stood at [số]. It then climbed to a peak of [số cao nhất] in [năm], before falling to [số cuối] in [năm cuối].
-K Thân bài 2 (nhóm 2)
-k The pattern for [đường A] and [đường B] was very different. Starting at [số đầu], the figure for [đường A] rose steadily to [số cuối]. Similarly, [đường B] grew from [số đầu] to [số cuối]. By [năm cắt nhau], [đường A] had overtaken [đường C].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| increased | became more common / saw an upward trend |
-| stood at | was / started at |
-| Similarly, | [đường B] followed a similar pattern, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The line graph shows the percentage of households in one country that owned three types of electronic device between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -307,22 +434,6 @@ F Câu 1, + while / whereas + câu 2 :: Men preferred sport, whereas women prefe
 G g-compare :: Tính từ ngắn thêm -er, -est. Tính từ dài thêm more, the most. :: high, **higher**, **the highest**. popular, **more popular**, **the most popular**.
 G g-num :: Giờ, người, xe đếm được: the number of. Nước, tiền, thời gian không đếm được: the amount of. :: **the number of** hours, **the amount of** time
 G g-link :: whereas và while nối hai câu ngược nhau, phía trước có dấu phẩy. :: Men liked sport, **whereas** women liked reading.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The bar chart compares [cái được đo] of [các nhóm] in [nơi hoặc năm].
-K Tổng quan
-k Overall, [cột cao nhất] was the most popular choice, while [cột thấp nhất] was the least popular. It is also clear that [nhóm A] had higher figures than [nhóm B] in most categories.
-K Thân bài 1 (nhóm số cao)
-k [Hạng mục 1] had the highest figure, at [số] for [nhóm A], compared with [số] for [nhóm B]. This was followed by [hạng mục 2], with [số] and [số] respectively.
-K Thân bài 2 (nhóm số thấp)
-k By contrast, the figures for [hạng mục 3] were much lower. Only [số] of [nhóm A] chose it, which was half as many as [nhóm B]. The smallest gap was in [hạng mục 4], where the two figures were almost the same, at around [số].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| was the most popular choice | ranked first / had the highest figure |
-| By contrast, | On the other hand, / However, |
-| half as many as | [số] times as many as / slightly fewer than |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The bar chart shows the average number of hours per week that men and women in one country spent on five leisure activities in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -443,22 +554,6 @@ F X + followed a similar pattern :: Leisure followed a similar pattern. :: Giả
 G g-num :: Sau con số dùng per cent hoặc %. Sau the dùng percentage. :: **20 per cent** of people, **the percentage** of people
 G g-change :: to là tới mức, by là thêm hoặc bớt bao nhiêu. :: It fell **by** 13 points **to** 22%.
 G g-rel :: which giúp chêm thêm thông tin về phần vừa nhắc. :: housing, **which rose** to 34%
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The two pie charts compare [cái được chia phần] in [năm 1] and [năm 2].
-K Tổng quan
-k Overall, [phần lớn nhất] accounted for the largest share in both years. The most noticeable change was the rise in [phần tăng mạnh], while the share of [phần giảm mạnh] fell.
-K Thân bài 1 (phần thay đổi nhiều)
-k In [năm 1], [phần A] made up [số]% of the total. This figure fell to [số]% in [năm 2]. In contrast, the proportion of [phần B] rose from [số]% to [số]%, making it the second largest category.
-K Thân bài 2 (phần thay đổi ít)
-k The other categories changed only slightly. [Phần C] represented around a quarter of the total in both years, while [phần D] increased by [số] percentage points to [số]%. [Phần E] remained the smallest, at just [số]%.
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| made up | accounted for / represented |
-| Một hình tròn: in both years | bỏ cụm này, chỉ so các phần với nhau |
-| a quarter | a third / just under half |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The two pie charts show how an average household in one country spent its money in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -573,22 +668,6 @@ F A and B + were + số + and + số + respectively :: Rent and food were $620 a
 G g-compare :: So cho đúng cặp: tiền thuê so với tiền thuê. Dùng that thay cho danh từ số ít, those thay số nhiều. :: Rent in A was higher than **that** in B.
 G g-rel :: , which was + số lần giúp thêm so sánh mà không cần câu mới. :: $900, **which was** three times the figure for Southlea
 G g-num :: Tiền ghi ký hiệu trước số, hàng nghìn dùng dấu phẩy. :: **$1,310**, không viết 1.310$
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The table gives information about [nội dung các cột] in [các hàng: nước, thành phố, nhóm người].
-K Tổng quan
-k Overall, [hàng đứng đầu] had the highest figures in most categories, while [hàng đứng cuối] had the lowest. It is also noticeable that [quy luật chung của bảng].
-K Thân bài 1 (nhóm số cao)
-k In terms of [cột 1], [hàng A] ranked first, at [số]. This was about [số] times as high as the figure for [hàng D]. [Hàng B] came second, with [số].
-K Thân bài 2 (nhóm số thấp và ngoại lệ)
-k Turning to [cột 2], the highest figure was in [hàng], at [số], compared with only [số] in [hàng]. The one exception was [hàng ngoại lệ], where the figure was [số] despite [điều ngược với quy luật].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| ranked first | was at the top / had the highest figure |
-| Turning to | As for / With regard to |
-| about [số] times as high as | more than double / slightly higher than |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The table shows the average monthly cost, in US dollars, of rent, food and transport for university students in four cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -699,22 +778,6 @@ F The second largest group + consisted of + danh từ, + at + số :: The second
 G g-link :: while ở mở bài nối hai hình vào một câu, trước nó có dấu phẩy. :: The graph shows A, **while** the chart shows B.
 G g-change :: Hình đường dùng cách nói tăng giảm. :: It **rose from** 0.5 **to** 2.1 million.
 G g-rel :: who và which giúp gộp thông tin về người và vật. :: business travellers, **who** made up 13%
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The [loại hình 1] shows [nội dung hình 1], while the [loại hình 2] shows [nội dung hình 2].
-K Tổng quan
-k Overall, [ý lớn nhất của hình 1]. It is also clear that [ý lớn nhất của hình 2].
-K Thân bài 1 (hình 1)
-k According to the [loại hình 1], the figure for [đối tượng] was [số đầu] in [năm đầu]. It rose steadily over the following years and reached [số cuối] in [năm cuối].
-K Thân bài 2 (hình 2)
-k Turning to the [loại hình 2], [phần lớn nhất] accounted for [số]% of the total, making it the most common [loại]. [Phần thứ hai] came second, at [số]%, whereas only [số]% [động từ + phần nhỏ nhất].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| According to the | As the ... shows, / In the ..., |
-| Turning to | As for / With regard to |
-| rose steadily | fell gradually / remained stable |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The line graph shows the number of visitors to an island between 1995 and 2015, and the pie chart shows the main reasons for visiting in 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -837,22 +900,6 @@ F The + nơi + became much more + tính từ :: The village became much more mod
 G g-passive :: Bản đồ quá khứ: was hoặc were + V3. Bất quy tắc hay gặp: build, built, built. :: A bridge **was built**. Trees **were cut** down.
 G g-tense :: By + năm đã qua thì dùng had been + V3, nghĩa là "đến lúc đó đã xong". :: **By 2020**, houses **had been built**.
 G g-art :: Lần đầu nhắc dùng a. Nhắc lại, hoặc chỉ có một, dùng the. :: **A** bridge was built. **The** bridge crosses **the** river.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The two maps illustrate how [nơi chốn] changed between [năm 1] and [năm 2].
-K Tổng quan
-k Overall, [nơi chốn] became much more [modern / residential / developed]. The most significant change was [thay đổi lớn nhất], while [thứ giữ nguyên] remained unchanged.
-K Thân bài 1 (khu vực 1)
-k In [năm 1], there was [công trình cũ] in the [hướng] of [nơi chốn]. By [năm 2], this had been demolished and replaced by [công trình mới]. Next to it, [công trình] was converted into [công trình khác].
-K Thân bài 2 (khu vực 2)
-k Changes also took place in the [hướng]. The [khu đất cũ] made way for [công trình mới], and a new road was built to connect [nơi A] with [nơi B]. However, [thứ giữ nguyên] was still in the same place.
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| was replaced by | made way for / was turned into |
-| By [năm 2], ... had been | In [năm 2], ... was no longer there |
-| Bản đồ kế hoạch tương lai | will be built / will be replaced by |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The two maps show the village of Riverside in 1995 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -977,22 +1024,6 @@ F Câu, + where + câu :: It is taken to a centre, where it is sorted. :: Nó đ
 G g-passive :: Hiện tại đơn bị động: is dùng cho số ít và không đếm được, are dùng cho số nhiều. :: Paper **is** collected. Bottles **are** collected.
 G g-tense :: Bước xong trước dùng has been + V3 trong vế once hoặc after. :: **Once** it **has been washed**, it is dried.
 G g-link :: Đừng mở câu nào cũng bằng Then. Đổi giữa next, once, after that, finally. :: **Next**, ... **Once** ... **Finally**, ...
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k The diagram illustrates how [sản phẩm] is produced from [nguyên liệu].
-K Tổng quan
-k Overall, the process consists of [số] main stages, beginning with [bước đầu] and ending with [bước cuối].
-K Thân bài 1 (nửa đầu)
-k In the first stage, [nguyên liệu] is collected and transported to [nơi]. It is then [V3], which removes [thứ bị bỏ đi]. Once it has been [V3], it is [V3] in [máy hoặc nơi].
-K Thân bài 2 (nửa sau)
-k In the following stage, the [sản phẩm dở dang] is [V3] in order to [mục đích]. After being [V3], it is [V3] at a temperature of [số] degrees. Finally, the finished [sản phẩm] is packed and delivered to [nơi nhận].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| consists of [số] main stages | involves [số] steps |
-| In the following stage, | After that, / Next, |
-| Quy trình tự nhiên | dùng câu chủ động: The water flows, The insect grows |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
 Q The diagram shows how used paper is recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
@@ -1119,29 +1150,6 @@ F I look forward to + V-ing :: I look forward to hearing from you. :: Tôi mong 
 G g-cond :: I would be grateful **if you could** + động từ là câu nhờ lịch sự nhất. :: I would be grateful **if you could** reply soon.
 G g-tense :: Kể chuyện đã xảy ra dùng quá khứ đơn. Việc xảy ra trước nữa dùng had + V3. :: I **chose** your hotel because I **had read** good reviews.
 G g-link :: Nối vấn đề với hậu quả bằng so, therefore, which meant that. :: It was noisy, **so** I could not sleep.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Lời chào và lý do viết
-k Dear Sir or Madam,
-k I am writing to [complain about / ask for information about / apply for] [việc cần nói].
-K Đoạn 1 (yêu cầu 1: chuyện gì xảy ra)
-k On [ngày], I [việc đã làm] at [nơi]. Unfortunately, [vấn đề xảy ra].
-K Đoạn 2 (yêu cầu 2: chi tiết hoặc ảnh hưởng)
-k As a result, [hậu quả]. This was particularly [disappointing / inconvenient] because [lý do].
-K Đoạn 3 (yêu cầu 3: muốn người nhận làm gì)
-k I would therefore be grateful if you could [việc muốn họ làm]. I would also like to know whether [câu hỏi].
-K Kết thư
-k I look forward to hearing from you.
-k Yours faithfully,
-k [Tên của bạn]
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Thư thân mật viết |
-| Dear Sir or Madam, | Hi [tên], |
-| I am writing to | Just a quick note to |
-| I would be grateful if you could | Could you ...? |
-| I look forward to hearing from you. | Can't wait to hear from you! |
-| Yours faithfully, | Best wishes, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q You recently stayed at a hotel and had several problems. Write a letter to the hotel manager. In your letter: give details of your stay; describe the problems you had; say what you would like the manager to do.

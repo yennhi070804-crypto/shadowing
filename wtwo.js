@@ -99,6 +99,150 @@ N 6 góc nhìn để lên ý? :: Sức khoẻ, tiền bạc, giáo dục, môi t
 N Đoạn P-E-E-L gồm gì? :: Point (câu chủ đề), Explain (giải thích), Example (ví dụ), Link (câu chốt).
 N Chia 40 phút Task 2 thế nào? :: 3 phút phân tích đề, 5 phút lên ý, 30 phút viết, 2 phút soát lỗi.
 
+# t2-intro :: 2 :: Paraphrase mở bài Task 2 :: Viết lại đề và nêu câu trả lời, có mẫu cho từng dạng
+= Cách làm
+Mở bài Task 2 có **2 câu**.
+| Câu | Nhiệm vụ | Ví dụ |
+| Câu 1 | **Paraphrase**: viết lại đề bằng từ khác | It is often argued that school uniforms should be compulsory. |
+| Câu 2 | **Trả lời** câu hỏi của đề | I agree with this view because uniforms save money and reduce bullying. |
+Bài này tập trung vào câu 1, rồi ghép với câu 2 cho từng dạng.
+## Ba cách paraphrase
+| Cách | Đề gốc | Viết lại |
+| 1. Đổi từ đồng nghĩa | Young people spend too much time online. | Teenagers and young adults use the internet excessively. |
+| 2. Đổi loại từ | People **depend** on cars. | People's **dependence** on cars is high. |
+| 3. Đổi cấu trúc câu | The government should ban smoking in parks. | Smoking in parks should be banned. |
+Hay nhất là **dùng 2 cách trong một câu**. Cách 3 (đổi chủ động thành bị động) dễ làm và an toàn nhất.
+## Được đổi và phải giữ nguyên
+| Được đổi | Phải giữ nguyên |
+| Some people think that | Từ khoá không có từ thay chính xác: tourism, internet, climate change |
+| Động từ, tính từ thường gặp | Từ giới hạn: all, only, in cities, for children |
+| Trật tự các phần trong câu | Mức độ của đề: should khác với must |
+! Làm mất từ giới hạn là đổi nghĩa đề. "All children should learn to cook" mà viết lại thành "Cooking is useful" là lạc đề.
+= Các bước
+Làm trong khoảng 5 phút cho cả mở bài.
+Q Some people think that governments should spend more money on public transport than on new roads. To what extent do you agree or disagree?
+B Gạch chân từ khoá :: 30 giây :: Tìm ai, làm gì, cái gì, từ giới hạn. :: **governments**, **spend more money**, **public transport**, **new roads**
+B Đổi cụm mở đầu :: 20 giây :: Thay Some people think that bằng cụm khác. :: It is sometimes argued that
+B Đổi động từ và danh từ :: 1 phút :: Chỉ đổi từ bạn chắc nghĩa. :: spend more money on → invest more in
+B Đổi cấu trúc câu :: 1 phút :: Thử đổi chủ động thành bị động, hoặc đổi chủ ngữ. :: Public transport should receive more funding than new roads.
+B Viết câu trả lời :: 1 phút :: Nêu ý kiến và 2 lý do, đúng với dạng đề. :: I completely agree because this would reduce traffic and air pollution.
+B So lại với đề :: 1 phút :: Đọc hai câu cạnh nhau: có mất từ giới hạn không, có đổi nghĩa không. :: Còn đủ: chính phủ, giao thông công cộng, đường mới, "nhiều hơn".
+> It is sometimes argued that public transport should receive more government funding than new roads. I completely agree with this view because it would reduce traffic and air pollution. :: Đôi khi có ý kiến cho rằng giao thông công cộng nên nhận nhiều tiền từ chính phủ hơn đường mới. Tôi hoàn toàn đồng ý vì điều này làm giảm kẹt xe và ô nhiễm không khí.
+= Từ thay thế
+## Thay "Some people think that"
+V It is often argued that :: thường có ý kiến cho rằng :: It is often argued that exams are unfair.
+V It is widely believed that :: nhiều người tin rằng :: It is widely believed that sport builds character.
+V Many people are of the opinion that :: nhiều người có quan điểm rằng :: Many people are of the opinion that cars should be banned.
+V There is a view that :: có quan điểm rằng :: There is a view that homework is unnecessary.
+## Thay "Nowadays, more and more"
+V an increasing number of + danh từ đếm được :: ngày càng nhiều :: An increasing number of people live alone.
+V In recent years, ... has become common :: những năm gần đây, ... trở nên phổ biến :: In recent years, online shopping has become common.
+V It is becoming increasingly common for ... to :: ngày càng phổ biến việc ai đó làm gì :: It is becoming increasingly common for adults to return to study.
+## Thay từ hay gặp trong đề
+V young people → teenagers and young adults :: người trẻ :: Teenagers and young adults use social media daily.
+V old people → older people / the elderly :: người già :: Older people need more support.
+V children → young learners (khi nói về học) :: trẻ em :: Young learners need time to play.
+V important → essential / vital :: quan trọng :: Good sleep is essential.
+V should be banned → should not be allowed :: nên bị cấm :: Advertising to children should not be allowed.
+V spend money on → invest in :: chi tiền cho :: Governments should invest in healthcare.
+V solve → tackle / address :: giải quyết :: This problem must be tackled quickly.
+V a problem → an issue :: vấn đề :: Traffic is a serious issue.
+V go to university → enter higher education :: học đại học :: Fewer students enter higher education.
+V get a job → find employment :: có việc làm :: Graduates struggle to find employment.
+V free → at no cost / free of charge :: miễn phí :: Museums should be open to visitors free of charge.
+V good for → beneficial to :: tốt cho :: Exercise is beneficial to everyone.
+V bad for → harmful to :: có hại cho :: Fast food is harmful to health.
+V the number of ... is rising → there are more and more ... :: số lượng tăng :: There are more and more cars in cities.
+= Cấu trúc hay
+## Đổi chủ động thành bị động
+F O + should be + V3 :: Sugary drinks should be taxed. :: Đồ uống có đường nên bị đánh thuế.
+F It is argued that + O + should be + V3 + by + ai :: It is argued that cooking should be taught by schools. :: Có ý kiến rằng nấu ăn nên do nhà trường dạy.
+## Đổi chủ ngữ thành V-ing
+F V-ing + is / has + ... :: Working from home has become popular. :: Làm việc ở nhà đã trở nên phổ biến.
+## Đổi thành danh từ
+F There has been a rise in the number of + danh từ + who + V :: There has been a rise in the number of people who live alone. :: Số người sống một mình đã tăng.
+## Dùng it is ... for ... to ...
+F It is + tính từ + for + ai + to V :: It is essential for children to play outdoors. :: Trẻ em rất cần chơi ngoài trời.
+## Gộp hai quan điểm
+F While some people argue that + ý 1, + others believe that + ý 2 :: While some people argue that exams are fair, others believe that they cause stress. :: Trong khi một số người cho rằng thi cử công bằng, người khác tin rằng nó gây căng thẳng.
+G g-passive :: Đổi chủ động thành bị động là cách paraphrase nhanh nhất. :: Schools should **ban** phones. → Phones **should be banned** in schools.
+G g-noun :: Đổi động từ thành danh từ để câu khác hẳn đề. :: Cities **grow** quickly. → the rapid **growth** of cities
+G g-tense :: Xu hướng gần đây dùng hiện tại hoàn thành. :: Online shopping **has become** common.
+= Mẫu từng dạng
+## 1. Đồng ý hay không
+Q Some people believe that schools should ban mobile phones. To what extent do you agree or disagree?
+| Trong đề | Đổi thành |
+| Some people believe that | It is often argued that |
+| schools should ban mobile phones | mobile phones should not be allowed in schools |
+> It is often argued that mobile phones should not be allowed in schools. :: Câu 1, viết lại đề: thường có ý kiến rằng không nên cho phép điện thoại trong trường.
+> I largely agree with this view because phones distract students and make cheating easier. :: Câu 2, trả lời: phần lớn đồng ý, kèm 2 lý do.
+## 2. Bàn hai quan điểm
+Q Some people think that zoos are cruel. Others believe that they help to protect animals. Discuss both views and give your own opinion.
+| Trong đề | Đổi thành |
+| Some people think ... Others believe ... | While some people regard ... as ..., others argue that ... |
+| help to protect animals | play a role in protecting wildlife |
+> While some people regard zoos as cruel, others argue that they play a role in protecting wildlife. :: Câu 1: gộp cả hai quan điểm.
+> Although I understand the first view, I believe that well-run zoos are necessary. :: Câu 2: nói rõ mình nghiêng về bên nào.
+## 3. Lợi và hại
+Q More and more people are shopping online. Do the advantages of this outweigh the disadvantages?
+| Trong đề | Đổi thành |
+| More and more people are | An increasing number of people now |
+| shopping online | buy goods on the internet |
+> An increasing number of people now buy goods on the internet instead of in shops. :: Câu 1: nêu xu hướng.
+> Although this has some drawbacks, I believe that they are outweighed by the benefits. :: Câu 2: nói bên nào nặng hơn.
+## 4. Vấn đề và giải pháp
+Q In many cities, there is too much rubbish on the streets. What are the causes of this, and what can be done to solve the problem?
+| Trong đề | Đổi thành |
+| there is too much rubbish on the streets | litter has become a serious issue |
+| solve the problem | be tackled |
+> Litter on the streets has become a serious issue in many cities. :: Câu 1: nêu vấn đề.
+> This is mainly caused by a lack of bins and by careless habits, and it can be tackled through better services and education. :: Câu 2: trả lời ngắn cả hai câu hỏi.
+## 5. Tốt hay xấu
+Q Many people now read the news on social media. Is this a positive or negative development?
+| Trong đề | Đổi thành |
+| Many people now | It has become common for people to |
+| read the news on social media | get their news from social media |
+> In recent years, it has become common for people to get their news from social media. :: Câu 1: nêu xu hướng.
+> In my view, this is a largely negative development because much of this information is not checked. :: Câu 2: nói tốt hay xấu và lý do.
+## 6. Hai câu hỏi
+Q Many adults do not get enough sleep. Why is this the case? What can they do to sleep better?
+| Trong đề | Đổi thành |
+| Many adults | A large number of adults |
+| do not get enough sleep | suffer from a lack of sleep |
+> A large number of adults suffer from a lack of sleep. :: Câu 1: viết lại đề.
+> This is mostly the result of long working hours and late-night screen use, and it can be improved by keeping a regular routine. :: Câu 2: trả lời ngắn cả hai câu.
+= Lỗi hay gặp
+x Some people think that schools should ban mobile phones. (chép y đề) => It is often argued that mobile phones should not be allowed in schools. :: Chép nguyên câu đề thì phần đó không được tính cho bạn.
+x Nowadays, in this modern world, technology is a hot topic. => It is widely believed that technology improves education. :: Câu chung chung không viết lại đề.
+x Children must eat vegetables. (đề: should) => Children ought to eat vegetables. :: must mạnh hơn should, đổi mức độ là đổi nghĩa.
+x An increasing number of people has moved to cities. => An increasing number of people have moved to cities. :: an increasing number of + động từ số nhiều.
+x It is argued that people should be ate less meat. => It is argued that people should eat less meat. :: Chỉ dùng bị động khi chủ ngữ chịu tác động. V3 của eat là eaten.
+x Teenagers should not use phones. (đề: children at primary school) => Young children should not use phones. :: teenagers là 13 đến 19 tuổi, không phải học sinh tiểu học.
+! Đừng cố thay từng chữ bằng từ khó. Một câu đơn giản mà đúng nghĩa tốt hơn câu "sang" mà sai.
+= Luyện tập
+## Cấp 1. Chọn câu viết lại đúng
+?? Đề: "All children should learn to swim at school." :: Swimming is a popular sport.;;*Swimming lessons should be provided for every child at school.;;Some children can learn to swim at school. :: Phải giữ "all" (every child) và "at school".
+?? Đề: "Governments should make museums free." :: *Museums should be open to visitors at no cost.;;Museums must be closed by the government.;;Governments should build free museums. :: Đổi sang bị động và free thành at no cost.
+?? Đề: "More and more people are choosing to live alone." :: The number of houses is increasing.;;People like living alone.;;*It is becoming increasingly common for people to live alone. :: Giữ được ý "ngày càng nhiều".
+?? Đề: "Some people think that only the government can solve pollution." Từ nào bắt buộc phải giữ ý? :: some people;;*only;;think :: only là từ giới hạn, cả bài bàn về nó.
+## Cấp 2. Đổi câu
+Gõ từ còn thiếu để hai câu cùng nghĩa.
+? Schools should ban junk food. → Junk food should be ___ in schools. :: banned/prohibited :: should be + V3.
+? People depend on phones. → People's ___ on phones is a problem. :: dependence/dependency/reliance :: Động từ đổi thành danh từ.
+? Many people think that ... → It is widely ___ that ... :: believed/thought :: It is + V3 + that.
+? to solve the problem → to ___ the issue :: tackle/address/resolve :: Cả ba đều dùng được.
+? Fast food is bad for health. → Fast food is ___ to health. :: harmful/damaging :: harmful to.
+? More and more students study abroad. → An increasing ___ of students study abroad. :: number :: a number of + số nhiều.
+## Cấp 3. Tự viết mở bài
+Mỗi đề viết 2 câu: viết lại đề, rồi trả lời.
+Q 1. Some people think that parents should limit the time children spend on screens. To what extent do you agree or disagree?
+Q 2. Many people are moving from the countryside to big cities. Is this a positive or negative development?
+Q 3. Some people prefer to travel in groups. Others like to travel alone. Discuss both views and give your own opinion.
+T viet :: Ba mở bài của bạn
+A **1.** It is often argued that the time children spend on screens should be limited by their parents. I completely agree with this view because too much screen time affects children's sleep and leaves them less time to play.
+A **2.** In recent years, there has been a rise in the number of people who leave rural areas to live in big cities. I believe that this is a largely negative development because it puts pressure on housing and leaves villages without young workers.
+A **3.** While some people enjoy travelling with a group, others prefer to explore new places on their own. Although group trips are safer, I believe that travelling alone is a more valuable experience.
+
 # t2-para :: 2 :: Viết mở bài, thân bài, kết bài :: Công thức cho từng đoạn
 = Mở bài
 ## Mở bài: 2 câu là đủ
@@ -171,6 +315,7 @@ Không lập trường nào được điểm cao hơn. Hãy chọn bên bạn **
 | Nên | Không nên |
 | Nêu ý kiến rõ ngay ở mở bài | Mở bài đồng ý, kết bài lại phản đối |
 | Giữ một lập trường đến hết bài | Nêu 4, 5 lý do mà không giải thích |
+! Đề có chữ quá tuyệt đối như everyone, always, only thì **đồng ý một phần** thường dễ viết nhất. Chọn hướng dễ viết, không cần là ý thật của bạn.
 = Các bước
 Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
 B Đọc và tách đề :: 3 phút :: Tìm ba thứ: chủ đề, ý kiến, từ giới hạn (all, only, always, in cities). :: "Children should **only** drink water at school": bàn về "chỉ nước", ở trường.
@@ -221,25 +366,26 @@ F People do X because + lý do thật, + not because + lý do khác :: People dr
 ## Kết bài
 F In conclusion, although + mặt tốt, + I believe that + ý mình :: In conclusion, although it sounds attractive, I believe that it would not work. :: Tóm lại, dù nghe hấp dẫn, tôi tin nó sẽ không hiệu quả.
 F It would be more sensible to + động từ :: It would be more sensible to offer discounts. :: Sẽ hợp lý hơn nếu giảm giá.
+## Ba cách diễn đạt lại đề
+| Cách | Đề gốc | Viết lại |
+| Từ đồng nghĩa | university education should be free | higher education should be provided at no cost |
+| Đổi từ loại | to improve public health | for the improvement of public health |
+| Đổi cấu trúc câu | Some people think that the government should tax… | It is argued that sugary drinks should be taxed… |
+## Câu nêu ý kiến cho từng hướng
+| Hướng | Câu mẫu |
+| Hoàn toàn đồng ý | I completely agree with this view because … and … |
+| Không đồng ý | I strongly disagree with this idea for two main reasons. |
+| Một phần | While this policy would bring some benefits, I believe that it should only apply to … |
+## Câu mẫu theo từng chỗ trong bài
+| Chỗ dùng | Câu mẫu |
+| Câu chủ đề thân bài 1 | The main reason why I believe … is that … |
+| Câu chủ đề thân bài 2 | Another reason is that … / In addition, … |
+| Thân bài 2 khi đồng ý một phần | However, providing … for everyone would also create serious problems. |
+| Nhượng bộ rồi phản bác | Admittedly, … . However, … |
+| Kết bài | In conclusion, I firmly believe that … because … and … |
 G g-concede :: While hoặc although nêu ý của người khác trước, ý của bạn đứng sau. Không thêm but. :: **While** it is cheap, **I believe** it is a mistake.
 G g-cond :: Chuyện chưa xảy ra: if + quá khứ, would + động từ. :: If it **were** free, people **would** use it more.
 G g-hedge :: Dự đoán thì nói chừng mực: would probably, may, in many cases. :: The result **would probably** be fewer buses.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k It is often argued that [ý kiến trong đề viết lại]. I completely [agree / disagree] with this view because [lý do 1] and [lý do 2].
-K Thân bài 1 (lý do 1)
-k The main reason for my view is that [lý do 1]. This is because [giải thích]. As a result, [kết quả]. For example, [ví dụ cụ thể]. This shows that [nối lại với đề].
-K Thân bài 2 (lý do 2)
-k Another reason why I [agree / disagree] is that [lý do 2]. If [điều kiện], [kết quả]. A good example of this is [ví dụ]. It is true that [ý của phía kia], but [vì sao ý đó yếu hơn].
-K Kết bài
-k In conclusion, I firmly believe that [ý kiến bằng từ khác]. [Lý do 1 nói gọn] and [lý do 2 nói gọn] are both strong reasons for this.
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| It is often argued that | Many people believe that |
-| I completely agree | I largely agree / I partly agree |
-| The main reason for my view is that | First of all, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q Some people think that all public transport in cities should be free. To what extent do you agree or disagree?
@@ -281,6 +427,20 @@ s Cách tốt hơn :: Investing the same money in faster and more frequent servi
 W Kết bài :: In conclusion, although + mặt tốt, + ý mình. Rồi một gợi ý.
 s Nhắc lại ý kiến :: {In conclusion}, although free public transport sounds attractive, I believe that it would lead to a poorer service and {have little effect on} traffic. :: Tóm lại, dù giao thông miễn phí nghe hấp dẫn, tôi tin nó sẽ khiến dịch vụ kém đi và ít tác động đến lượng xe.
 s Gợi ý cách khác :: {It would be more sensible to} offer lower fares to students, older people and families on low incomes, and to spend the remaining money on improving the network. :: Sẽ hợp lý hơn nếu giảm giá vé cho học sinh, người già và gia đình thu nhập thấp, rồi dùng số tiền còn lại để cải thiện mạng lưới.
+= Bài mẫu 2
+Bài mẫu trước phản đối hẳn. Bài này **đồng ý một phần**, để bạn thấy cách viết khác.
+Q Some people believe that university education should be free for everyone. To what extent do you agree or disagree?
+M Đồng ý một phần
+Mở bài|{It is sometimes argued that} higher education should be provided at no cost to all students. {While I agree that} free tuition would benefit young people from poor families, I believe that it should not be offered to everyone.
+Thân bài 1|{On the one hand}, removing tuition fees would give talented students from low-income backgrounds a fair chance to succeed. {At present}, many young people who achieve excellent results at school cannot afford to go to university, so they have to take low-paid jobs instead. If they could study for free, they would gain the qualifications that employers require and eventually earn higher salaries. {For example}, in rural areas of Vietnam, many capable students give up their studies simply because their families cannot pay the fees. Free education for these students would therefore help to reduce inequality.
+Thân bài 2|{On the other hand}, making university free for everyone would place a heavy burden on public finances. Governments would have to spend a huge amount of taxpayers' money, even on students from wealthy families who can easily afford the fees. {As a result}, less funding would be available for other important services, such as hospitals and primary schools. {A fairer approach would be to} offer free tuition or scholarships only to students who are poor or academically gifted. This would help the people who need support most without wasting public money.
+Kết bài|{In conclusion}, although free university education would open doors for disadvantaged students, I believe that it should be targeted at those in financial need rather than provided for everyone, because public money is limited.
+
+## Để ý trong bài này
+- Mở bài nói rõ: đồng ý giúp sinh viên nghèo, không đồng ý miễn phí cho tất cả.
+- Thân bài 1 là mặt đồng ý, thân bài 2 là mặt không đồng ý.
+- Kết bài nhắc lại đúng quan điểm đó, không thêm ý mới.
+x Chép nguyên câu của đề vào mở bài. => Viết lại đề bằng từ khác. :: Câu chép y nguyên không được tính là của bạn.
 = Luyện tập
 ## Điền từ
 ? If fares were abolished, cities ___ (lose) income. (2 từ) :: would lose :: If + quá khứ, would + động từ.
@@ -293,7 +453,37 @@ s Gợi ý cách khác :: {It would be more sensible to} offer lower fares to st
 x I am agree with this idea. => I agree with this idea. :: agree là động từ, không cần am.
 x In my opinion, I think that ... => In my opinion, ... / I think that ... :: Chỉ dùng một trong hai.
 x Although it is cheap, but it is slow. => Although it is cheap, it is slow. :: Đã có although thì bỏ but.
+## Tự viết, cấp 1. Mở bài cho 2 đề
+Mỗi đề viết 2 câu: viết lại đề, rồi nêu ý kiến.
+Q Some people think that the government should tax sugary drinks to improve public health. To what extent do you agree or disagree?
+Q Children should be taught how to cook at school. Do you agree or disagree?
+T intro :: Hai mở bài của bạn
+A **Đề 1:** It is often suggested that sugary drinks should be taxed in order to improve people's health. I completely agree with this idea because such a tax would reduce sugar consumption and raise money for health services.
+A **Đề 2:** Some people believe that cooking should be part of the school curriculum. I strongly agree with this view, as it would help children develop healthy eating habits and become more independent.
+## Tự viết, cấp 2. Lên dàn ý trong 8 phút
+Dùng đề 1 (thuế đồ uống có đường). Ghi hướng trả lời và câu chủ đề của hai thân bài. Mỗi đoạn có Vì sao → Kết quả → Ví dụ.
+T plan :: Dàn ý của bạn
+A **Hướng:** hoàn toàn đồng ý.
+A **Thân bài 1:** giá cao → mua ít → giảm đường → giảm béo phì, tiểu đường → ví dụ Mexico 2014.
+A **Thân bài 2:** tiền thuế → đầu tư y tế, giáo dục sức khoẻ → giảm chi phí điều trị lâu dài → ví dụ: nước uống miễn phí trong trường học.
+## Tự viết, cấp 3. Bài hoàn chỉnh trong 40 phút
+Viết theo dàn ý cấp 2, 250 đến 280 từ, có ít nhất 2 câu phức.
+T essay :: Bài viết của bạn
+A **Mở bài:** It is often suggested that sugary drinks should be taxed in order to improve people's health. I completely agree with this idea because such a tax would reduce sugar consumption and raise money for health services.
+A **Thân bài 1:** The main reason why I support this policy is that higher prices would discourage people from buying sugary drinks. Many consumers, especially teenagers, choose these products because they are cheap and widely available. If a can of soft drink cost noticeably more, they would be more likely to drink water or milk instead, which would lower their risk of obesity and type 2 diabetes. Over time, these small changes would make a real difference, because many people drink several cans a week without realising how much sugar they contain. For example, after Mexico introduced a tax on sugary drinks in 2014, purchases of these drinks fell noticeably.
+A **Thân bài 2:** Another reason is that the money collected from this tax could be used to protect public health. Governments could spend it on hospitals, health education campaigns or free drinking water in schools. In the long term, this would reduce the cost of treating diet-related diseases, which is a heavy burden on the healthcare system in many countries. Some people argue that the tax is unfair to low-income families. However, these families are often the most affected by diet-related illnesses, so they would also benefit the most from better health services.
+A **Kết bài:** In conclusion, I firmly believe that taxing sugary drinks is a sensible policy, since it would both reduce sugar consumption and provide funding for health services.
+## Viết đề khác
 P opinion
+= Thẻ ghi nhớ
+Tự trả lời trong đầu, rồi bấm vào câu hỏi để xem đáp án.
+N Dạng Opinion có câu hỏi nào? :: To what extent do you agree or disagree? / Do you agree or disagree?
+N 2 hướng trả lời Opinion? :: Một bên (2 lý do cùng phía) hoặc một phần (thân 1 đồng ý, thân 2 không đồng ý).
+N Khi nào nên đồng ý một phần? :: Khi đề quá tuyệt đối: everyone, always, only.
+N Mở bài Opinion gồm mấy câu, câu gì? :: 2 câu: diễn đạt lại đề + nêu quan điểm.
+N 3 cách diễn đạt lại đề? :: Từ đồng nghĩa, đổi từ loại, đổi cấu trúc câu. Ví dụ: It is argued that … should be …
+N Câu nêu quan điểm đồng ý một phần? :: While …, I believe that … Ví dụ: While free tuition has benefits, I believe it should not be offered to everyone.
+N Kết bài có được thêm ý mới không? :: Không. Nhắc lại quan điểm + tóm 2 lý do. Ví dụ: In conclusion, I firmly believe that … because … and …
 
 # discuss :: 2 :: Bàn hai quan điểm (Discussion) :: Discuss both views and give your own opinion
 = Cách làm
@@ -317,6 +507,7 @@ Thiếu việc nào cũng mất điểm. Người học hay quên việc thứ b
 | Nên | Không nên |
 | Viết công bằng cho cả hai bên | Quên nêu ý kiến của mình |
 | Nói rõ bạn nghiêng về bên nào | Chê bên kia ngay trong đoạn giới thiệu nó |
+! Ý kiến của bạn nên xuất hiện 3 lần: mở bài, thân bài 2 và kết bài.
 = Các bước
 Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
 B Đọc và tách đề :: 3 phút :: Tìm hai quan điểm. Viết mỗi bên thành một câu ngắn tiếng Việt. :: Bên 1: nên học đại học. Bên 2: nên đi làm luôn.
@@ -363,25 +554,16 @@ F When + chủ ngữ + V, + they learn to + động từ :: When children play f
 F Not only does + chủ ngữ + V nguyên mẫu, + but it also + V :: Not only does it save money, but it also teaches skills. :: Nó không chỉ tiết kiệm tiền mà còn dạy kỹ năng.
 ## Kết bài
 F In conclusion, although + quan điểm 1, + I am convinced that + quan điểm 2 :: In conclusion, although clubs are useful, I am convinced that free time matters more. :: Tóm lại, dù câu lạc bộ có ích, tôi tin chắc thời gian tự do quan trọng hơn.
+## Câu mẫu theo từng đoạn
+| Đoạn | Nội dung | Câu mẫu |
+| **Mở bài** | Diễn đạt lại 2 quan điểm + ý của bạn | While some people believe that …, others argue that … . This essay will discuss both views, but I believe that … |
+| **Thân bài 1** | Quan điểm bạn **không** theo: trình bày khách quan | On the one hand, some people argue that … / Supporters of this view point out that … |
+| **Thân bài 2** | Quan điểm bạn theo + vì sao | On the other hand, others believe that … / I agree with this view because … |
+| **Kết bài** | Tóm 2 quan điểm, nhắc ý của bạn | In conclusion, although …, I believe that … |
+! Động từ hay dùng để kể ý người khác: argue, claim, believe, point out, suggest.
 G g-link :: On the one hand luôn đi cùng on the other hand, và chỉ dùng cho hai ý trái nhau. :: **On the one hand**, ... **On the other hand**, ...
 G g-rel :: those who nghĩa là "những người mà", theo sau là động từ số nhiều. :: **those who believe** that clubs are safe
 G g-emph :: Not only does ... đảo does lên trước chủ ngữ. Mỗi bài dùng một lần là đủ. :: **Not only does** it help, but it also ...
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k People have different views about [chủ đề]. While some believe that [quan điểm 1], I agree with those who think that [quan điểm 2].
-K Thân bài 1 (quan điểm 1)
-k On the one hand, there are good reasons why some people support [quan điểm 1]. They argue that [lý do 1], because [giải thích]. For example, [ví dụ]. In addition, [lý do 2].
-K Thân bài 2 (quan điểm 2 và ý của mình)
-k On the other hand, I believe that [quan điểm 2]. The main reason is that [lý do 1]. This means that [kết quả]. For instance, [ví dụ]. Furthermore, [lý do 2], which [lợi ích thêm].
-K Kết bài
-k In conclusion, although [quan điểm 1] has some benefits, I am convinced that [quan điểm 2] because [lý do chính].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| People have different views about | There is some debate about |
-| They argue that | Supporters of this idea say that |
-| Furthermore, | In addition, / What is more, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q Some people believe that children should spend their free time in organised activities such as sports clubs. Others think that they should be free to decide what to do. Discuss both views and give your own opinion.
@@ -418,6 +600,17 @@ s Lý do 2 :: In addition, school days are already full of timetables, so childr
 W Kết bài :: In conclusion, although + bên 1, + I am convinced that + bên 2. Rồi một gợi ý.
 s Nhắc lại ý mình :: {In conclusion}, although clubs can teach teamwork and keep children safe, {I am convinced that} free choice is more valuable for their development. :: Tóm lại, dù câu lạc bộ dạy làm việc nhóm và giữ trẻ an toàn, tôi tin chắc được tự chọn có giá trị hơn cho sự phát triển của trẻ.
 s Gợi ý cân bằng :: {Ideally}, parents should offer one or two activities a week and leave the rest of the time for children to manage by themselves. :: Tốt nhất, cha mẹ nên cho trẻ một hai hoạt động mỗi tuần và để phần còn lại cho trẻ tự sắp xếp.
+= Bài mẫu 2
+Q Some people think that children should start school at a very early age, while others believe they should not begin formal education until they are older. Discuss both views and give your own opinion.
+M Nghiêng về quan điểm thứ hai
+Mở bài|{While some people believe that} children should start school as early as possible, {others argue that} formal education should begin at a later age. {This essay will discuss both views}, but I believe that children benefit more from starting school later.
+Thân bài 1|{On the one hand}, {supporters of early schooling point out that} young children learn extremely quickly. If they start school at the age of three or four, they can develop basic reading and counting skills before their peers and may perform better in later years. Early schooling is also convenient for working parents, who often have nobody to look after their children during the day. For these families, school offers both safety and education at the same time.
+Thân bài 2|{On the other hand}, others claim that children under six should spend most of their time playing rather than studying. {I agree with this view because} play helps young children develop important social and emotional skills, such as sharing, communicating and solving problems. Being forced to sit still and follow lessons too early may cause stress and make children lose interest in learning. {For instance}, in Finland, children do not start formal school until they are seven, yet the country's students achieve excellent results. This suggests that a later start does not harm learning. When children are ready, they usually catch up quickly, and they are more likely to see school as an enjoyable place.
+Kết bài|{In conclusion}, although starting school early may give children an academic head start, I believe that delaying formal education allows them to develop more naturally and enjoy learning.
+
+## Để ý trong bài này
+- Ý kiến của người viết có ở cuối mở bài, ở câu "I agree with this view because" và ở kết bài.
+- Thân bài 1 kể ý người khác bằng "supporters of ... point out that", không chê.
 = Luyện tập
 ## Điền từ
 ? On the other ___, children need freedom. :: hand :: on the other hand.
@@ -430,7 +623,26 @@ s Gợi ý cân bằng :: {Ideally}, parents should offer one or two activities 
 x On one side, ... On other side, ... => On the one hand, ... On the other hand, ... :: Cụm cố định.
 x Some people believes => Some people believe :: people là số nhiều.
 x People who think that, they argue ... => People who think that argue ... :: Thừa they.
+## Tự viết, cấp 1. Mở bài
+Q Some people think that children should learn to cook at school, while others think this is the job of parents. Discuss both views and give your own opinion.
+T intro :: Mở bài của bạn
+A Some people argue that schools should teach children how to cook, whereas others believe that parents are responsible for this. This essay will discuss both views, but I believe that schools should play the main role.
+## Tự viết, cấp 2. Bài hoàn chỉnh trong 40 phút
+Cùng đề cấp 1. Thân bài 1: vì sao là việc của cha mẹ. Thân bài 2: vì sao trường nên dạy. Dùng ít nhất 2 câu bị động và 2 động từ như argue, claim, point out.
+T essay :: Bài viết của bạn
+A **Mở bài:** Some people argue that schools should teach children how to cook, whereas others believe that parents are responsible for this. This essay will discuss both views, but I believe that schools should play the main role.
+A **Thân bài 1:** On the one hand, those who see cooking as a family matter point out that children can easily learn at home by helping their parents prepare meals. Each family has its own food culture, and traditional dishes are best passed down from one generation to the next in the kitchen at home. For example, a grandmother who makes spring rolls with her grandchildren teaches them both a recipe and a family tradition. Moreover, schools already have a crowded timetable, so adding cooking classes might reduce the time available for core subjects.
+A **Thân bài 2:** On the other hand, others claim that cooking should be taught at school, and I agree with this view. Nowadays, many parents work long hours and often rely on ready meals or takeaways, so their children are never shown how to cook. If basic cooking skills were taught by trained teachers, every child would have the same opportunity to learn about healthy food, regardless of their family background. Schools also have the space and equipment that some homes lack, and pupils often enjoy trying new dishes with their classmates. This could help to reduce childhood obesity, which is a growing problem in many countries.
+A **Kết bài:** In conclusion, although parents can teach their children to cook, I believe that schools are in a better position to make sure that all children learn this essential life skill.
+## Viết đề khác
 P discuss
+= Thẻ ghi nhớ
+Tự trả lời trong đầu, rồi bấm vào câu hỏi để xem đáp án.
+N Câu hỏi dạng Discussion? :: Discuss both views and give your own opinion.
+N Lỗi nặng nhất của bài Discussion? :: Quên nêu ý kiến của mình hoặc chỉ viết 1 quan điểm.
+N Quan điểm của mình nên để ở thân bài mấy? :: Thân bài 2, để dẫn thẳng tới kết bài.
+N Mở bài Discussion mẫu? :: While some people believe that …, others argue that … . This essay will discuss both views, but I believe that …
+N Động từ tường thuật hay dùng trong Discussion? :: argue, claim, believe, point out, suggest. Ví dụ: Supporters of this view point out that …
 
 # adv :: 2 :: Lợi và hại (Advantages and disadvantages) :: Nêu hai mặt, có khi hỏi bên nào nặng hơn
 = Cách làm
@@ -451,6 +663,7 @@ Là **nặng hơn, quan trọng hơn**, không phải "nhiều hơn". Một cái
 | Nên | Không nên |
 | Xem kỹ đề có chữ outweigh không | Đếm số lợi và số hại rồi so |
 | Cho thấy cái hại có thể khắc phục | Quên trả lời "bên nào nặng hơn" |
+! Đề có outweigh: bên **yếu hơn** viết trước, bên **mạnh hơn** viết sau. Mở bài và kết bài phải nói rõ bên nào hơn.
 = Các bước
 Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
 B Đọc và tách đề :: 3 phút :: Tìm xu hướng được nói đến. Xem đề hỏi "là gì" hay hỏi "bên nào nặng hơn". :: Có outweigh → phải nêu ý kiến.
@@ -499,25 +712,15 @@ F There is also a wider benefit for society: + câu :: There is also a wider ben
 ## So sánh hai mặt
 F Despite + danh từ, + câu :: Despite these problems, the trend is positive. :: Dù có những vấn đề này, xu hướng vẫn tích cực.
 F The benefits, which include + A, B and C, + are far greater :: The benefits, which include lower costs and cleaner air, are far greater. :: Lợi ích, gồm chi phí thấp hơn và không khí sạch hơn, lớn hơn nhiều.
+## Câu mẫu theo từng chỗ trong bài
+| Chỗ dùng | Câu mẫu |
+| Mở bài (kiểu 2) | Although this trend has some drawbacks, I believe that the benefits are far more significant. |
+| Nêu lợi | One major benefit of … is that … / … also allows people to … |
+| Nêu hại | The main drawback of … is that … / Another disadvantage is that … |
+| Kết bài (kiểu 2) | In conclusion, I believe that the advantages of … clearly outweigh the disadvantages. |
 G g-noun :: Sau the drawback of, a lack of là danh từ hoặc V-ing, không phải cả câu. :: the drawback of **working** alone, a lack of **contact**
 G g-concede :: Although + câu. Despite + danh từ. :: **Although** it is hard ... = **Despite** the difficulty ...
 G g-compare :: far, much đứng trước so sánh hơn để nhấn mạnh. :: **far greater**, **much healthier**
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k In recent years, more and more people have [V3 + xu hướng]. Although this has some [disadvantages / advantages], I believe that the [benefits / drawbacks] are greater.
-K Thân bài 1 (bên nhẹ hơn)
-k The main [drawback / benefit] of [xu hướng] is that [ý chính]. This is because [giải thích]. For example, [ví dụ]. However, this can be reduced if [cách khắc phục].
-K Thân bài 2 (bên nặng hơn)
-k Despite this, the [advantages / disadvantages] are more important. Firstly, [ý 1], which means that [kết quả]. For instance, [ví dụ]. Secondly, [ý 2]. As a result, [ai] can [lợi ích lâu dài].
-K Kết bài
-k In conclusion, although [bên nhẹ hơn], this is outweighed by [bên nặng hơn].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| Đề chỉ hỏi lợi và hại là gì | This essay will look at both the advantages and the disadvantages. |
-| the benefits are greater | the advantages outweigh the disadvantages |
-| Despite this, | Nevertheless, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q In many countries, more and more people are working from home. Do the advantages of this trend outweigh the disadvantages?
@@ -552,6 +755,18 @@ s Lợi cho xã hội :: {There is also a wider benefit for society}: with fewer
 W Kết bài :: Nhắc hại (sửa được), rồi nhắc lợi (lớn hơn).
 s Hại nhưng sửa được :: {In conclusion}, working from home can lead to isolation and slower communication, but these difficulties {can be managed with} regular meetings. :: Tóm lại, làm việc tại nhà có thể gây cô lập và trao đổi chậm, nhưng khó khăn này có thể xử lý bằng các buổi gặp đều đặn.
 s Lợi lớn hơn :: The benefits, which include more free time, lower costs and cleaner cities, {are far greater}, and I therefore see this trend as a welcome one. :: Lợi ích, gồm nhiều thời gian rảnh hơn, chi phí thấp hơn và thành phố sạch hơn, lớn hơn nhiều, nên tôi thấy đây là xu hướng đáng mừng.
+= Bài mẫu 2
+Vẫn là đề làm việc ở nhà, nhưng viết theo cách đơn giản hơn. So hai bài để thấy một đề có nhiều cách viết.
+Q Nowadays, more and more people are working from home. Do the advantages of this trend outweigh the disadvantages?
+M Lợi nặng hơn hại
+Mở bài|In recent years, working from home has become increasingly common. {Although this trend has some drawbacks}, I believe that the benefits are far more significant.
+Thân bài 1 (hại)|{The main drawback of working from home is that} employees may feel isolated. Without face-to-face contact with colleagues, they can miss out on informal conversations, which often lead to new ideas and stronger working relationships. New staff are affected the most, because they cannot simply turn to a colleague and ask a question. In addition, some people find it difficult to separate work from family life, so they end up working longer hours. These drawbacks can usually be reduced with regular online meetings and a few days in the office each month.
+Thân bài 2 (lợi)|{However, these problems are outweighed by the advantages}. {One major benefit is that} people no longer have to commute, which saves them time and money. {For example}, an office worker in Hanoi who spends an hour in traffic each way could use those two hours to exercise, cook healthy meals or spend time with their children. {As a result}, many workers feel healthier and less stressed, and they often perform better. People who live far from big cities, or who have young children, can also apply for jobs that were impossible for them in the past. Working from home also allows companies to reduce the cost of renting office space, and it can help to cut air pollution in busy cities.
+Kết bài|{In conclusion}, while working from home can make some employees feel lonely, I believe that the time saved and the benefits for the environment clearly outweigh this disadvantage.
+
+## Để ý trong bài này
+- Bên yếu hơn (hại) viết trước, bên mạnh hơn (lợi) viết sau.
+- Câu "However, these problems are outweighed by the advantages" nối hai đoạn và nhắc lại quan điểm.
 = Luyện tập
 ## Điền từ
 ? The advantages ___ (nặng hơn) the disadvantages. :: outweigh :: Chủ ngữ số nhiều nên không thêm s.
@@ -564,7 +779,28 @@ s Lợi lớn hơn :: The benefits, which include more free time, lower costs an
 x Despite it is convenient, ... => Although it is convenient, ... / Despite its convenience, ... :: Despite + danh từ, although + câu.
 x The advantages are outweigh the disadvantages. => The advantages outweigh the disadvantages. :: outweigh là động từ thường.
 x People can save the time and money. => People can save time and money. :: Nói chung thì không có the.
+## Tự viết, cấp 1. Mở bài và dàn ý
+Q More and more people are using online doctors instead of visiting a clinic. Do the advantages of this outweigh the disadvantages?
+Viết mở bài 2 câu và dàn ý cho hai thân bài.
+T intro :: Mở bài và dàn ý của bạn
+A **Mở bài:** An increasing number of patients are now consulting doctors online rather than going to a clinic. Although this has some disadvantages, I believe that the advantages are greater.
+A **Thân bài 1 (hại):** bác sĩ không khám trực tiếp → dễ chẩn đoán sai; người già khó dùng công nghệ.
+A **Thân bài 2 (lợi):** tiết kiệm thời gian, không phải chờ; người ở vùng xa vẫn gặp bác sĩ giỏi; giảm lây bệnh ở phòng chờ.
+## Tự viết, cấp 2. Bài hoàn chỉnh trong 40 phút
+Cùng đề cấp 1, 250 đến 280 từ. Dùng ít nhất 1 câu so sánh.
+T essay :: Bài viết của bạn
+A **Mở bài:** An increasing number of patients are now consulting doctors online rather than going to a clinic. Although this has some disadvantages, I believe that the advantages are greater.
+A **Thân bài 1 (hại):** The main drawback is that doctors cannot examine patients in person. They have to rely on photos and descriptions, so there is a higher risk that a serious illness will be missed. Another problem is that some older people find the technology difficult to use. However, these problems can be reduced if online appointments are used only for minor health problems, and if patients with worrying symptoms are sent to a hospital immediately.
+A **Thân bài 2 (lợi):** Despite these drawbacks, the benefits are more important. One major benefit is that patients save a great deal of time. Instead of travelling to a clinic and waiting for hours, they can talk to a doctor from home or from the office. This is especially helpful for busy parents, who often delay seeing a doctor because they cannot leave work. Online consultations are also much more convenient for people in remote areas. For example, a farmer in a mountain village in Vietnam can speak to a specialist in Hanoi without paying for a long bus journey. In addition, fewer people sit together in crowded waiting rooms, which means that infectious diseases such as flu spread less easily. Doctors benefit as well, because they have more time for urgent cases.
+A **Kết bài:** In conclusion, although online doctors cannot replace physical examinations, I believe that the time saved and the better access to healthcare clearly outweigh the disadvantages.
+## Viết đề khác
 P adv
+= Thẻ ghi nhớ
+Tự trả lời trong đầu, rồi bấm vào câu hỏi để xem đáp án.
+N Đề "What are the advantages and disadvantages?" có phải nêu ý kiến không? :: Không bắt buộc. Thân 1 lợi, thân 2 hại.
+N Đề "outweigh" phải làm gì? :: Chọn bên nào hơn; nói rõ ở mở bài và kết bài.
+N Bài outweigh viết bên nào trước? :: Bên yếu hơn trước, bên mạnh hơn sau.
+N Câu nối sang bên mạnh hơn? :: However, these problems are outweighed by the advantages.
 
 # problem :: 2 :: Vấn đề và giải pháp (Problem and solution) :: Nguyên nhân, hậu quả, cách giải quyết
 = Cách làm
@@ -642,22 +878,6 @@ F In conclusion, + vấn đề + is mainly caused by + A and B :: In conclusion,
 G g-cond :: Giải pháp chưa làm thì dùng if + quá khứ, would. :: If cities **built** more lanes, traffic **would** fall.
 G g-passive :: should be + V3 khi không cần nói ai làm, hoặc khi nhấn vào việc. :: More buses **should be bought**.
 G g-noun :: Sau due to, lead to, result in là danh từ. :: lead to **an increase** in traffic
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k [Vấn đề] has become a serious problem in many [cities / countries]. This is mainly due to [nguyên nhân 1] and [nguyên nhân 2], and it can be tackled by [giải pháp 1] and [giải pháp 2].
-K Thân bài 1 (nguyên nhân)
-k There are two main causes of this problem. The first is [nguyên nhân 1]. This is because [giải thích]. As a result, [kết quả]. The second cause is [nguyên nhân 2]. For example, [ví dụ].
-K Thân bài 2 (giải pháp)
-k Several measures could be taken to deal with this. To begin with, the government should [giải pháp 1]. If this were done, [tác dụng]. In addition, [ai] could [giải pháp 2]. This would [tác dụng].
-K Kết bài
-k In conclusion, [vấn đề] is mainly caused by [nguyên nhân nói gọn]. However, the situation could be improved if [giải pháp nói gọn].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| Đề hỏi hậu quả: two main causes of | This leads to two main problems. |
-| can be tackled by | can be solved by / can be reduced by |
-| the government should | schools should / companies could |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q In many cities, traffic congestion is getting worse. What are the causes of this problem, and what measures could be taken to reduce it?
@@ -781,22 +1001,6 @@ F It is true that + mặt kia. + Nevertheless, + ý mình :: It is true that it 
 G g-tense :: in recent years đi với hiện tại hoàn thành: have / has + V3. :: Prices **have risen** in recent years.
 G g-emph :: What concerns me most is ... đưa điều quan trọng ra cuối câu để nhấn mạnh. :: **What** worries me **is** the waste.
 G g-part :: , leaving hoặc , causing nêu kết quả mà không cần câu mới. :: Shops close, **leaving** people without jobs.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k In recent years, it has become common for people to [xu hướng]. In my opinion, this is a largely [positive / negative] development because [lý do 1] and [lý do 2].
-K Thân bài 1 (lý do 1)
-k The main reason why I see this as [positive / negative] is that [lý do 1]. This allows people to [kết quả]. For example, [ví dụ]. In the past, by contrast, [trước kia thế nào].
-K Thân bài 2 (lý do 2 và mặt kia)
-k Another important point is that [lý do 2]. As a result, [kết quả]. It is true that [mặt kia]. Nevertheless, [vì sao mặt kia không đáng lo bằng].
-K Kết bài
-k In conclusion, I believe that this trend is largely [positive / negative]. Although [mặt kia nói gọn], [lý do chính nói gọn].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| it has become common for people to | more and more people have [V3] |
-| This allows people to (tốt) | This makes it harder for people to (xấu) |
-| Nevertheless, | However, |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q These days, many people buy most of their clothes online instead of in shops. Is this a positive or negative development?
@@ -916,22 +1120,6 @@ F Ai + can help by + V-ing :: Parents can help by reading to their children. :: 
 G g-link :: The first, the second, as for, finally giúp người đọc biết bạn đang trả lời câu nào. :: **As for** how to change this, ...
 G g-rel :: reasons why + câu thường. Không đảo như câu hỏi. :: the reasons **why people read** less
 G g-hedge :: Nói về số đông thì dùng tend to, many, seem to. :: People **tend to** choose easy things.
-= Skeleton
-Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
-K Mở bài
-k [Chủ đề của đề viết lại]. This is mainly because [trả lời ngắn câu 1], and I believe that [trả lời ngắn câu 2].
-K Thân bài 1 (chỉ trả lời câu 1)
-k There are two main reasons why [nội dung câu 1]. The first is that [ý 1]. This means that [giải thích]. The second reason is that [ý 2]. For example, [ví dụ].
-K Thân bài 2 (chỉ trả lời câu 2)
-k As for [nội dung câu 2], I think that [câu trả lời]. The main reason is that [ý 1]. For instance, [ví dụ]. In addition, [ý 2]. As a result, [kết quả].
-K Kết bài
-k In conclusion, [câu trả lời 1 nói gọn]. In my view, [câu trả lời 2 nói gọn].
-## Đổi câu cho đỡ rập khuôn
-| Thay cho | Có thể viết |
-| There are two main reasons why | [Nội dung] for two main reasons. |
-| Câu 2 hỏi tốt hay xấu | I see this as a largely positive / negative trend |
-| Câu 2 hỏi làm gì | The best way to do this is to [động từ] |
-! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
 = Đề mẫu
 Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
 Q Fewer and fewer people read books for pleasure. Why is this happening? What can be done to encourage people to read more?
