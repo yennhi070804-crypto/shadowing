@@ -90,38 +90,36 @@ Không chắc từ mới có đúng nghĩa không thì giữ từ cũ. Lặp m�
 ?? Kết bài **không** nên có gì? :: Ý kiến của bạn;;Tóm tắt lý do;;*Một ý hoàn toàn mới :: Ý mới không còn chỗ để giải thích.
 
 # opinion :: 2 :: Đồng ý hay không đồng ý (Opinion) :: To what extent do you agree or disagree?
-Q Some people think that all public transport in cities should be free. To what extent do you agree or disagree?
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề đưa ra **một ý kiến**. Bạn phải nói mình đồng ý hay không, và giải thích vì sao. Câu hỏi hay gặp:
 - To what extent do you agree or disagree?
 - Do you agree or disagree?
-## Tách đề thành 3 phần
-| Phần | Trong đề này |
-| Chủ đề | public transport in cities (giao thông công cộng) |
-| Ý kiến | should be free (nên miễn phí) |
-| Từ giới hạn | **all** (tất cả), **in cities** (trong thành phố) |
-Từ giới hạn rất quan trọng. Ở đây chỉ bàn về **thành phố**, không bàn về nông thôn.
 ## Chọn một lập trường và giữ đến cuối
 | Lập trường | Thân bài 1 | Thân bài 2 |
 | Đồng ý hẳn | Lý do 1 | Lý do 2 |
 | Phản đối | Lý do 1 | Lý do 2 |
 | Đồng ý một phần | Chỗ đồng ý | Chỗ không đồng ý |
 Không lập trường nào được điểm cao hơn. Hãy chọn bên bạn **có nhiều ý hơn**.
-= Tìm ý
-## Việc 1. Viết nhanh ý của cả hai bên
-| Đồng ý (nên miễn phí) | Phản đối |
-| Giúp người thu nhập thấp | Thành phố mất nguồn thu |
-| Có thể bớt xe hơi | Dịch vụ kém đi |
-| Không khí sạch hơn | Người đi ô tô cần nhanh, không cần rẻ |
-## Việc 2. Chọn bên và 2 ý mạnh nhất
-Chọn **phản đối**, với ý "dịch vụ kém đi" và "không làm bớt ô tô".
-## Việc 3. Kéo dài mỗi ý bằng 3 câu hỏi
-| Câu hỏi | Ý 1 | Ý 2 |
-| Vì sao? | Chạy xe tốn tiền: lương, sửa chữa | Người ta lái xe vì nhanh, tiện |
-| Dẫn đến gì? | Mất tiền vé thì xe cũ, ít chuyến | Miễn phí chỉ hút người đang đi bộ, đạp xe |
-| Ví dụ? | Y tá đi làm lúc 6 giờ, xe một tiếng một chuyến | Họ vẫn trả nhiều tiền xăng và đỗ xe |
-! Mẹo: mỗi thân bài chỉ một ý, nhưng phải trả lời đủ ba câu hỏi này.
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Viết lại đề, nêu ý kiến và 2 lý do | 2 |
+| Thân bài 1 | Lý do 1, giải thích, ví dụ | 5 đến 6 |
+| Thân bài 2 | Lý do 2, giải thích, ví dụ | 5 đến 6 |
+| Kết bài | Nhắc lại ý kiến bằng từ khác | 1 đến 2 |
+## Nên và không nên
+| Nên | Không nên |
+| Nêu ý kiến rõ ngay ở mở bài | Mở bài đồng ý, kết bài lại phản đối |
+| Giữ một lập trường đến hết bài | Nêu 4, 5 lý do mà không giải thích |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Tìm ba thứ: chủ đề, ý kiến, từ giới hạn (all, only, always, in cities). :: "Children should **only** drink water at school": bàn về "chỉ nước", ở trường.
+B Chọn lập trường :: 1 phút :: Viết nhanh 2 đến 3 ý cho mỗi bên. Bên nào nhiều ý hơn thì chọn. :: Đồng ý: tốt cho răng, rẻ. Phản đối: trẻ cũng cần sữa.
+B Lập dàn ý :: 4 phút :: Chọn 2 lý do mạnh nhất. Với mỗi lý do trả lời: vì sao, dẫn đến gì, ví dụ. :: Tốt cho răng → ít đường → ít sâu răng → ví dụ: học sinh bỏ nước ngọt
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 viết lại đề, câu 2 nêu ý kiến và hai lý do. :: I completely agree with this idea because it protects children's teeth and saves money.
+B Viết thân bài 1 :: 10 phút :: 5 đến 6 câu cho lý do 1: ý chính, giải thích, kết quả, ví dụ. :: The main reason for my view is that ...
+B Viết thân bài 2 :: 10 phút :: 5 đến 6 câu cho lý do 2, cùng cách làm. :: Another reason why I agree is that ...
+B Viết kết bài và soát :: 7 phút :: Nhắc lại ý kiến bằng từ khác, không thêm ý mới. Rồi soát: động từ số ít hay số nhiều, a và the, dấu câu. :: In conclusion, I firmly believe that ...
 = Từ vựng
 ## Nêu ý kiến
 V completely agree with :: hoàn toàn đồng ý với :: I completely agree with this view.
@@ -147,7 +145,7 @@ V convenient :: tiện lợi :: Cars are convenient.
 V reduce traffic :: giảm lượng xe :: This would not reduce traffic.
 V people on low incomes :: người thu nhập thấp :: It helps people on low incomes.
 V invest in :: đầu tư vào :: Cities should invest in trains.
-= Cấu trúc
+= Cấu trúc hay
 Sắp theo thứ tự bạn sẽ dùng trong bài.
 ## Mở bài: nêu ý kiến
 F It is sometimes argued that + ý kiến trong đề :: It is sometimes argued that buses should be free. :: Đôi khi có ý kiến cho rằng xe buýt nên miễn phí.
@@ -166,7 +164,45 @@ F It would be more sensible to + động từ :: It would be more sensible to of
 G g-concede :: While hoặc although nêu ý của người khác trước, ý của bạn đứng sau. Không thêm but. :: **While** it is cheap, **I believe** it is a mistake.
 G g-cond :: Chuyện chưa xảy ra: if + quá khứ, would + động từ. :: If it **were** free, people **would** use it more.
 G g-hedge :: Dự đoán thì nói chừng mực: would probably, may, in many cases. :: The result **would probably** be fewer buses.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k It is often argued that [ý kiến trong đề viết lại]. I completely [agree / disagree] with this view because [lý do 1] and [lý do 2].
+K Thân bài 1 (lý do 1)
+k The main reason for my view is that [lý do 1]. This is because [giải thích]. As a result, [kết quả]. For example, [ví dụ cụ thể]. This shows that [nối lại với đề].
+K Thân bài 2 (lý do 2)
+k Another reason why I [agree / disagree] is that [lý do 2]. If [điều kiện], [kết quả]. A good example of this is [ví dụ]. It is true that [ý của phía kia], but [vì sao ý đó yếu hơn].
+K Kết bài
+k In conclusion, I firmly believe that [ý kiến bằng từ khác]. [Lý do 1 nói gọn] and [lý do 2 nói gọn] are both strong reasons for this.
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| It is often argued that | Many people believe that |
+| I completely agree | I largely agree / I partly agree |
+| The main reason for my view is that | First of all, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q Some people think that all public transport in cities should be free. To what extent do you agree or disagree?
+## Tách đề thành 3 phần
+| Phần | Trong đề này |
+| Chủ đề | public transport in cities (giao thông công cộng) |
+| Ý kiến | should be free (nên miễn phí) |
+| Từ giới hạn | **all** (tất cả), **in cities** (trong thành phố) |
+Từ giới hạn rất quan trọng. Ở đây chỉ bàn về **thành phố**, không bàn về nông thôn.
+## Tìm ý, việc 1. Viết nhanh ý của cả hai bên
+| Đồng ý (nên miễn phí) | Phản đối |
+| Giúp người thu nhập thấp | Thành phố mất nguồn thu |
+| Có thể bớt xe hơi | Dịch vụ kém đi |
+| Không khí sạch hơn | Người đi ô tô cần nhanh, không cần rẻ |
+## Tìm ý, việc 2. Chọn bên và 2 ý mạnh nhất
+Chọn **phản đối**, với ý "dịch vụ kém đi" và "không làm bớt ô tô".
+## Tìm ý, việc 3. Kéo dài mỗi ý bằng 3 câu hỏi
+| Câu hỏi | Ý 1 | Ý 2 |
+| Vì sao? | Chạy xe tốn tiền: lương, sửa chữa | Người ta lái xe vì nhanh, tiện |
+| Dẫn đến gì? | Mất tiền vé thì xe cũ, ít chuyến | Miễn phí chỉ hút người đang đi bộ, đạp xe |
+| Ví dụ? | Y tá đi làm lúc 6 giờ, xe một tiếng một chuyến | Họ vẫn trả nhiều tiền xăng và đỗ xe |
+! Mẹo: mỗi thân bài chỉ một ý, nhưng phải trả lời đủ ba câu hỏi này.
+= Hướng dẫn viết
 W Mở bài :: Câu 1 viết lại đề. Câu 2 nêu ý kiến + hai lý do.
 s Viết lại đề: some people think đổi thành it is sometimes argued, free đổi thành not charge passengers :: {It is sometimes argued that} buses and trains in cities should not charge passengers at all. :: Đôi khi có ý kiến cho rằng xe buýt và tàu trong thành phố không nên thu tiền hành khách.
 s Ý kiến + 2 lý do sẽ viết ở thân bài :: {While I accept that} this would help some people, {I largely disagree with the idea because} it would damage the quality of the service and would not persuade many drivers to change their habits. :: Dù thừa nhận việc này giúp được một số người, tôi phần lớn không đồng ý vì nó làm giảm chất lượng dịch vụ và không khiến nhiều người lái xe đổi thói quen.
@@ -200,34 +236,36 @@ x Although it is cheap, but it is slow. => Although it is cheap, it is slow. :: 
 P opinion
 
 # discuss :: 2 :: Bàn hai quan điểm (Discussion) :: Discuss both views and give your own opinion
-Q Some people believe that children should spend their free time in organised activities such as sports clubs. Others think that they should be free to decide what to do. Discuss both views and give your own opinion.
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề đưa ra **hai ý kiến trái nhau**. Bạn phải làm đủ ba việc:
 1. Bàn quan điểm thứ nhất.
 2. Bàn quan điểm thứ hai.
 3. Nói **bạn nghiêng về bên nào**.
 Thiếu việc nào cũng mất điểm. Người học hay quên việc thứ ba.
-## Tách đề
-| Phần | Trong đề này |
-| Chủ đề | thời gian rảnh của trẻ em |
-| Quan điểm 1 | nên tham gia hoạt động có tổ chức |
-| Quan điểm 2 | nên tự quyết định |
 ## Khác gì với dạng đồng ý hay không?
 | Đồng ý hay không | Bàn hai quan điểm |
 | Có thể chỉ viết về bên mình chọn | **Bắt buộc** viết về cả hai bên |
 | I believe ở cả hai thân bài | Thân bài 1 là ý người khác, thân bài 2 là ý mình |
-= Tìm ý
-## Việc 1. Mỗi bên tìm 2 lý do
-| Hoạt động có tổ chức | Tự quyết định |
-| Dạy kỹ năng: theo luật, hợp tác | Biết tưởng tượng, tự giải quyết việc nhỏ |
-| An toàn, có người trông | Đỡ mệt vì ngày học đã kín lịch |
-## Việc 2. Chọn bên của bạn
-Chọn **tự quyết định**. Bên mình chọn để ở **thân bài 2**, viết kỹ hơn.
-## Việc 3. Tìm ví dụ cho mỗi bên
-- Bên 1: đứa trẻ chơi trong đội bóng.
-- Bên 2: nhóm bạn tự nghĩ ra trò chơi ở công viên.
-! Mẹo: viết công bằng cho bên bạn không chọn. Đừng chê ngay trong thân bài 1.
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Nêu hai quan điểm và ý kiến của bạn | 2 |
+| Thân bài 1 | Quan điểm bạn không chọn, vì sao có người tin | 5 đến 6 |
+| Thân bài 2 | Quan điểm bạn chọn, giải thích kỹ hơn | 5 đến 6 |
+| Kết bài | Nhắc lại ý kiến của bạn | 1 đến 2 |
+## Nên và không nên
+| Nên | Không nên |
+| Viết công bằng cho cả hai bên | Quên nêu ý kiến của mình |
+| Nói rõ bạn nghiêng về bên nào | Chê bên kia ngay trong đoạn giới thiệu nó |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Tìm hai quan điểm. Viết mỗi bên thành một câu ngắn tiếng Việt. :: Bên 1: nên học đại học. Bên 2: nên đi làm luôn.
+B Tìm ý hai bên :: 3 phút :: Mỗi bên 2 lý do và 1 ví dụ. Hỏi: vì sao có người nghĩ như vậy? :: Đại học: kiến thức sâu, lương cao hơn. Đi làm: có kinh nghiệm, không nợ.
+B Chọn bên của bạn :: 2 phút :: Bên mình chọn để ở thân bài 2 và viết dài hơn một chút. :: Thân bài 1: đi làm. Thân bài 2: đại học (ý mình).
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 nêu chủ đề. Câu 2: While + bên 1, I believe that + bên 2. :: While some people prefer to start work early, I believe that university is the better choice.
+B Viết thân bài 1 :: 10 phút :: Ý của người khác. Mở bằng On the one hand, those who ... Không dùng I believe ở đây. :: On the one hand, those who start work early gain useful experience.
+B Viết thân bài 2 :: 10 phút :: Ý của mình. Mở bằng On the other hand. Giải thích kỹ, có ví dụ. :: On the other hand, there are good reasons to believe that ...
+B Viết kết bài và soát :: 7 phút :: Nhắc ý bên 1 ngắn gọn, rồi khẳng định ý mình. Soát xem mở bài và kết bài có cùng một ý kiến không. :: In conclusion, although work experience is useful, I am convinced that ...
 = Từ vựng
 ## Giới thiệu ý của người khác
 V those who favour :: những người ủng hộ :: Those who favour clubs say they are safe.
@@ -252,7 +290,7 @@ V use one's imagination :: dùng trí tưởng tượng :: Children use their im
 V settle an argument :: dàn xếp cãi vã :: They settle arguments themselves.
 V a timetable :: thời gian biểu :: School days are full of timetables.
 V lose interest in :: mất hứng thú với :: Tired children lose interest in learning.
-= Cấu trúc
+= Cấu trúc hay
 ## Mở bài: nêu hai quan điểm và ý mình
 F People have different views about + chủ đề :: People have different views about homework. :: Mọi người có quan điểm khác nhau về bài tập về nhà.
 F While some people + quan điểm 1, + I believe that + quan điểm 2 :: While some parents prefer clubs, I believe that free play is better. :: Dù một số cha mẹ thích câu lạc bộ, tôi tin chơi tự do tốt hơn.
@@ -268,7 +306,41 @@ F In conclusion, although + quan điểm 1, + I am convinced that + quan điểm
 G g-link :: On the one hand luôn đi cùng on the other hand, và chỉ dùng cho hai ý trái nhau. :: **On the one hand**, ... **On the other hand**, ...
 G g-rel :: those who nghĩa là "những người mà", theo sau là động từ số nhiều. :: **those who believe** that clubs are safe
 G g-emph :: Not only does ... đảo does lên trước chủ ngữ. Mỗi bài dùng một lần là đủ. :: **Not only does** it help, but it also ...
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k People have different views about [chủ đề]. While some believe that [quan điểm 1], I agree with those who think that [quan điểm 2].
+K Thân bài 1 (quan điểm 1)
+k On the one hand, there are good reasons why some people support [quan điểm 1]. They argue that [lý do 1], because [giải thích]. For example, [ví dụ]. In addition, [lý do 2].
+K Thân bài 2 (quan điểm 2 và ý của mình)
+k On the other hand, I believe that [quan điểm 2]. The main reason is that [lý do 1]. This means that [kết quả]. For instance, [ví dụ]. Furthermore, [lý do 2], which [lợi ích thêm].
+K Kết bài
+k In conclusion, although [quan điểm 1] has some benefits, I am convinced that [quan điểm 2] because [lý do chính].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| People have different views about | There is some debate about |
+| They argue that | Supporters of this idea say that |
+| Furthermore, | In addition, / What is more, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q Some people believe that children should spend their free time in organised activities such as sports clubs. Others think that they should be free to decide what to do. Discuss both views and give your own opinion.
+## Tách đề
+| Phần | Trong đề này |
+| Chủ đề | thời gian rảnh của trẻ em |
+| Quan điểm 1 | nên tham gia hoạt động có tổ chức |
+| Quan điểm 2 | nên tự quyết định |
+## Tìm ý, việc 1. Mỗi bên tìm 2 lý do
+| Hoạt động có tổ chức | Tự quyết định |
+| Dạy kỹ năng: theo luật, hợp tác | Biết tưởng tượng, tự giải quyết việc nhỏ |
+| An toàn, có người trông | Đỡ mệt vì ngày học đã kín lịch |
+## Tìm ý, việc 2. Chọn bên của bạn
+Chọn **tự quyết định**. Bên mình chọn để ở **thân bài 2**, viết kỹ hơn.
+## Tìm ý, việc 3. Tìm ví dụ cho mỗi bên
+- Bên 1: đứa trẻ chơi trong đội bóng.
+- Bên 2: nhóm bạn tự nghĩ ra trò chơi ở công viên.
+! Mẹo: viết công bằng cho bên bạn không chọn. Đừng chê ngay trong thân bài 1.
+= Hướng dẫn viết
 W Mở bài :: Câu 1 giới thiệu chủ đề. Câu 2 nêu cả hai bên và ý mình.
 s Giới thiệu chủ đề :: {People have different views about} how children should use their free time. :: Mọi người có quan điểm khác nhau về việc trẻ nên dùng thời gian rảnh thế nào.
 s Quan điểm 1 + ý mình :: {While some parents prefer} organised activities such as sports clubs, {I believe that} children benefit more when they can make most of these decisions themselves. :: Dù một số cha mẹ thích hoạt động có tổ chức như câu lạc bộ thể thao, tôi tin trẻ được lợi hơn khi tự quyết định phần lớn việc này.
@@ -301,8 +373,7 @@ x People who think that, they argue ... => People who think that argue ... :: Th
 P discuss
 
 # adv :: 2 :: Lợi và hại (Advantages and disadvantages) :: Nêu hai mặt, có khi hỏi bên nào nặng hơn
-Q In many countries, more and more people are working from home. Do the advantages of this trend outweigh the disadvantages?
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề nêu một xu hướng hoặc một việc. Bạn nói mặt lợi và mặt hại. Có **hai kiểu câu hỏi**, đọc nhầm là lạc đề:
 | Câu hỏi | Bạn phải làm |
@@ -316,18 +387,19 @@ Là **nặng hơn, quan trọng hơn**, không phải "nhiều hơn". Một cái
 | Thân bài 1 | Bên **nhẹ** hơn, và cách khắc phục |
 | Thân bài 2 | Bên **nặng** hơn, viết dài hơn |
 | Kết bài | Vì sao bên đó nặng hơn |
-= Tìm ý
-## Việc 1. Nghĩ theo từng nhóm người
-| Ai? | Lợi | Hại |
-| Nhân viên | Tiết kiệm thời gian đi lại | Cô đơn, khó học hỏi |
-| Công ty | Bớt tiền thuê văn phòng, tuyển được người ở xa | Trao đổi chậm |
-| Xã hội | Ít xe, không khí sạch | |
-## Việc 2. Bên nào nặng hơn?
-**Lợi** nặng hơn, vì có lợi cho cả ba nhóm, còn cái hại thì khắc phục được.
-## Việc 3. Chia đoạn
-- **Thân bài 1:** hại (cô đơn, trao đổi chậm) + cách khắc phục (lên văn phòng 1, 2 buổi).
-- **Thân bài 2:** lợi (thời gian, công ty, xã hội).
-! Mẹo: cho thấy cái hại **sửa được** là cách chứng minh "lợi nặng hơn" dễ nhất.
+## Nên và không nên
+| Nên | Không nên |
+| Xem kỹ đề có chữ outweigh không | Đếm số lợi và số hại rồi so |
+| Cho thấy cái hại có thể khắc phục | Quên trả lời "bên nào nặng hơn" |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Tìm xu hướng được nói đến. Xem đề hỏi "là gì" hay hỏi "bên nào nặng hơn". :: Có outweigh → phải nêu ý kiến.
+B Tìm lợi và hại :: 3 phút :: Nghĩ theo nhóm: cá nhân, công ty, xã hội. Mỗi nhóm một lợi, một hại. :: Học trực tuyến. Cá nhân: tiện, nhưng dễ xao nhãng.
+B Chọn bên nặng hơn :: 2 phút :: Hỏi: cái nào ảnh hưởng nhiều người hơn, lâu dài hơn? Cái hại có sửa được không? :: Xao nhãng sửa được bằng giờ học cố định → lợi nặng hơn.
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 viết lại đề. Câu 2: Although + bên nhẹ, I believe that + bên nặng. :: Although online learning can be lonely, I believe that its benefits are greater.
+B Viết thân bài 1 :: 10 phút :: Bên nhẹ hơn: nêu, giải thích, ví dụ, rồi nói cách khắc phục. :: The main drawback is ... However, this can be reduced if ...
+B Viết thân bài 2 :: 10 phút :: Bên nặng hơn: 2 đến 3 ý, cho thấy nhiều người được lợi. :: The most important advantage is that ...
+B Viết kết bài và soát :: 7 phút :: Trả lời thẳng câu hỏi: bên nào nặng hơn và vì sao. Soát outweigh, despite, although. :: In conclusion, the benefits are far greater because ...
 = Từ vựng
 ## Lợi
 V an advantage / a benefit :: lợi thế / lợi ích :: One benefit is more free time.
@@ -353,7 +425,7 @@ V a colleague :: đồng nghiệp :: They rarely meet their colleagues.
 V staff :: nhân viên (cả nhóm) :: Staff can choose their hours.
 V office space :: diện tích văn phòng :: Companies need less office space.
 V hire :: tuyển :: They can hire people who live far away.
-= Cấu trúc
+= Cấu trúc hay
 ## Mở bài
 F Although this can cause + mặt hại, + I believe that these problems are outweighed by + mặt lợi :: Although this can cause stress, I believe that these problems are outweighed by the benefits. :: Dù việc này có thể gây căng thẳng, tôi tin các vấn đề đó bị lấn át bởi lợi ích.
 ## Nêu mặt hại, rồi gỡ
@@ -370,7 +442,39 @@ F The benefits, which include + A, B and C, + are far greater :: The benefits, w
 G g-noun :: Sau the drawback of, a lack of là danh từ hoặc V-ing, không phải cả câu. :: the drawback of **working** alone, a lack of **contact**
 G g-concede :: Although + câu. Despite + danh từ. :: **Although** it is hard ... = **Despite** the difficulty ...
 G g-compare :: far, much đứng trước so sánh hơn để nhấn mạnh. :: **far greater**, **much healthier**
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k In recent years, more and more people have [V3 + xu hướng]. Although this has some [disadvantages / advantages], I believe that the [benefits / drawbacks] are greater.
+K Thân bài 1 (bên nhẹ hơn)
+k The main [drawback / benefit] of [xu hướng] is that [ý chính]. This is because [giải thích]. For example, [ví dụ]. However, this can be reduced if [cách khắc phục].
+K Thân bài 2 (bên nặng hơn)
+k Despite this, the [advantages / disadvantages] are more important. Firstly, [ý 1], which means that [kết quả]. For instance, [ví dụ]. Secondly, [ý 2]. As a result, [ai] can [lợi ích lâu dài].
+K Kết bài
+k In conclusion, although [bên nhẹ hơn], this is outweighed by [bên nặng hơn].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| Đề chỉ hỏi lợi và hại là gì | This essay will look at both the advantages and the disadvantages. |
+| the benefits are greater | the advantages outweigh the disadvantages |
+| Despite this, | Nevertheless, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q In many countries, more and more people are working from home. Do the advantages of this trend outweigh the disadvantages?
+## Đọc đề
+Đề có chữ **outweigh**, nên phải nói bên nào nặng hơn.
+## Tìm ý, việc 1. Nghĩ theo từng nhóm người
+| Ai? | Lợi | Hại |
+| Nhân viên | Tiết kiệm thời gian đi lại | Cô đơn, khó học hỏi |
+| Công ty | Bớt tiền thuê văn phòng, tuyển được người ở xa | Trao đổi chậm |
+| Xã hội | Ít xe, không khí sạch | |
+## Tìm ý, việc 2. Bên nào nặng hơn?
+**Lợi** nặng hơn, vì có lợi cho cả ba nhóm, còn cái hại thì khắc phục được.
+## Tìm ý, việc 3. Chia đoạn
+- **Thân bài 1:** hại (cô đơn, trao đổi chậm) + cách khắc phục (lên văn phòng 1, 2 buổi).
+- **Thân bài 2:** lợi (thời gian, công ty, xã hội).
+! Mẹo: cho thấy cái hại **sửa được** là cách chứng minh "lợi nặng hơn" dễ nhất.
+= Hướng dẫn viết
 W Mở bài :: Câu 1 nêu xu hướng. Câu 2 nói bên nào nặng hơn.
 s Viết lại đề: more and more people đổi thành an increasing number of employees :: In many parts of the world, {an increasing number of} employees now do their jobs from home. :: Ở nhiều nơi trên thế giới, ngày càng nhiều nhân viên làm việc tại nhà.
 s Bên nào nặng hơn :: {Although this can cause} loneliness and make teamwork harder, I believe that these problems are {outweighed by} the benefits for workers, companies and cities. :: Dù việc này có thể gây cô đơn và khiến làm việc nhóm khó hơn, tôi tin các vấn đề đó bị lấn át bởi lợi ích cho người lao động, công ty và thành phố.
@@ -403,8 +507,7 @@ x People can save the time and money. => People can save time and money. :: Nói
 P adv
 
 # problem :: 2 :: Vấn đề và giải pháp (Problem and solution) :: Nguyên nhân, hậu quả, cách giải quyết
-Q In many cities, traffic congestion is getting worse. What are the causes of this problem, and what measures could be taken to reduce it?
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề nêu một vấn đề và hỏi **hai thứ** về nó. Phải xem đề hỏi cặp nào:
 | Đề hỏi | Thân bài 1 | Thân bài 2 |
@@ -415,19 +518,25 @@ Q In many cities, traffic congestion is getting worse. What are the causes of th
 | | Trả lời câu hỏi | Ví dụ với tắc đường |
 | Nguyên nhân (cause) | Vì sao xảy ra? | xe buýt kém, nhà xa chỗ làm |
 | Hậu quả (effect) | Dẫn tới điều gì? | đi làm muộn, không khí bẩn |
-Đề này hỏi **causes** và **measures** (biện pháp), nên không viết về hậu quả.
-= Tìm ý
-## Việc 1. Tìm 2 nguyên nhân bằng cách hỏi "vì sao?"
-- Vì sao tắc? Vì nhiều người lái xe. Vì sao họ lái? Vì **xe buýt chậm**.
-- Vì sao tất cả đi cùng giờ? Vì **nhà xa chỗ làm**.
-## Việc 2. Mỗi nguyên nhân tìm một giải pháp khớp
-| Nguyên nhân | Giải pháp | Ai làm? |
-| Xe buýt chậm, đông | Làm làn riêng cho xe buýt | Chính quyền |
-| Nhà xa chỗ làm | Giờ làm linh hoạt, văn phòng ở ngoại ô | Công ty |
-## Việc 3. Giải pháp sẽ có tác dụng thế nào?
-- Làn riêng → xe buýt nhanh hơn ô tô → người lái xe đổi ý.
-- Giờ linh hoạt → tránh giờ cao điểm.
-! Mẹo: luôn nói **ai** nên làm. "The government", "employers", "schools" rõ hơn "people should".
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Nêu vấn đề, trả lời ngắn cả hai câu hỏi | 2 |
+| Thân bài 1 | Nguyên nhân hoặc hậu quả, đúng như đề hỏi | 5 đến 6 |
+| Thân bài 2 | Giải pháp, mỗi giải pháp khớp một ý ở thân bài 1 | 5 đến 6 |
+| Kết bài | Tóm vấn đề và giải pháp | 1 đến 2 |
+## Nên và không nên
+| Nên | Không nên |
+| Trả lời đúng cặp đề hỏi | Lẫn nguyên nhân với hậu quả |
+| Mỗi giải pháp khớp với một nguyên nhân | Viết "the government should solve it" mà không nói bằng cách nào |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Gạch chân hai từ khoá của câu hỏi: causes, problems, effects, solutions, measures. :: What **problems** ... What **solutions** → hậu quả + giải pháp
+B Tìm ý cho câu 1 :: 3 phút :: Nguyên nhân: hỏi "vì sao" nhiều lần. Hậu quả: hỏi "rồi sao nữa". Chọn 2 ý. :: Béo phì. Vì sao? Ăn đồ nhanh. Vì sao? Rẻ và tiện.
+B Ghép giải pháp :: 2 phút :: Mỗi ý ghép một giải pháp, ghi rõ ai làm và tác dụng gì. :: Đồ nhanh rẻ → chính phủ đánh thuế → giá cao hơn → ít mua
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 nêu vấn đề. Câu 2 trả lời ngắn cả hai câu hỏi. :: This is largely due to cheap fast food, and it can be tackled through taxes and education.
+B Viết thân bài 1 :: 10 phút :: Nguyên nhân hoặc hậu quả: ý 1 và giải thích, ý 2 và giải thích. :: One of the main causes of ... is ...
+B Viết thân bài 2 :: 10 phút :: Giải pháp theo đúng thứ tự ở thân bài 1. Mỗi giải pháp thêm một câu nói tác dụng. :: The most effective way to tackle this would be to ... If this were done, ...
+B Viết kết bài và soát :: 7 phút :: Tóm một câu cho vấn đề, một câu cho giải pháp. Soát should + động từ nguyên mẫu, one of the + số nhiều. :: should to raise → should raise
 = Từ vựng
 ## Nguyên nhân
 V a cause of :: nguyên nhân của :: Poverty is a cause of crime.
@@ -454,7 +563,7 @@ V affordable housing :: nhà ở vừa túi tiền :: Affordable housing is far 
 V a bus lane :: làn xe buýt :: A new bus lane was opened.
 V flexible hours :: giờ làm linh hoạt :: Many staff want flexible hours.
 V the busiest period :: giờ cao điểm :: They avoid the busiest period.
-= Cấu trúc
+= Cấu trúc hay
 ## Nói nguyên nhân
 F One of the main causes of + vấn đề + is + danh từ :: One of the main causes of crime is poverty. :: Một trong những nguyên nhân chính của tội phạm là nghèo đói.
 F This is largely due to + danh từ :: This is largely due to poor planning. :: Việc này phần lớn là do quy hoạch kém.
@@ -473,7 +582,39 @@ F In conclusion, + vấn đề + is mainly caused by + A and B :: In conclusion,
 G g-cond :: Giải pháp chưa làm thì dùng if + quá khứ, would. :: If cities **built** more lanes, traffic **would** fall.
 G g-passive :: should be + V3 khi không cần nói ai làm, hoặc khi nhấn vào việc. :: More buses **should be bought**.
 G g-noun :: Sau due to, lead to, result in là danh từ. :: lead to **an increase** in traffic
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k [Vấn đề] has become a serious problem in many [cities / countries]. This is mainly due to [nguyên nhân 1] and [nguyên nhân 2], and it can be tackled by [giải pháp 1] and [giải pháp 2].
+K Thân bài 1 (nguyên nhân)
+k There are two main causes of this problem. The first is [nguyên nhân 1]. This is because [giải thích]. As a result, [kết quả]. The second cause is [nguyên nhân 2]. For example, [ví dụ].
+K Thân bài 2 (giải pháp)
+k Several measures could be taken to deal with this. To begin with, the government should [giải pháp 1]. If this were done, [tác dụng]. In addition, [ai] could [giải pháp 2]. This would [tác dụng].
+K Kết bài
+k In conclusion, [vấn đề] is mainly caused by [nguyên nhân nói gọn]. However, the situation could be improved if [giải pháp nói gọn].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| Đề hỏi hậu quả: two main causes of | This leads to two main problems. |
+| can be tackled by | can be solved by / can be reduced by |
+| the government should | schools should / companies could |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q In many cities, traffic congestion is getting worse. What are the causes of this problem, and what measures could be taken to reduce it?
+## Đọc đề
+Đề này hỏi **causes** và **measures** (biện pháp), nên không viết về hậu quả.
+## Tìm ý, việc 1. Tìm 2 nguyên nhân bằng cách hỏi "vì sao?"
+- Vì sao tắc? Vì nhiều người lái xe. Vì sao họ lái? Vì **xe buýt chậm**.
+- Vì sao tất cả đi cùng giờ? Vì **nhà xa chỗ làm**.
+## Tìm ý, việc 2. Mỗi nguyên nhân tìm một giải pháp khớp
+| Nguyên nhân | Giải pháp | Ai làm? |
+| Xe buýt chậm, đông | Làm làn riêng cho xe buýt | Chính quyền |
+| Nhà xa chỗ làm | Giờ làm linh hoạt, văn phòng ở ngoại ô | Công ty |
+## Tìm ý, việc 3. Giải pháp sẽ có tác dụng thế nào?
+- Làn riêng → xe buýt nhanh hơn ô tô → người lái xe đổi ý.
+- Giờ linh hoạt → tránh giờ cao điểm.
+! Mẹo: luôn nói **ai** nên làm. "The government", "employers", "schools" rõ hơn "people should".
+= Hướng dẫn viết
 W Mở bài :: Câu 1 nêu vấn đề. Câu 2 trả lời ngắn cả hai câu hỏi.
 s Nêu vấn đề :: Traffic jams {have become a serious problem} in many large cities. :: Tắc đường đã trở thành vấn đề nghiêm trọng ở nhiều thành phố lớn.
 s Trả lời ngắn: nguyên nhân + giải pháp :: {This is largely due to} poor public transport and the growing distance between people's homes and their workplaces, and {it can be tackled through} investment in buses and more flexible working arrangements. :: Việc này phần lớn do giao thông công cộng kém và khoảng cách từ nhà đến chỗ làm ngày càng xa, và có thể giải quyết bằng cách đầu tư xe buýt và sắp xếp làm việc linh hoạt hơn.
@@ -507,8 +648,7 @@ x It leads to increase traffic. => It leads to an increase in traffic. :: lead t
 P problem
 
 # posneg :: 2 :: Xu hướng tốt hay xấu (Positive or negative) :: Is this a positive or negative development?
-Q These days, many people buy most of their clothes online instead of in shops. Is this a positive or negative development?
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề nêu một **xu hướng đang diễn ra** và hỏi bạn thấy nó tốt hay xấu.
 ## Khác gì với dạng lợi và hại?
@@ -521,19 +661,25 @@ Q These days, many people buy most of their clothes online instead of in shops. 
 | Xấu | I see this as a negative development. |
 | Chủ yếu tốt / xấu | I see this as a **largely** negative development. |
 Dùng largely (phần lớn) an toàn nhất, vì bạn vẫn được nhắc một câu về mặt kia.
-= Tìm ý
-## Việc 1. Hỏi: ai được lợi, ai bị thiệt?
-| Ai / cái gì | Ảnh hưởng |
-| Người mua | tiện, rẻ (tốt) nhưng dễ mua thừa (xấu) |
-| Môi trường | nhiều bao bì, chở hàng trả lại (xấu) |
-| Cửa hàng, thị trấn | cửa hàng đóng cửa, mất việc (xấu) |
-| Người khuyết tật, ở xa | mua được đồ dễ hơn (tốt) |
-## Việc 2. Chọn phía
-Mặt xấu nhiều và nặng hơn: chọn **largely negative**.
-## Việc 3. Chia đoạn
-- **Thân bài 1:** hại môi trường.
-- **Thân bài 2:** hại cộng đồng. Nhắc mặt tốt một câu rồi quay lại ý mình.
-! Mẹo: nhắc mặt kia bằng "It is true that ...", rồi quay lại bằng "Nevertheless, ...".
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Nêu xu hướng, nói tốt hay xấu và 2 lý do | 2 |
+| Thân bài 1 | Lý do 1, giải thích, ví dụ | 5 đến 6 |
+| Thân bài 2 | Lý do 2, rồi nhắc mặt kia một câu | 5 đến 6 |
+| Kết bài | Nhắc lại đánh giá | 1 đến 2 |
+## Nên và không nên
+| Nên | Không nên |
+| Nói rõ tốt hay xấu ngay mở bài | Chỉ kể lợi và hại mà không đánh giá |
+| Dùng largely để an toàn | Dùng hiện tại đơn cho "in recent years" |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Xu hướng là gì? Ai liên quan? :: Xu hướng: nhiều người nuôi thú cưng. Liên quan: chủ nuôi, hàng xóm, con vật.
+B Xem ai lợi, ai thiệt :: 3 phút :: Lập hai cột tốt và xấu cho từng nhóm. :: Người già: đỡ cô đơn (tốt). Hàng xóm: ồn (xấu).
+B Chọn phía :: 2 phút :: Bên nào nặng hơn thì chọn: largely positive hoặc largely negative. Chọn 2 lý do. :: Largely positive: đỡ cô đơn, vận động nhiều hơn.
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 nêu xu hướng bằng hiện tại hoàn thành. Câu 2 đánh giá và nêu 2 lý do. :: I see this as a largely positive development because pets reduce loneliness and keep people active.
+B Viết thân bài 1 :: 10 phút :: Lý do 1: ý chính, giải thích, ví dụ, kết quả. :: The greatest benefit is that ...
+B Viết thân bài 2 :: 10 phút :: Lý do 2, sau đó nhắc mặt kia một câu rồi quay lại ý mình. :: It is true that ... Nevertheless, ...
+B Viết kết bài và soát :: 7 phút :: Nhắc lại đánh giá. Soát thì hiện tại hoàn thành: have / has + V3. :: people buy more → people have bought more
 = Từ vựng
 ## Nói về xu hướng
 V a trend :: xu hướng :: This trend began ten years ago.
@@ -559,7 +705,7 @@ V a parcel :: gói hàng :: Each parcel is packed in plastic.
 V throw away :: vứt đi :: Clothes are thrown away quickly.
 V be forced to close :: buộc phải đóng cửa :: Small shops are forced to close.
 V a local community :: cộng đồng địa phương :: It affects local communities.
-= Cấu trúc
+= Cấu trúc hay
 ## Mở bài: nêu xu hướng và đánh giá
 F In recent years, there has been a growing tendency for + ai + to + V :: In recent years, there has been a growing tendency for people to live alone. :: Những năm gần đây, ngày càng có xu hướng sống một mình.
 F Although + mặt tốt, + I see it as a largely negative development because + lý do :: Although it is convenient, I see it as a largely negative development because it creates waste. :: Dù tiện, tôi coi đây là xu hướng phần lớn tiêu cực vì nó tạo ra rác.
@@ -575,7 +721,40 @@ F It is true that + mặt kia. + Nevertheless, + ý mình :: It is true that it 
 G g-tense :: in recent years đi với hiện tại hoàn thành: have / has + V3. :: Prices **have risen** in recent years.
 G g-emph :: What concerns me most is ... đưa điều quan trọng ra cuối câu để nhấn mạnh. :: **What** worries me **is** the waste.
 G g-part :: , leaving hoặc , causing nêu kết quả mà không cần câu mới. :: Shops close, **leaving** people without jobs.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k In recent years, it has become common for people to [xu hướng]. In my opinion, this is a largely [positive / negative] development because [lý do 1] and [lý do 2].
+K Thân bài 1 (lý do 1)
+k The main reason why I see this as [positive / negative] is that [lý do 1]. This allows people to [kết quả]. For example, [ví dụ]. In the past, by contrast, [trước kia thế nào].
+K Thân bài 2 (lý do 2 và mặt kia)
+k Another important point is that [lý do 2]. As a result, [kết quả]. It is true that [mặt kia]. Nevertheless, [vì sao mặt kia không đáng lo bằng].
+K Kết bài
+k In conclusion, I believe that this trend is largely [positive / negative]. Although [mặt kia nói gọn], [lý do chính nói gọn].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| it has become common for people to | more and more people have [V3] |
+| This allows people to (tốt) | This makes it harder for people to (xấu) |
+| Nevertheless, | However, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q These days, many people buy most of their clothes online instead of in shops. Is this a positive or negative development?
+## Đọc đề
+Xu hướng: **mua quần áo trên mạng**. Câu hỏi: tốt hay xấu? Phải chọn một phía.
+## Tìm ý, việc 1. Hỏi: ai được lợi, ai bị thiệt?
+| Ai / cái gì | Ảnh hưởng |
+| Người mua | tiện, rẻ (tốt) nhưng dễ mua thừa (xấu) |
+| Môi trường | nhiều bao bì, chở hàng trả lại (xấu) |
+| Cửa hàng, thị trấn | cửa hàng đóng cửa, mất việc (xấu) |
+| Người khuyết tật, ở xa | mua được đồ dễ hơn (tốt) |
+## Tìm ý, việc 2. Chọn phía
+Mặt xấu nhiều và nặng hơn: chọn **largely negative**.
+## Tìm ý, việc 3. Chia đoạn
+- **Thân bài 1:** hại môi trường.
+- **Thân bài 2:** hại cộng đồng. Nhắc mặt tốt một câu rồi quay lại ý mình.
+! Mẹo: nhắc mặt kia bằng "It is true that ...", rồi quay lại bằng "Nevertheless, ...".
+= Hướng dẫn viết
 W Mở bài :: Câu 1 nêu xu hướng. Câu 2 đánh giá + hai lý do.
 s Nêu xu hướng: these days đổi thành in recent years :: {In recent years, there has been a growing tendency for} people {to} order their clothes online rather than visit shops. :: Những năm gần đây, người ta ngày càng có xu hướng đặt quần áo trên mạng thay vì đến cửa hàng.
 s Đánh giá + 2 lý do :: Although this is undoubtedly convenient, {I see it as a largely negative development because} it creates a great deal of waste and weakens town centres. :: Dù chắc chắn là tiện, tôi coi đây là xu hướng phần lớn tiêu cực vì nó tạo ra rất nhiều rác và làm trung tâm thị trấn suy yếu.
@@ -608,8 +787,7 @@ x I see this is a problem. => I see this as a problem. :: see ... as ...
 P posneg
 
 # two :: 2 :: Hai câu hỏi (Two-part question) :: Trả lời từng câu một
-Q Fewer and fewer people read books for pleasure. Why is this happening? What can be done to encourage people to read more?
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề nêu một tình huống rồi hỏi **hai câu hỏi riêng**. Quy tắc rất đơn giản: **mỗi câu hỏi một thân bài**.
 ## Các cặp câu hỏi hay gặp
@@ -624,19 +802,19 @@ Q Fewer and fewer people read books for pleasure. Why is this happening? What ca
 | Thân bài 2 | Trả lời câu 2, có 2 đến 3 ý |
 | Kết bài | Tóm cả hai câu trả lời |
 Hai thân bài nên dài gần bằng nhau. Viết một câu quá ngắn là trả lời thiếu.
-= Tìm ý
-## Việc 1. Câu 1: Vì sao người ta ít đọc?
-| Lý do | Giải thích |
-| Sách phải cạnh tranh với điện thoại | Video ngắn vui ngay, sách cần tập trung lâu |
-| Cuộc sống bận | Tối về mệt, chọn thứ nhẹ đầu |
-## Việc 2. Câu 2: Làm gì để đọc nhiều hơn?
-| Ai làm | Việc gì |
-| Trường học | cho tự chọn sách, có giờ đọc |
-| Cha mẹ | đọc cho con nghe, để sách trong nhà |
-| Chính quyền | làm thư viện hấp dẫn hơn |
-## Việc 3. Kiểm tra
-Giải pháp có liên quan đến lý do không? Có: đọc cho vui (chứ không phải để thi) thì sách mới cạnh tranh được với điện thoại.
-! Mẹo: nghĩ theo "ai làm được gì" là ra ngay hai, ba giải pháp.
+## Nên và không nên
+| Nên | Không nên |
+| Mỗi câu hỏi một thân bài | Trả lời kỹ câu 1 rồi viết câu 2 vội vài dòng |
+| Hai thân bài dài gần bằng nhau | Đảo ngữ trong câu có why ở giữa |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 40 phút.
+B Đọc và tách đề :: 3 phút :: Tách riêng hai câu hỏi. Viết lại mỗi câu bằng tiếng Việt cho chắc. :: Câu 1: vì sao người ta ít nấu ăn? Câu 2: như vậy tốt hay xấu?
+B Tìm ý cho câu 1 :: 3 phút :: 2 ý, mỗi ý một lời giải thích. :: Bận; đồ ăn giao tận nhà quá tiện.
+B Tìm ý cho câu 2 :: 2 phút :: 2 ý, và xem có liên quan đến câu 1 không. :: Xấu: ăn nhiều dầu mỡ, tốn tiền.
+B Viết mở bài :: 5 phút :: Hai câu. Câu 1 viết lại đề. Câu 2 trả lời ngắn cả hai câu hỏi. :: This is mainly because people are busy, and in my view it is a negative trend.
+B Viết thân bài 1 :: 10 phút :: Chỉ trả lời câu 1. Mở bằng câu báo trước. :: There are two main reasons why people cook less.
+B Viết thân bài 2 :: 10 phút :: Chỉ trả lời câu 2. Mở bằng cụm báo chuyển ý. :: As for whether this is a good thing, I think that ...
+B Viết kết bài và soát :: 7 phút :: Một câu tóm câu 1, một câu tóm câu 2. Soát trật tự từ sau why, how. :: why do people cook less → why people cook less
 = Từ vựng
 ## Trả lời câu "Vì sao"
 V the reason why :: lý do vì sao :: There are two reasons why people read less.
@@ -662,7 +840,7 @@ V concentration :: sự tập trung :: A novel requires concentration.
 V a novel :: tiểu thuyết :: She reads a novel every month.
 V read aloud :: đọc thành tiếng :: Parents can read aloud to children.
 V a source of enjoyment :: nguồn vui :: Reading is a source of enjoyment.
-= Cấu trúc
+= Cấu trúc hay
 ## Mở bài: trả lời ngắn cả hai câu
 F X + seems to be + tính từ + than it used to be :: Reading seems to be less common than it used to be. :: Đọc sách có vẻ ít phổ biến hơn trước.
 F This is mainly because of + danh từ, + and the best way to change it is to + V :: This is mainly because of phones, and the best way to change it is to start early. :: Việc này chủ yếu do điện thoại, và cách tốt nhất để thay đổi là bắt đầu sớm.
@@ -678,7 +856,40 @@ F Ai + can help by + V-ing :: Parents can help by reading to their children. :: 
 G g-link :: The first, the second, as for, finally giúp người đọc biết bạn đang trả lời câu nào. :: **As for** how to change this, ...
 G g-rel :: reasons why + câu thường. Không đảo như câu hỏi. :: the reasons **why people read** less
 G g-hedge :: Nói về số đông thì dùng tend to, many, seem to. :: People **tend to** choose easy things.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k [Chủ đề của đề viết lại]. This is mainly because [trả lời ngắn câu 1], and I believe that [trả lời ngắn câu 2].
+K Thân bài 1 (chỉ trả lời câu 1)
+k There are two main reasons why [nội dung câu 1]. The first is that [ý 1]. This means that [giải thích]. The second reason is that [ý 2]. For example, [ví dụ].
+K Thân bài 2 (chỉ trả lời câu 2)
+k As for [nội dung câu 2], I think that [câu trả lời]. The main reason is that [ý 1]. For instance, [ví dụ]. In addition, [ý 2]. As a result, [kết quả].
+K Kết bài
+k In conclusion, [câu trả lời 1 nói gọn]. In my view, [câu trả lời 2 nói gọn].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| There are two main reasons why | [Nội dung] for two main reasons. |
+| Câu 2 hỏi tốt hay xấu | I see this as a largely positive / negative trend |
+| Câu 2 hỏi làm gì | The best way to do this is to [động từ] |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q Fewer and fewer people read books for pleasure. Why is this happening? What can be done to encourage people to read more?
+## Đọc đề
+Câu 1: **vì sao** người ta ít đọc sách? Câu 2: **làm gì** để mọi người đọc nhiều hơn?
+## Tìm ý, việc 1. Câu 1: Vì sao người ta ít đọc?
+| Lý do | Giải thích |
+| Sách phải cạnh tranh với điện thoại | Video ngắn vui ngay, sách cần tập trung lâu |
+| Cuộc sống bận | Tối về mệt, chọn thứ nhẹ đầu |
+## Tìm ý, việc 2. Câu 2: Làm gì để đọc nhiều hơn?
+| Ai làm | Việc gì |
+| Trường học | cho tự chọn sách, có giờ đọc |
+| Cha mẹ | đọc cho con nghe, để sách trong nhà |
+| Chính quyền | làm thư viện hấp dẫn hơn |
+## Tìm ý, việc 3. Kiểm tra
+Giải pháp có liên quan đến lý do không? Có: đọc cho vui (chứ không phải để thi) thì sách mới cạnh tranh được với điện thoại.
+! Mẹo: nghĩ theo "ai làm được gì" là ra ngay hai, ba giải pháp.
+= Hướng dẫn viết
 W Mở bài :: Câu 1 viết lại đề. Câu 2 trả lời ngắn cả hai câu hỏi.
 s Viết lại đề :: Reading books for enjoyment {seems to be less common than it used to be}. :: Đọc sách để giải trí có vẻ ít phổ biến hơn trước.
 s Trả lời ngắn câu 1 và câu 2 :: {In my view, this is mainly because of} digital entertainment and a lack of free time, and {the best way to change it is to} make books part of everyday life from an early age. :: Theo tôi, việc này chủ yếu do giải trí trên thiết bị số và thiếu thời gian rảnh, và cách tốt nhất để thay đổi là đưa sách vào đời sống hằng ngày từ nhỏ.

@@ -96,37 +96,28 @@ Dùng xen kẽ hai mẫu này là bài đã đa dạng hơn hẳn.
 ? 26% = just over a ___ :: quarter :: Một phần tư là 25%.
 
 # line :: 1 :: Biểu đồ đường (Line graph) :: Tả số liệu thay đổi theo thời gian
-Q The line graph shows the percentage of households in one country that owned three types of electronic device between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C line
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Mỗi đường là một đối tượng. Đường đi lên là tăng, đi xuống là giảm. Việc của bạn là kể **mỗi đường đi thế nào** và **so các đường với nhau**.
-## Đọc đề, trả lời 4 câu hỏi
-| Câu hỏi | Trả lời cho đề này |
-| Nói về cái gì? | Tỉ lệ hộ gia đình có thiết bị điện tử |
-| Đơn vị là gì? | Phần trăm (%) |
-| Thời gian nào? | 2000 đến 2020, đã qua, nên dùng **quá khứ đơn** |
-| Có mấy đường? | 3: desktop, laptop, tablet |
 ## Bài viết gồm 4 đoạn
 | Đoạn | Viết gì | Số câu |
 | Mở bài | Viết lại đề bằng từ khác | 1 |
 | Tổng quan | Xu hướng chung, chưa nêu số | 2 |
 | Thân bài 1 | Đường thứ nhất, có số | 2 đến 3 |
 | Thân bài 2 | Các đường còn lại, có số | 3 đến 4 |
-= Tìm ý
-Nhìn hình và làm lần lượt 3 việc. Chưa cần viết câu tiếng Anh.
-## Việc 1. Ghi điểm đầu, điểm cuối, điểm đặc biệt
-| Đường | Đầu (2000) | Điểm đặc biệt | Cuối (2020) | Kết luận |
-| Desktop | 45% | đỉnh 65% năm 2010 | 35% | lên rồi xuống |
-| Laptop | 10% | vượt desktop trước 2015 | 70% | tăng đều |
-| Tablet | 0% | tăng vọt sau 2010 | 50% | tăng muộn, nhanh |
-## Việc 2. Chọn 2 ý lớn cho đoạn tổng quan
-1. Laptop và tablet tăng, còn desktop giảm sau 2010.
-2. Cuối kỳ, laptop đứng đầu.
-## Việc 3. Chia nhóm cho hai thân bài
-- **Thân bài 1:** desktop, vì nó đi khác hai đường kia.
-- **Thân bài 2:** laptop và tablet, vì cùng tăng.
-! Mẹo: đường nào giống nhau thì xếp chung một đoạn. Đừng chia mỗi năm một đoạn.
+## Nên và không nên
+| Nên | Không nên |
+| Tả đường đi: đầu, đỉnh hoặc đáy, cuối | Tả từng năm một |
+| So sánh các đường với nhau | Đoán vì sao tăng, vì sao giảm |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc đề và trục :: 1 phút :: Xem đường nói về cái gì, đơn vị là gì (%, người, đô la), từ năm nào đến năm nào. Năm đã qua thì viết quá khứ đơn. :: Trục ghi "millions" thì số 5 là 5 million, không phải 5.
+B Ghi số quan trọng :: 2 phút :: Với mỗi đường, ghi ba số: điểm đầu, điểm cao nhất hoặc thấp nhất, điểm cuối. Đánh dấu chỗ hai đường cắt nhau. :: Coffee: 20 → đỉnh 50 (2010) → 40
+B Chia nhóm :: 1 phút :: Đường nào đi giống nhau thì xếp chung một đoạn. Thường có một nhóm tăng, một nhóm giảm. :: Nhóm 1: coffee, tea (tăng). Nhóm 2: milk (giảm).
+B Viết mở bài :: 2 phút :: Một câu, viết lại đề bằng từ khác: shows đổi thành illustrates, the number of đổi thành how many. :: The graph illustrates how much coffee people drank between 2000 and 2020.
+B Viết tổng quan :: 3 phút :: Hai câu bắt đầu bằng Overall. Câu 1 nói xu hướng chung, câu 2 nói đường nào cao nhất hoặc thay đổi nhiều nhất. Không ghi số. :: Overall, coffee became more popular, while milk consumption fell.
+B Viết hai thân bài :: 9 phút :: Mỗi nhóm một đoạn. Với mỗi đường: nêu điểm đầu, chỗ đổi hướng, điểm cuối. Thêm ít nhất một câu so sánh trong mỗi đoạn. :: Coffee started at 20 litres, peaked at 50 and then fell to 40.
+B Soát lại :: 2 phút :: Kiểm tra: động từ đã ở quá khứ chưa, số liệu có đúng hình không, có đủ 150 từ chưa. :: rise → rose, fall → fell
 = Từ vựng
 ## Tăng
 V rise (rose, risen) :: tăng :: The figure rose to 40%.
@@ -160,7 +151,7 @@ V over the period :: trong suốt giai đoạn :: All figures rose over the peri
 V a decade later :: mười năm sau :: A decade later, it had doubled.
 V in the final year :: vào năm cuối :: The figure reached 70% in the final year.
 V by the end of the period :: đến cuối giai đoạn :: By the end of the period, laptops were first.
-= Cấu trúc
+= Cấu trúc hay
 Chọn cấu trúc theo **điều bạn muốn nói**.
 ## Muốn nói: tăng hoặc giảm bao nhiêu
 F Chủ ngữ + rose / fell + trạng từ + from A to B :: Laptop ownership rose steadily from 10% to 70%. :: Tỉ lệ có laptop tăng đều từ 10% lên 70%.
@@ -179,7 +170,47 @@ F Chủ ngữ + doubled / tripled, + from A to B :: The figure doubled, from 20%
 G g-tense :: Năm đã qua (2000, 2010) thì động từ ở quá khứ đơn. "By 2015" thì dùng had + V3. :: In 2010, the figure **was** 65%. By 2015, it **had fallen**.
 G g-change :: Sau động từ dùng trạng từ (rose sharply). Trước danh từ dùng tính từ (a sharp rise). :: It **rose sharply**. = There was **a sharp rise**.
 G g-part :: Sau before và after, động từ thêm -ing khi cùng chủ ngữ. :: It peaked **before falling** to 35%.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The line graph illustrates [nội dung đề viết lại] between [năm đầu] and [năm cuối].
+K Tổng quan
+k Overall, [đường A] and [đường B] increased over the period, whereas [đường C] fell. By the end of the period, [đường cao nhất] had the highest figure.
+K Thân bài 1 (nhóm 1)
+k In [năm đầu], the figure for [đường C] stood at [số]. It then climbed to a peak of [số cao nhất] in [năm], before falling to [số cuối] in [năm cuối].
+K Thân bài 2 (nhóm 2)
+k The pattern for [đường A] and [đường B] was very different. Starting at [số đầu], the figure for [đường A] rose steadily to [số cuối]. Similarly, [đường B] grew from [số đầu] to [số cuối]. By [năm cắt nhau], [đường A] had overtaken [đường C].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| increased | became more common / saw an upward trend |
+| stood at | was / started at |
+| Similarly, | [đường B] followed a similar pattern, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The line graph shows the percentage of households in one country that owned three types of electronic device between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C line
+## Đọc đề, trả lời 4 câu hỏi
+| Câu hỏi | Trả lời cho đề này |
+| Nói về cái gì? | Tỉ lệ hộ gia đình có thiết bị điện tử |
+| Đơn vị là gì? | Phần trăm (%) |
+| Thời gian nào? | 2000 đến 2020, đã qua, nên dùng **quá khứ đơn** |
+| Có mấy đường? | 3: desktop, laptop, tablet |
+## Tìm ý
+Nhìn hình và làm lần lượt 3 việc. Chưa cần viết câu tiếng Anh.
+## Tìm ý, việc 1. Ghi điểm đầu, điểm cuối, điểm đặc biệt
+| Đường | Đầu (2000) | Điểm đặc biệt | Cuối (2020) | Kết luận |
+| Desktop | 45% | đỉnh 65% năm 2010 | 35% | lên rồi xuống |
+| Laptop | 10% | vượt desktop trước 2015 | 70% | tăng đều |
+| Tablet | 0% | tăng vọt sau 2010 | 50% | tăng muộn, nhanh |
+## Tìm ý, việc 2. Chọn 2 ý lớn cho đoạn tổng quan
+1. Laptop và tablet tăng, còn desktop giảm sau 2010.
+2. Cuối kỳ, laptop đứng đầu.
+## Tìm ý, việc 3. Chia nhóm cho hai thân bài
+- **Thân bài 1:** desktop, vì nó đi khác hai đường kia.
+- **Thân bài 2:** laptop và tablet, vì cùng tăng.
+! Mẹo: đường nào giống nhau thì xếp chung một đoạn. Đừng chia mỗi năm một đoạn.
+= Hướng dẫn viết
 W Mở bài :: The line graph illustrates + nội dung đề viết lại + between A and B.
 s Viết lại đề: shows đổi thành illustrates, percentage đổi thành proportion :: The line graph {illustrates} {the proportion of} households in a particular country that had a desktop computer, a laptop or a tablet between 2000 and 2020. :: Biểu đồ đường minh họa tỉ lệ hộ gia đình ở một nước có máy tính bàn, laptop hoặc máy tính bảng từ năm 2000 đến 2020.
 W Tổng quan :: Overall, + xu hướng chung, + whereas + xu hướng ngược lại. Không nêu số.
@@ -209,37 +240,32 @@ x In 2000 to 2010, the figure rose. => From 2000 to 2010, the figure rose. :: fr
 P line
 
 # bar :: 1 :: Biểu đồ cột (Bar chart) :: So sánh các nhóm với nhau
-Q The bar chart shows the average number of hours per week that men and women in one country spent on five leisure activities in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C bar
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Mỗi cột là một con số. Cột cao là nhiều, cột thấp là ít. Việc của bạn là **so sánh**: cái nào nhiều nhất, ít nhất, chênh nhau bao nhiêu.
 ## Điều quan trọng nhất: đề có mấy năm?
 | Đề có | Cách viết |
-| Một năm (như đề này) | Chỉ so lớn nhỏ. **Không** dùng rise, fall, increase |
+| Một năm | Chỉ so lớn nhỏ. **Không** dùng rise, fall, increase |
 | Nhiều năm | Tả tăng giảm như biểu đồ đường, rồi so sánh |
-## Đọc đề, trả lời 4 câu hỏi
-| Câu hỏi | Trả lời cho đề này |
-| Nói về cái gì? | Số giờ rảnh dành cho 5 hoạt động |
-| Đơn vị là gì? | Giờ mỗi tuần |
-| So ai với ai? | Nam và nữ |
-| Thời gian nào? | Chỉ năm 2022, dùng **quá khứ đơn** |
-= Tìm ý
-## Việc 1. Tìm cao nhất, thấp nhất
-- Cao nhất: xem TV (nam 14, nữ 12).
-- Thấp nhất: nam đọc sách 3 giờ, nữ chơi thể thao 3 giờ.
-## Việc 2. Tìm chỗ chênh nhiều và chênh ít
-| Hoạt động | Nam | Nữ | Ai nhiều hơn |
-| Watching TV | 14 | 12 | Nam, hơn 2 |
-| Going online | 11 | 9 | Nam, hơn 2 |
-| Sport | 6 | 3 | Nam, **gấp đôi** |
-| Reading | 3 | 5 | Nữ, hơn 2 |
-| Socialising | 7 | 8 | Nữ, chỉ hơn 1 |
-## Việc 3. Chia nhóm
-- **Tổng quan:** TV đứng đầu. Nam thích màn hình và thể thao, nữ thích đọc và giao lưu.
-- **Thân bài 1:** ba hoạt động nam nhiều hơn.
-- **Thân bài 2:** hai hoạt động nữ nhiều hơn.
-! Mẹo: chia theo "ai nhiều hơn" dễ viết hơn là tả lần lượt từng cột từ trái sang phải.
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Viết lại đề bằng từ khác | 1 |
+| Tổng quan | Cột nào cao nhất, thấp nhất, khác biệt chung | 2 |
+| Thân bài 1 | Nhóm số cao, có so sánh | 3 đến 4 |
+| Thân bài 2 | Nhóm số thấp, chỗ gần bằng nhau | 3 đến 4 |
+## Nên và không nên
+| Nên | Không nên |
+| So sánh: nhất, nhì, gấp đôi, gần bằng nhau | Dùng rise, fall khi đề chỉ có một năm |
+| Gộp các cột có điểm chung vào một đoạn | Tả lần lượt từng cột từ trái sang phải |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc đề và trục :: 1 phút :: Xem mỗi cột là ai hoặc cái gì, đơn vị là gì. Đếm xem đề có mấy năm. :: Một năm: chỉ so sánh. Nhiều năm: vừa so sánh vừa tả tăng giảm.
+B Tìm số nổi bật :: 2 phút :: Khoanh cột cao nhất, cột thấp nhất, chỗ hai nhóm chênh nhiều nhất và chỗ gần bằng nhau. :: Cao nhất: bus 60%. Thấp nhất: bike 5%.
+B Chia nhóm :: 1 phút :: Chọn một cách chia: theo "ai nhiều hơn", theo cao và thấp, hoặc theo từng nhóm người. :: Đoạn 1: việc nam làm nhiều hơn. Đoạn 2: việc nữ làm nhiều hơn.
+B Viết mở bài :: 2 phút :: Một câu. Có so sánh thì dùng compares. :: The bar chart compares how people in three cities travelled to work.
+B Viết tổng quan :: 3 phút :: Câu 1 nêu cái nhiều nhất và ít nhất. Câu 2 nêu khác biệt chung giữa các nhóm. :: Overall, the bus was the most popular choice, while cycling was the least common.
+B Viết hai thân bài :: 9 phút :: Bắt đầu từ cột lớn nhất trong nhóm rồi xuống dần. Câu nào cũng có một từ so sánh: than, twice as, compared with. :: 60% of adults took the bus, compared with only 5% who cycled.
+B Soát lại :: 2 phút :: Kiểm tra: có lỡ viết increase khi đề chỉ có một năm không, có viết "more higher" không. :: more higher → higher
 = Từ vựng
 ## Nhiều nhất, ít nhất
 V the most popular :: phổ biến nhất :: TV was the most popular activity.
@@ -264,7 +290,7 @@ V both sexes :: cả hai giới :: TV was first for both sexes.
 V their male counterparts :: những người nam tương ứng :: Women read more than their male counterparts.
 V respectively :: lần lượt là :: Men and women spent 7 and 8 hours respectively.
 V an average of :: trung bình là :: Men spent an average of 14 hours.
-= Cấu trúc
+= Cấu trúc hay
 ## Muốn nói: nhất
 F Chủ ngữ + was by far the most + tính từ :: Watching TV was by far the most popular activity. :: Xem TV là hoạt động phổ biến nhất, bỏ xa các hoạt động khác.
 F The highest / lowest figure + was for + danh từ, + at + số :: The highest figure was for watching TV, at 14 hours. :: Con số cao nhất là của xem TV, ở mức 14 giờ.
@@ -281,7 +307,48 @@ F Câu 1, + while / whereas + câu 2 :: Men preferred sport, whereas women prefe
 G g-compare :: Tính từ ngắn thêm -er, -est. Tính từ dài thêm more, the most. :: high, **higher**, **the highest**. popular, **more popular**, **the most popular**.
 G g-num :: Giờ, người, xe đếm được: the number of. Nước, tiền, thời gian không đếm được: the amount of. :: **the number of** hours, **the amount of** time
 G g-link :: whereas và while nối hai câu ngược nhau, phía trước có dấu phẩy. :: Men liked sport, **whereas** women liked reading.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The bar chart compares [cái được đo] of [các nhóm] in [nơi hoặc năm].
+K Tổng quan
+k Overall, [cột cao nhất] was the most popular choice, while [cột thấp nhất] was the least popular. It is also clear that [nhóm A] had higher figures than [nhóm B] in most categories.
+K Thân bài 1 (nhóm số cao)
+k [Hạng mục 1] had the highest figure, at [số] for [nhóm A], compared with [số] for [nhóm B]. This was followed by [hạng mục 2], with [số] and [số] respectively.
+K Thân bài 2 (nhóm số thấp)
+k By contrast, the figures for [hạng mục 3] were much lower. Only [số] of [nhóm A] chose it, which was half as many as [nhóm B]. The smallest gap was in [hạng mục 4], where the two figures were almost the same, at around [số].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| was the most popular choice | ranked first / had the highest figure |
+| By contrast, | On the other hand, / However, |
+| half as many as | [số] times as many as / slightly fewer than |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The bar chart shows the average number of hours per week that men and women in one country spent on five leisure activities in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C bar
+## Đọc đề, trả lời 4 câu hỏi
+| Câu hỏi | Trả lời cho đề này |
+| Nói về cái gì? | Số giờ rảnh dành cho 5 hoạt động |
+| Đơn vị là gì? | Giờ mỗi tuần |
+| So ai với ai? | Nam và nữ |
+| Thời gian nào? | Chỉ năm 2022, dùng **quá khứ đơn** |
+## Tìm ý, việc 1. Tìm cao nhất, thấp nhất
+- Cao nhất: xem TV (nam 14, nữ 12).
+- Thấp nhất: nam đọc sách 3 giờ, nữ chơi thể thao 3 giờ.
+## Tìm ý, việc 2. Tìm chỗ chênh nhiều và chênh ít
+| Hoạt động | Nam | Nữ | Ai nhiều hơn |
+| Watching TV | 14 | 12 | Nam, hơn 2 |
+| Going online | 11 | 9 | Nam, hơn 2 |
+| Sport | 6 | 3 | Nam, **gấp đôi** |
+| Reading | 3 | 5 | Nữ, hơn 2 |
+| Socialising | 7 | 8 | Nữ, chỉ hơn 1 |
+## Tìm ý, việc 3. Chia nhóm
+- **Tổng quan:** TV đứng đầu. Nam thích màn hình và thể thao, nữ thích đọc và giao lưu.
+- **Thân bài 1:** ba hoạt động nam nhiều hơn.
+- **Thân bài 2:** hai hoạt động nữ nhiều hơn.
+! Mẹo: chia theo "ai nhiều hơn" dễ viết hơn là tả lần lượt từng cột từ trái sang phải.
+= Hướng dẫn viết
 W Mở bài :: The bar chart compares + how long / how many ... + in + năm.
 s Viết lại đề: number of hours đổi thành how long :: The bar chart {compares} {how long} men and women in one country spent on five free-time activities each week in 2022. :: Biểu đồ cột so sánh nam và nữ ở một nước dành bao lâu mỗi tuần cho năm hoạt động lúc rảnh trong năm 2022.
 W Tổng quan :: Overall, + cái nhiều nhất, + while + cái ít nhất. Rồi điểm khác nhau chung.
@@ -311,32 +378,28 @@ x The most highest figure was 14. => The highest figure was 14. :: Đã có -est
 P bar
 
 # pie :: 1 :: Biểu đồ tròn (Pie chart) :: Tả từng phần chiếm bao nhiêu
-Q The two pie charts show how an average household in one country spent its money in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C pie
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Cả hình tròn là 100%. Mỗi miếng là một phần. Việc của bạn là nói **miếng nào to, miếng nào nhỏ**, và nếu có hai hình thì **miếng nào to lên, nhỏ đi**.
-## Đọc đề, trả lời 4 câu hỏi
-| Câu hỏi | Trả lời cho đề này |
-| Cả hình tròn là gì? | Toàn bộ tiền chi tiêu của một gia đình |
-| Có mấy hình? | 2: năm 1990 và 2020 |
-| Có thời gian không? | Có, nên vừa so sánh vừa tả tăng giảm |
-| Có mấy phần? | 5: đồ ăn, nhà ở, đi lại, giải trí, thứ khác |
-= Tìm ý
-## Việc 1. Đặt hai hình cạnh nhau
-| Phần | 1990 | 2020 | Thay đổi |
-| Food | 35% | 22% | giảm nhiều |
-| Housing | 25% | 34% | tăng nhiều |
-| Leisure | 10% | 18% | gần gấp đôi |
-| Transport | 15% | 16% | gần như không đổi |
-| Other | 15% | 10% | giảm ít |
-## Việc 2. Chọn 2 ý lớn
-1. Đồ ăn và nhà ở luôn chiếm hơn nửa, nhưng nhà ở đã **vượt** đồ ăn.
-2. Giải trí chiếm phần lớn hơn hẳn lúc trước.
-## Việc 3. Chia nhóm
-- **Thân bài 1:** ba phần thay đổi nhiều (food, housing, leisure).
-- **Thân bài 2:** hai phần thay đổi ít (transport, other).
-! Mẹo: mỗi phần chỉ cần hai con số, đầu và cuối. Đừng viết lại cả bảng.
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Viết lại đề bằng từ khác | 1 |
+| Tổng quan | Phần lớn nhất và thay đổi lớn nhất | 2 |
+| Thân bài 1 | Các phần thay đổi nhiều | 3 đến 4 |
+| Thân bài 2 | Các phần thay đổi ít | 3 đến 4 |
+## Nên và không nên
+| Nên | Không nên |
+| Nói phần nào lớn nhất, nhỏ nhất | Viết lại hết mọi con số |
+| Đổi số thành chữ: a quarter, just over half | Lẫn "tăng 5%" với "tăng 5 điểm phần trăm" |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc đề :: 1 phút :: Cả hình tròn là tổng của cái gì? Có mấy hình, có khác năm không? :: Một hình tròn = toàn bộ sinh viên của trường.
+B So các phần :: 2 phút :: Khoanh phần lớn nhất và nhỏ nhất. Nếu có hai hình, ghi mũi tên lên, xuống hoặc ngang cho từng phần. :: Bus 40 → 25 (xuống). Bike 10 → 25 (lên).
+B Chia nhóm :: 1 phút :: Hai hình: đoạn 1 cho phần thay đổi nhiều, đoạn 2 cho phần thay đổi ít. Một hình: đoạn 1 cho phần lớn, đoạn 2 cho phần nhỏ. :: Đoạn 1: bus, bike. Đoạn 2: car, train.
+B Viết mở bài :: 2 phút :: Một câu nói các hình cho biết điều gì, ở những năm nào. :: The two pie charts compare how students travelled to school in 2000 and 2020.
+B Viết tổng quan :: 3 phút :: Câu 1: phần lớn nhất là gì, có đổi ngôi không. Câu 2: thay đổi đáng chú ý nhất. :: Overall, the bus was the main choice in 2000, but cycling became equally popular.
+B Viết hai thân bài :: 9 phút :: Mỗi phần chỉ cần số đầu và số cuối. Đổi cách nói liên tục: accounted for, made up, a quarter of. :: The bus accounted for 40% of journeys in 2000, but only a quarter in 2020.
+B Soát lại :: 2 phút :: Kiểm tra: to và by đã đúng chưa, sau the là percentage chứ không phải percent. :: fell by 15 points to 25%
 = Từ vựng
 ## Chiếm
 V account for :: chiếm :: Food accounted for 35% of spending.
@@ -362,7 +425,7 @@ V household :: hộ gia đình :: an average household
 V expense :: khoản chi :: Food was the biggest expense.
 V budget :: ngân sách :: a large part of the budget
 V spending on :: chi tiêu cho :: Spending on food fell.
-= Cấu trúc
+= Cấu trúc hay
 ## Muốn nói: phần này chiếm bao nhiêu
 F Chủ ngữ + accounted for + số + of + tổng :: Food accounted for 35% of all spending. :: Đồ ăn chiếm 35% tổng chi tiêu.
 F The proportion of + tổng + spent on + X + was + số :: The proportion of money spent on housing was 25%. :: Tỉ lệ tiền dành cho nhà ở là 25%.
@@ -380,7 +443,47 @@ F X + followed a similar pattern :: Leisure followed a similar pattern. :: Giả
 G g-num :: Sau con số dùng per cent hoặc %. Sau the dùng percentage. :: **20 per cent** of people, **the percentage** of people
 G g-change :: to là tới mức, by là thêm hoặc bớt bao nhiêu. :: It fell **by** 13 points **to** 22%.
 G g-rel :: which giúp chêm thêm thông tin về phần vừa nhắc. :: housing, **which rose** to 34%
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The two pie charts compare [cái được chia phần] in [năm 1] and [năm 2].
+K Tổng quan
+k Overall, [phần lớn nhất] accounted for the largest share in both years. The most noticeable change was the rise in [phần tăng mạnh], while the share of [phần giảm mạnh] fell.
+K Thân bài 1 (phần thay đổi nhiều)
+k In [năm 1], [phần A] made up [số]% of the total. This figure fell to [số]% in [năm 2]. In contrast, the proportion of [phần B] rose from [số]% to [số]%, making it the second largest category.
+K Thân bài 2 (phần thay đổi ít)
+k The other categories changed only slightly. [Phần C] represented around a quarter of the total in both years, while [phần D] increased by [số] percentage points to [số]%. [Phần E] remained the smallest, at just [số]%.
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| made up | accounted for / represented |
+| Một hình tròn: in both years | bỏ cụm này, chỉ so các phần với nhau |
+| a quarter | a third / just under half |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The two pie charts show how an average household in one country spent its money in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C pie
+## Đọc đề, trả lời 4 câu hỏi
+| Câu hỏi | Trả lời cho đề này |
+| Cả hình tròn là gì? | Toàn bộ tiền chi tiêu của một gia đình |
+| Có mấy hình? | 2: năm 1990 và 2020 |
+| Có thời gian không? | Có, nên vừa so sánh vừa tả tăng giảm |
+| Có mấy phần? | 5: đồ ăn, nhà ở, đi lại, giải trí, thứ khác |
+## Tìm ý, việc 1. Đặt hai hình cạnh nhau
+| Phần | 1990 | 2020 | Thay đổi |
+| Food | 35% | 22% | giảm nhiều |
+| Housing | 25% | 34% | tăng nhiều |
+| Leisure | 10% | 18% | gần gấp đôi |
+| Transport | 15% | 16% | gần như không đổi |
+| Other | 15% | 10% | giảm ít |
+## Tìm ý, việc 2. Chọn 2 ý lớn
+1. Đồ ăn và nhà ở luôn chiếm hơn nửa, nhưng nhà ở đã **vượt** đồ ăn.
+2. Giải trí chiếm phần lớn hơn hẳn lúc trước.
+## Tìm ý, việc 3. Chia nhóm
+- **Thân bài 1:** ba phần thay đổi nhiều (food, housing, leisure).
+- **Thân bài 2:** hai phần thay đổi ít (transport, other).
+! Mẹo: mỗi phần chỉ cần hai con số, đầu và cuối. Đừng viết lại cả bảng.
+= Hướng dẫn viết
 W Mở bài :: The two pie charts compare + nội dung viết lại + in A and B.
 s Viết lại đề: how ... spent đổi thành the way in which ... divided its spending :: The two pie charts {compare} {the way in which} a typical household in one country divided its spending in 1990 and 2020. :: Hai biểu đồ tròn so sánh cách một gia đình điển hình ở một nước phân chia chi tiêu trong năm 1990 và 2020.
 W Tổng quan :: Overall, + phần lớn nhất + sự đổi ngôi. Rồi thay đổi đáng chú ý thứ hai.
@@ -410,33 +513,28 @@ x Housing increased by 34%. => Housing increased to 34%. :: to là tới mức, 
 P pie
 
 # table :: 1 :: Bảng số liệu (Table) :: Chọn số nào để viết, bỏ số nào
-Q The table shows the average monthly cost, in US dollars, of rent, food and transport for university students in four cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C table
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Bảng cho rất nhiều con số và **không có hình**, nên bạn phải tự tìm điểm nổi bật. Không cần viết hết số. Chọn đúng số quan trọng là được điểm.
-## Đọc đề, trả lời 4 câu hỏi
-| Câu hỏi | Trả lời cho đề này |
-| Hàng là gì? | 4 thành phố |
-| Cột là gì? | 3 loại chi phí |
-| Đơn vị là gì? | Đô la Mỹ mỗi tháng |
-| Có thời gian không? | Không, nên **chỉ so sánh**, không nói tăng giảm |
-= Tìm ý
-## Việc 1. Khoanh số lớn nhất và nhỏ nhất ở mỗi cột
-| Cột | Lớn nhất | Nhỏ nhất |
-| Rent | Northport 900 | Southlea 300 |
-| Food | Northport 350 | Southlea 180 |
-| Transport | **Eastmoor** 110 | Southlea 25 |
-## Việc 2. Tìm quy luật và ngoại lệ
-- Quy luật: Northport đắt nhất, Southlea rẻ nhất. Nơi nào tiền thuê cũng lớn nhất.
-- Ngoại lệ: tiền đi lại cao nhất lại ở Eastmoor.
-## Việc 3. Tự tính thêm
-- Tiền thuê ở Northport gấp 3 lần Southlea (900 và 300), gấp đôi Westbay (450).
-- Tổng: Northport 1.310, Southlea 505.
-## Việc 4. Chia nhóm
-- **Thân bài 1:** hai thành phố đắt (Northport, Eastmoor).
-- **Thân bài 2:** hai thành phố rẻ (Westbay, Southlea).
-! Mẹo: số không lớn nhất, không nhỏ nhất, không đặc biệt thì chỉ nhắc thoáng qua hoặc bỏ.
+## Bài viết gồm 4 đoạn
+| Đoạn | Viết gì | Số câu |
+| Mở bài | Viết lại đề bằng từ khác | 1 |
+| Tổng quan | Ai đứng đầu, ai đứng cuối, quy luật chung | 2 |
+| Thân bài 1 | Nhóm số cao, có phép so sánh | 3 đến 4 |
+| Thân bài 2 | Nhóm số thấp và ngoại lệ | 3 đến 4 |
+## Nên và không nên
+| Nên | Không nên |
+| Chỉ chọn số lớn nhất, nhỏ nhất, đặc biệt | Chép lại cả bảng thành câu |
+| Tự tính thêm: gấp mấy lần, tổng, mức chênh | Tả từng ô theo thứ tự |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc hàng và cột :: 1 phút :: Hàng là gì, cột là gì, đơn vị là gì. Có năm không? Có thì tả thay đổi, không thì chỉ so sánh. :: Hàng: 4 nước. Cột: số giờ làm việc, số ngày nghỉ.
+B Khoanh số :: 3 phút :: Ở mỗi cột, khoanh số lớn nhất và nhỏ nhất. Tìm một ô "lạ", đi ngược với quy luật. :: Nước giàu nhất lại có ít ngày nghỉ nhất: đó là ngoại lệ.
+B Tính và chia nhóm :: 1 phút :: Tính một, hai phép: gấp mấy lần, chênh bao nhiêu. Chia hàng thành hai nhóm giống nhau. :: Nhóm số cao và nhóm số thấp.
+B Viết mở bài :: 2 phút :: Một câu bắt đầu bằng The table gives information about hoặc The table compares. :: The table compares working hours and holidays in four countries.
+B Viết tổng quan :: 3 phút :: Câu 1: ai đứng đầu, ai đứng cuối. Câu 2: quy luật chung của cả bảng. :: Overall, people in Country A worked the longest hours and had the fewest holidays.
+B Viết hai thân bài :: 8 phút :: Mỗi nhóm một đoạn. Bắt đầu bằng số lớn nhất, kèm phép so sánh. Đừng quên câu nói về ngoại lệ. :: The figure was 48 hours, which was twice as high as in Country D.
+B Soát lại :: 2 phút :: Dò từng số với bảng. Kiểm tra đã so đúng cặp chưa: giờ làm với giờ làm. :: hours in A were longer than those in B
 = Từ vựng
 ## Đắt, rẻ
 V the most expensive :: đắt nhất :: Northport was the most expensive city.
@@ -459,7 +557,7 @@ V in terms of :: xét về mặt :: It was the most expensive in terms of transp
 V in every category :: ở mọi mục :: Southlea was the cheapest in every category.
 V the exception :: ngoại lệ :: Eastmoor was the exception.
 V the same pattern :: cùng một quy luật :: All cities showed the same pattern.
-= Cấu trúc
+= Cấu trúc hay
 ## Muốn nói: đắt nhất, rẻ nhất
 F A + was the most expensive + danh từ, + while + B + was the cheapest :: Northport was the most expensive city, while Southlea was the cheapest. :: Northport là thành phố đắt nhất, còn Southlea rẻ nhất.
 F Chủ ngữ + had the highest / lowest + danh từ, + at + số :: Northport had the highest rent, at $900. :: Northport có tiền thuê cao nhất, ở mức 900 đô.
@@ -475,7 +573,48 @@ F A and B + were + số + and + số + respectively :: Rent and food were $620 a
 G g-compare :: So cho đúng cặp: tiền thuê so với tiền thuê. Dùng that thay cho danh từ số ít, those thay số nhiều. :: Rent in A was higher than **that** in B.
 G g-rel :: , which was + số lần giúp thêm so sánh mà không cần câu mới. :: $900, **which was** three times the figure for Southlea
 G g-num :: Tiền ghi ký hiệu trước số, hàng nghìn dùng dấu phẩy. :: **$1,310**, không viết 1.310$
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The table gives information about [nội dung các cột] in [các hàng: nước, thành phố, nhóm người].
+K Tổng quan
+k Overall, [hàng đứng đầu] had the highest figures in most categories, while [hàng đứng cuối] had the lowest. It is also noticeable that [quy luật chung của bảng].
+K Thân bài 1 (nhóm số cao)
+k In terms of [cột 1], [hàng A] ranked first, at [số]. This was about [số] times as high as the figure for [hàng D]. [Hàng B] came second, with [số].
+K Thân bài 2 (nhóm số thấp và ngoại lệ)
+k Turning to [cột 2], the highest figure was in [hàng], at [số], compared with only [số] in [hàng]. The one exception was [hàng ngoại lệ], where the figure was [số] despite [điều ngược với quy luật].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| ranked first | was at the top / had the highest figure |
+| Turning to | As for / With regard to |
+| about [số] times as high as | more than double / slightly higher than |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The table shows the average monthly cost, in US dollars, of rent, food and transport for university students in four cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C table
+## Đọc đề, trả lời 4 câu hỏi
+| Câu hỏi | Trả lời cho đề này |
+| Hàng là gì? | 4 thành phố |
+| Cột là gì? | 3 loại chi phí |
+| Đơn vị là gì? | Đô la Mỹ mỗi tháng |
+| Có thời gian không? | Không, nên **chỉ so sánh**, không nói tăng giảm |
+## Tìm ý, việc 1. Khoanh số lớn nhất và nhỏ nhất ở mỗi cột
+| Cột | Lớn nhất | Nhỏ nhất |
+| Rent | Northport 900 | Southlea 300 |
+| Food | Northport 350 | Southlea 180 |
+| Transport | **Eastmoor** 110 | Southlea 25 |
+## Tìm ý, việc 2. Tìm quy luật và ngoại lệ
+- Quy luật: Northport đắt nhất, Southlea rẻ nhất. Nơi nào tiền thuê cũng lớn nhất.
+- Ngoại lệ: tiền đi lại cao nhất lại ở Eastmoor.
+## Tìm ý, việc 3. Tự tính thêm
+- Tiền thuê ở Northport gấp 3 lần Southlea (900 và 300), gấp đôi Westbay (450).
+- Tổng: Northport 1.310, Southlea 505.
+## Tìm ý, việc 4. Chia nhóm
+- **Thân bài 1:** hai thành phố đắt (Northport, Eastmoor).
+- **Thân bài 2:** hai thành phố rẻ (Westbay, Southlea).
+! Mẹo: số không lớn nhất, không nhỏ nhất, không đặc biệt thì chỉ nhắc thoáng qua hoặc bỏ.
+= Hướng dẫn viết
 W Mở bài :: The table gives information about + how much / how many ...
 s Viết lại đề: cost đổi thành how much ... paid for :: The table {gives information about} {how much} university students in four cities paid for rent, food and transport each month. :: Bảng cho biết sinh viên đại học ở bốn thành phố trả bao nhiêu tiền thuê nhà, ăn uống và đi lại mỗi tháng.
 W Tổng quan :: Overall, + đắt nhất, + while + rẻ nhất. Rồi quy luật chung.
@@ -506,32 +645,28 @@ x three times more than => three times as much as :: Cách an toàn nhất để
 P table
 
 # mixed :: 1 :: Biểu đồ kết hợp (Mixed charts) :: Hai hình khác loại trong một đề
-Q The line graph shows the number of visitors to an island between 1995 and 2015, and the pie chart shows the main reasons for visiting in 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C mline
-C mpie
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề cho hai hình về **cùng một chủ đề** nhưng nói hai chuyện khác nhau. Cách làm: mỗi hình một đoạn thân bài. Từ vựng và cấu trúc lấy từ dạng tương ứng.
-## Mỗi hình nói gì
-| Hình | Trả lời câu hỏi | Dùng cách viết của |
-| Line graph | Bao nhiêu người đến? | Biểu đồ đường |
-| Pie chart | Họ đến để làm gì? | Biểu đồ tròn |
 ## Bố cục
 | Đoạn | Viết gì |
 | Mở bài | Nhắc **cả hai** hình |
 | Tổng quan | Mỗi hình **một** ý lớn |
 | Thân bài 1 | Hình thứ nhất |
 | Thân bài 2 | Hình thứ hai |
-= Tìm ý
-## Việc 1. Hình thứ nhất (đường)
-- Đầu: 0,5 triệu năm 1995. Cuối: 2,1 triệu năm 2015, hơn 4 lần.
-- 10 năm đầu tăng chậm, 10 năm sau tăng nhanh.
-## Việc 2. Hình thứ hai (tròn)
-- Lớn nhất: đi nghỉ 62%.
-- Tiếp theo: thăm người thân 18%, công việc 13%, học 7%.
-## Việc 3. Có nối được hai hình không?
-Có: cả hai cùng có năm **2015**. Vậy có thể viết "trong số khách đến năm 2015, 62% đi nghỉ".
-! Mẹo: chỉ nối khi hai hình có điểm chung thật. Đừng viết "khách tăng vì họ thích đi nghỉ", đó là đoán.
+## Nên và không nên
+| Nên | Không nên |
+| Mỗi hình một đoạn thân bài | Viết quá dài về hình đầu rồi hết giờ |
+| Tổng quan có đủ ý của cả hai hình | Tự nghĩ ra mối liên hệ giữa hai hình |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc từng hình :: 2 phút :: Viết ra một câu cho mỗi hình: "Hình này cho biết ...". :: Hình 1: bao nhiêu người học tiếng Anh. Hình 2: họ học để làm gì.
+B Tìm ý mỗi hình :: 2 phút :: Mỗi hình chọn 3 đến 4 số quan trọng, không hơn. :: Hình 1: đầu, cuối, chỗ tăng mạnh. Hình 2: lớn nhất, thứ nhì, nhỏ nhất.
+B Tìm điểm chung :: 1 phút :: Hai hình có cùng năm, cùng nhóm người hay cùng nơi không? Có thì dùng để viết câu chuyển. :: Cả hai có năm 2020 → "Of the people who studied English in 2020, ..."
+B Viết mở bài :: 2 phút :: Một câu nối hai hình bằng while. :: The line graph shows how many people learned English, while the pie chart shows their reasons.
+B Viết tổng quan :: 3 phút :: Câu 1 cho hình 1, câu 2 cho hình 2. :: Overall, the number of learners grew, and work was the main reason.
+B Viết hai thân bài :: 8 phút :: Đoạn 1 cho hình 1, đoạn 2 cho hình 2. Mở đoạn 2 bằng Turning to hoặc As for. :: Turning to the pie chart, half of the learners needed English for work.
+B Soát lại :: 2 phút :: Kiểm tra cả hai hình đã có trong mở bài, tổng quan và thân bài chưa. :: Thiếu một hình là mất nhiều điểm.
 = Từ vựng
 ## Dẫn vào hai hình
 V while the pie chart shows :: còn biểu đồ tròn cho thấy :: The graph shows numbers, while the pie chart shows reasons.
@@ -550,7 +685,7 @@ V business travellers :: khách đi công tác :: Business travellers made up 13
 V consist of :: gồm có :: This group consisted of students.
 V followed by :: tiếp theo là :: Holidays came first, followed by family visits.
 V the least common reason :: lý do ít gặp nhất :: Study was the least common reason.
-= Cấu trúc
+= Cấu trúc hay
 ## Mở bài cho hai hình
 F The A illustrates ..., + while the B gives information about ... :: The line graph illustrates visitor numbers, while the pie chart gives information about their reasons. :: Biểu đồ đường minh họa lượng khách, còn biểu đồ tròn cho biết lý do của họ.
 ## Tổng quan cho hai hình
@@ -564,7 +699,41 @@ F The second largest group + consisted of + danh từ, + at + số :: The second
 G g-link :: while ở mở bài nối hai hình vào một câu, trước nó có dấu phẩy. :: The graph shows A, **while** the chart shows B.
 G g-change :: Hình đường dùng cách nói tăng giảm. :: It **rose from** 0.5 **to** 2.1 million.
 G g-rel :: who và which giúp gộp thông tin về người và vật. :: business travellers, **who** made up 13%
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The [loại hình 1] shows [nội dung hình 1], while the [loại hình 2] shows [nội dung hình 2].
+K Tổng quan
+k Overall, [ý lớn nhất của hình 1]. It is also clear that [ý lớn nhất của hình 2].
+K Thân bài 1 (hình 1)
+k According to the [loại hình 1], the figure for [đối tượng] was [số đầu] in [năm đầu]. It rose steadily over the following years and reached [số cuối] in [năm cuối].
+K Thân bài 2 (hình 2)
+k Turning to the [loại hình 2], [phần lớn nhất] accounted for [số]% of the total, making it the most common [loại]. [Phần thứ hai] came second, at [số]%, whereas only [số]% [động từ + phần nhỏ nhất].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| According to the | As the ... shows, / In the ..., |
+| Turning to | As for / With regard to |
+| rose steadily | fell gradually / remained stable |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The line graph shows the number of visitors to an island between 1995 and 2015, and the pie chart shows the main reasons for visiting in 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C mline
+C mpie
+## Mỗi hình nói gì
+| Hình | Trả lời câu hỏi | Dùng cách viết của |
+| Line graph | Bao nhiêu người đến? | Biểu đồ đường |
+| Pie chart | Họ đến để làm gì? | Biểu đồ tròn |
+## Tìm ý, việc 1. Hình thứ nhất (đường)
+- Đầu: 0,5 triệu năm 1995. Cuối: 2,1 triệu năm 2015, hơn 4 lần.
+- 10 năm đầu tăng chậm, 10 năm sau tăng nhanh.
+## Tìm ý, việc 2. Hình thứ hai (tròn)
+- Lớn nhất: đi nghỉ 62%.
+- Tiếp theo: thăm người thân 18%, công việc 13%, học 7%.
+## Tìm ý, việc 3. Có nối được hai hình không?
+Có: cả hai cùng có năm **2015**. Vậy có thể viết "trong số khách đến năm 2015, 62% đi nghỉ".
+! Mẹo: chỉ nối khi hai hình có điểm chung thật. Đừng viết "khách tăng vì họ thích đi nghỉ", đó là đoán.
+= Hướng dẫn viết
 W Mở bài :: The line graph illustrates ..., while the pie chart gives information about ...
 s Nhắc cả hai hình trong một câu :: The line graph illustrates how many people travelled to a particular island between 1995 and 2015, {while the pie chart gives information about} their main reasons for going there in the final year. :: Biểu đồ đường minh họa bao nhiêu người đến một hòn đảo từ 1995 đến 2015, còn biểu đồ tròn cho biết lý do chính của họ trong năm cuối.
 W Tổng quan :: Mỗi hình một câu.
@@ -593,9 +762,7 @@ x The first chart and the second chart show different things. => The line graph 
 P mixed
 
 # map :: 1 :: Bản đồ (Map) :: Một nơi thay đổi thế nào
-Q The two maps show the village of Riverside in 1995 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C map
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề cho hai bản đồ của **cùng một nơi** ở hai thời điểm. Không có con số. Việc của bạn là nói **cái gì đã đổi, ở đâu, đổi thành gì**.
 ## Ba điều phải nhớ
@@ -608,21 +775,19 @@ C map
 | Tổng quan | Nơi đó nhìn chung trở nên thế nào + thay đổi lớn nhất |
 | Thân bài 1 | Khu vực thứ nhất (phía bắc) |
 | Thân bài 2 | Khu vực thứ hai (phía nam) |
-= Tìm ý
-## Việc 1. Lập bảng trước và sau
-| Vị trí | 1995 | 2020 | Loại thay đổi |
-| Phía bắc | đất nông nghiệp | khu nhà ở | thay thế |
-| Cạnh đường chính | cửa hàng nhỏ | siêu thị + bãi đỗ xe | thay thế, thêm mới |
-| Phía tây | trường học | trường học | giữ nguyên |
-| Con sông | không có cầu | có cầu | thêm mới |
-| Phía nam | rừng cây | công viên, trung tâm thể thao, còn ít cây | phá bỏ, thêm mới |
-## Việc 2. Chọn 2 ý lớn
-1. Ngôi làng nhiều nhà cửa và tiện ích hơn.
-2. Thay đổi lớn nhất là phía nam sông.
-## Việc 3. Chia nhóm theo khu vực
-- **Thân bài 1:** phía bắc và đường chính.
-- **Thân bài 2:** con sông và phía nam.
-! Mẹo: đừng quên nhắc cái **không đổi** (trường học). Đó cũng là một điểm chính.
+## Nên và không nên
+| Nên | Không nên |
+| Câu nào cũng có vị trí | Quên was, were trong câu bị động |
+| Nhắc cả thứ không thay đổi | Tả riêng từng bản đồ mà không so sánh |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc hai bản đồ :: 1 phút :: Xem tên nơi chốn, năm, hướng bắc và chú thích. Xem bản đồ hai là quá khứ hay kế hoạch tương lai. :: Quá khứ: was built. Kế hoạch: will be built.
+B Lập bảng trước và sau :: 3 phút :: Đi lần lượt từng khu, ghi: trước là gì, sau là gì. Đánh dấu mới, mất, thay, giữ nguyên. :: Phía đông: nhà máy → chung cư (thay)
+B Chia theo khu vực :: 1 phút :: Một đoạn cho phía bắc, một đoạn cho phía nam. Hoặc một đoạn cho thứ thay đổi, một đoạn cho thứ mới. :: Đoạn 1: phía đông. Đoạn 2: phía tây.
+B Viết mở bài :: 2 phút :: Một câu: The two maps illustrate how + nơi + changed between ... and ... :: The two maps illustrate how the town of Hillside changed between 1980 and 2010.
+B Viết tổng quan :: 3 phút :: Câu 1: nơi này trở nên thế nào. Câu 2: thay đổi lớn nhất là gì. :: Overall, the town became more modern, and the old factory disappeared.
+B Viết hai thân bài :: 8 phút :: Mỗi khu: nói trước kia có gì, rồi đổi thành gì, ở đâu. Đổi từ liên tục: was replaced by, made way for, was converted into. :: The factory in the east was demolished and replaced by flats.
+B Soát lại :: 2 phút :: Soát từng câu bị động có was hoặc were chưa. Soát a và the. :: factory replaced → the factory was replaced
 = Từ vựng
 ## Vị trí
 V in the north of :: ở phía bắc (bên trong) :: There was farmland in the north of the village.
@@ -654,7 +819,7 @@ V built-up :: nhiều nhà cửa :: The village became more built-up.
 V facilities :: tiện ích, cơ sở vật chất :: The village gained better facilities.
 V development :: sự phát triển, khu xây mới :: The development of the south was important.
 V farmland / woodland :: đất nông nghiệp / rừng cây :: The farmland disappeared.
-= Cấu trúc
+= Cấu trúc hay
 ## Muốn nói: xây thêm cái mới
 F A + danh từ + was built / added + vị trí :: A car park was added next to the supermarket. :: Một bãi đỗ xe được thêm vào cạnh siêu thị.
 F Câu xây mới, + V-ing + kết quả :: A bridge was built, connecting the two sides of the river. :: Một cây cầu được xây, nối hai bên sông.
@@ -672,7 +837,43 @@ F The + nơi + became much more + tính từ :: The village became much more mod
 G g-passive :: Bản đồ quá khứ: was hoặc were + V3. Bất quy tắc hay gặp: build, built, built. :: A bridge **was built**. Trees **were cut** down.
 G g-tense :: By + năm đã qua thì dùng had been + V3, nghĩa là "đến lúc đó đã xong". :: **By 2020**, houses **had been built**.
 G g-art :: Lần đầu nhắc dùng a. Nhắc lại, hoặc chỉ có một, dùng the. :: **A** bridge was built. **The** bridge crosses **the** river.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The two maps illustrate how [nơi chốn] changed between [năm 1] and [năm 2].
+K Tổng quan
+k Overall, [nơi chốn] became much more [modern / residential / developed]. The most significant change was [thay đổi lớn nhất], while [thứ giữ nguyên] remained unchanged.
+K Thân bài 1 (khu vực 1)
+k In [năm 1], there was [công trình cũ] in the [hướng] of [nơi chốn]. By [năm 2], this had been demolished and replaced by [công trình mới]. Next to it, [công trình] was converted into [công trình khác].
+K Thân bài 2 (khu vực 2)
+k Changes also took place in the [hướng]. The [khu đất cũ] made way for [công trình mới], and a new road was built to connect [nơi A] with [nơi B]. However, [thứ giữ nguyên] was still in the same place.
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| was replaced by | made way for / was turned into |
+| By [năm 2], ... had been | In [năm 2], ... was no longer there |
+| Bản đồ kế hoạch tương lai | will be built / will be replaced by |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The two maps show the village of Riverside in 1995 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C map
+## Đọc đề
+Hai năm 1995 và 2020 đều đã qua, nên dùng **quá khứ**: was built, was replaced.
+## Tìm ý, việc 1. Lập bảng trước và sau
+| Vị trí | 1995 | 2020 | Loại thay đổi |
+| Phía bắc | đất nông nghiệp | khu nhà ở | thay thế |
+| Cạnh đường chính | cửa hàng nhỏ | siêu thị + bãi đỗ xe | thay thế, thêm mới |
+| Phía tây | trường học | trường học | giữ nguyên |
+| Con sông | không có cầu | có cầu | thêm mới |
+| Phía nam | rừng cây | công viên, trung tâm thể thao, còn ít cây | phá bỏ, thêm mới |
+## Tìm ý, việc 2. Chọn 2 ý lớn
+1. Ngôi làng nhiều nhà cửa và tiện ích hơn.
+2. Thay đổi lớn nhất là phía nam sông.
+## Tìm ý, việc 3. Chia nhóm theo khu vực
+- **Thân bài 1:** phía bắc và đường chính.
+- **Thân bài 2:** con sông và phía nam.
+! Mẹo: đừng quên nhắc cái **không đổi** (trường học). Đó cũng là một điểm chính.
+= Hướng dẫn viết
 W Mở bài :: The two maps illustrate how + nơi + changed between A and B.
 s Viết lại đề :: The two maps {illustrate how} the village of Riverside {changed} between 1995 and 2020. :: Hai bản đồ minh họa ngôi làng Riverside thay đổi thế nào từ năm 1995 đến 2020.
 W Tổng quan :: Overall, + nơi này trở nên thế nào. Rồi thay đổi lớn nhất.
@@ -704,9 +905,7 @@ x There is a park in the south at 2020. => There was a park in the south in 2020
 P map
 
 # process :: 1 :: Quy trình (Process) :: Các bước làm ra một thứ
-Q The diagram shows how used paper is recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
-C process
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Đề cho một chuỗi bước. Không có số liệu. Việc của bạn là tả **đủ mọi bước, đúng thứ tự**.
 ## Hai loại quy trình
@@ -720,22 +919,19 @@ Cả hai loại đều dùng **hiện tại đơn**, vì quy trình lúc nào c�
 | Tổng quan | Có mấy bước, bước đầu là gì, bước cuối là gì |
 | Thân bài 1 | Nửa đầu các bước |
 | Thân bài 2 | Nửa sau các bước |
-= Tìm ý
-## Việc 1. Đếm bước, tìm động từ cho mỗi bước
-| Bước | Việc gì | Động từ bị động |
-| 1 | Thu gom | is collected |
-| 2 | Phân loại, bỏ nhựa và kim loại | is sorted, is removed |
-| 3 | Cắt nhỏ, trộn nước nóng | is cut, is mixed |
-| 4 | Rửa mực và keo | is washed |
-| 5 | Ép nước, sấy khô | is pressed out, is dried |
-| 6 | Cuộn lại | is wound |
-| 7 | Làm sản phẩm, giao hàng | are made into, are delivered |
-## Việc 2. Tổng quan
-Bảy bước, đầu là thu gom, cuối là giao hàng. Đây là một **vòng khép kín**.
-## Việc 3. Chia đôi
-- **Thân bài 1:** bước 1 đến 3, từ giấy cũ thành bột giấy.
-- **Thân bài 2:** bước 4 đến 7, từ bột giấy thành sản phẩm.
-! Mẹo: có động từ cho từng bước rồi thì bài gần như đã xong. Chỉ cần thêm từ nối.
+## Nên và không nên
+| Nên | Không nên |
+| Tả đủ mọi bước, đúng thứ tự | Viết "people do this, then people do that" |
+| Thêm mục đích hoặc kết quả của vài bước | Mở câu nào cũng bằng Then |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc sơ đồ :: 1 phút :: Tìm bước đầu và bước cuối, đếm số bước. Xem quy trình chạy thẳng hay quay vòng. :: 6 bước, bắt đầu từ hạt cà phê, kết thúc ở gói cà phê.
+B Ghi động từ :: 3 phút :: Mỗi bước ghi một động từ bị động: is hoặc are + V3. :: pick → are picked, dry → are dried, roast → are roasted
+B Chia đôi :: 1 phút :: Nửa đầu cho thân bài 1, nửa sau cho thân bài 2. Cắt ở chỗ vật đổi trạng thái hoặc đổi nơi. :: Đoạn 1: ở nông trại. Đoạn 2: ở nhà máy.
+B Viết mở bài :: 2 phút :: Một câu: The diagram illustrates how ... is produced hoặc the way in which ... :: The diagram illustrates how coffee is produced.
+B Viết tổng quan :: 3 phút :: Nói có mấy giai đoạn, bắt đầu bằng gì, kết thúc bằng gì. :: Overall, the process consists of six stages, beginning with picking and ending with packing.
+B Viết hai thân bài :: 8 phút :: Tả lần lượt từng bước. Đổi từ nối: First, After that, Once, Finally. Thêm mục đích bằng in order to. :: Once the beans have been dried, they are roasted in order to improve the taste.
+B Soát lại :: 2 phút :: Kiểm tra: đủ bước chưa, is với số ít, are với số nhiều, V3 đúng chưa. :: the beans is dried → the beans are dried
 = Từ vựng
 ## Động từ của các bước
 V collect :: thu gom :: Paper is collected from homes.
@@ -763,7 +959,7 @@ V consist of :: gồm có :: The process consists of seven stages.
 V raw material :: nguyên liệu thô :: Wood is the raw material.
 V finished product :: thành phẩm :: The finished products are sold.
 V a cycle :: một vòng lặp :: The process is a cycle.
-= Cấu trúc
+= Cấu trúc hay
 ## Muốn nói: có mấy bước
 F The process + consists of + số + stages, + beginning with + A + and ending with + B :: The process consists of seven stages, beginning with collection and ending with delivery. :: Quy trình gồm bảy giai đoạn, bắt đầu bằng thu gom và kết thúc bằng giao hàng.
 ## Muốn nói: một bước
@@ -781,7 +977,44 @@ F Câu, + where + câu :: It is taken to a centre, where it is sorted. :: Nó đ
 G g-passive :: Hiện tại đơn bị động: is dùng cho số ít và không đếm được, are dùng cho số nhiều. :: Paper **is** collected. Bottles **are** collected.
 G g-tense :: Bước xong trước dùng has been + V3 trong vế once hoặc after. :: **Once** it **has been washed**, it is dried.
 G g-link :: Đừng mở câu nào cũng bằng Then. Đổi giữa next, once, after that, finally. :: **Next**, ... **Once** ... **Finally**, ...
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Mở bài
+k The diagram illustrates how [sản phẩm] is produced from [nguyên liệu].
+K Tổng quan
+k Overall, the process consists of [số] main stages, beginning with [bước đầu] and ending with [bước cuối].
+K Thân bài 1 (nửa đầu)
+k In the first stage, [nguyên liệu] is collected and transported to [nơi]. It is then [V3], which removes [thứ bị bỏ đi]. Once it has been [V3], it is [V3] in [máy hoặc nơi].
+K Thân bài 2 (nửa sau)
+k In the following stage, the [sản phẩm dở dang] is [V3] in order to [mục đích]. After being [V3], it is [V3] at a temperature of [số] degrees. Finally, the finished [sản phẩm] is packed and delivered to [nơi nhận].
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Có thể viết |
+| consists of [số] main stages | involves [số] steps |
+| In the following stage, | After that, / Next, |
+| Quy trình tự nhiên | dùng câu chủ động: The water flows, The insect grows |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề và xem hình trước.
+Q The diagram shows how used paper is recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+C process
+## Đọc đề
+Đây là quy trình **con người làm**, nên động từ dùng bị động: is collected, is sorted.
+## Tìm ý, việc 1. Đếm bước, tìm động từ cho mỗi bước
+| Bước | Việc gì | Động từ bị động |
+| 1 | Thu gom | is collected |
+| 2 | Phân loại, bỏ nhựa và kim loại | is sorted, is removed |
+| 3 | Cắt nhỏ, trộn nước nóng | is cut, is mixed |
+| 4 | Rửa mực và keo | is washed |
+| 5 | Ép nước, sấy khô | is pressed out, is dried |
+| 6 | Cuộn lại | is wound |
+| 7 | Làm sản phẩm, giao hàng | are made into, are delivered |
+## Tìm ý, việc 2. Tổng quan
+Bảy bước, đầu là thu gom, cuối là giao hàng. Đây là một **vòng khép kín**.
+## Tìm ý, việc 3. Chia đôi
+- **Thân bài 1:** bước 1 đến 3, từ giấy cũ thành bột giấy.
+- **Thân bài 2:** bước 4 đến 7, từ bột giấy thành sản phẩm.
+! Mẹo: có động từ cho từng bước rồi thì bài gần như đã xong. Chỉ cần thêm từ nối.
+= Hướng dẫn viết
 W Mở bài :: The diagram illustrates the way in which + quy trình.
 s Viết lại đề: how ... is recycled đổi thành the way in which ... is turned into :: The diagram {illustrates the way in which} used paper {is turned into} new paper products. :: Sơ đồ minh họa cách giấy đã dùng được biến thành sản phẩm giấy mới.
 W Tổng quan :: Overall, the process consists of + số bước, + beginning with ... and ending with ...
@@ -811,8 +1044,7 @@ x People collect paper, then people sort it. => Paper is collected and sorted. :
 P process
 
 # letter :: 1 :: Viết thư (General Training) :: Trang trọng, nửa trang trọng, thân mật
-Q You recently stayed at a hotel and had several problems. Write a letter to the hotel manager. In your letter: give details of your stay; describe the problems you had; say what you would like the manager to do.
-= Hiểu đề
+= Cách làm
 ## Dạng này là gì
 Chỉ thi **General Training** mới có. Đề cho một tình huống và **ba yêu cầu**. Phải trả lời đủ cả ba, mỗi yêu cầu một đoạn. Viết ít nhất 150 từ.
 ## Việc đầu tiên: viết cho ai?
@@ -820,20 +1052,25 @@ Chỉ thi **General Training** mới có. Đề cho một tình huống và **ba
 | Công ty, người chưa biết tên | Trang trọng | Dear Sir or Madam, | Yours faithfully, |
 | Người biết tên, chưa thân | Nửa trang trọng | Dear Mr Brown, | Yours sincerely, |
 | Bạn bè, người thân | Thân mật | Dear Anna, | Best wishes, |
-Đề này viết cho quản lý khách sạn, không biết tên, nên dùng giọng **trang trọng**.
 ## Bố cục
 | Phần | Viết gì |
 | Lời chào | Theo bảng trên |
 | Câu mở | Vì sao viết thư |
 | Đoạn 1, 2, 3 | Mỗi yêu cầu của đề một đoạn |
 | Câu kết, ký tên | Mong hồi âm, tên bạn |
-= Tìm ý
-Với mỗi yêu cầu, tự nghĩ ra 2 hoặc 3 chi tiết. Được phép tưởng tượng.
-| Yêu cầu của đề | Chi tiết tự nghĩ |
-| Kể về lần ở | phòng 214, ba đêm, đi dự hội nghị |
-| Vấn đề gặp phải | máy lạnh kêu to, không ai sửa, mạng không dùng được |
-| Muốn quản lý làm gì | hoàn tiền một đêm, kiểm tra máy lạnh |
-! Mẹo: thêm một câu nói **hậu quả** (không ngủ được, phải ra quán làm việc). Thư sẽ thuyết phục hơn.
+## Nên và không nên
+| Nên | Không nên |
+| Trả lời đủ ba yêu cầu | Trộn từ trang trọng với từ thân mật |
+| Giữ một giọng thư từ đầu đến cuối | Quên câu nói lý do viết thư |
+= Các bước
+Làm đúng thứ tự này với **mọi đề** thuộc dạng này. Tổng cộng 20 phút.
+B Đọc đề :: 1 phút :: Gạch chân: viết cho ai, vì việc gì, ba yêu cầu là gì. :: Viết cho hàng xóm, vì tiếng ồn.
+B Chọn giọng thư :: 1 phút :: Không quen: trang trọng. Biết tên nhưng chưa thân: nửa trang trọng. Bạn bè: thân mật. Chọn luôn câu mở và câu kết. :: Dear Mr Lee, ... Yours sincerely,
+B Nghĩ chi tiết :: 3 phút :: Mỗi yêu cầu nghĩ 2 đến 3 chi tiết cụ thể: ngày, nơi, việc đã xảy ra, hậu quả. :: Tiếng nhạc, sau 11 giờ đêm, con nhỏ không ngủ được.
+B Viết lời chào và lý do :: 2 phút :: Câu đầu tiên nói ngay vì sao viết. :: I am writing to ask for your help with a small problem.
+B Viết ba đoạn chính :: 9 phút :: Mỗi yêu cầu một đoạn, khoảng 3 đến 4 câu. :: Đoạn 1: việc gì. Đoạn 2: ảnh hưởng. Đoạn 3: đề nghị.
+B Viết kết thư :: 2 phút :: Một câu mong hồi âm, lời chào cuối, tên. :: I look forward to hearing from you.
+B Soát lại :: 2 phút :: Đếm lại đủ ba yêu cầu chưa. Thư trang trọng thì bỏ chữ viết tắt. :: I'm → I am
 = Từ vựng
 ## Thư phàn nàn
 V complain about :: phàn nàn về :: I am writing to complain about the noise.
@@ -858,7 +1095,7 @@ V It's been ages :: lâu lắm rồi :: It's been ages since we met.
 V let me know :: báo mình biết nhé :: Let me know if you can come.
 V catch up :: gặp hàn huyên :: We can catch up over coffee.
 V can't wait to :: rất mong được :: I can't wait to see you.
-= Cấu trúc
+= Cấu trúc hay
 Cột trái là mục đích. Chọn đúng giọng thư rồi mới chọn câu.
 | Mục đích | Trang trọng | Thân mật |
 | Lý do viết | I am writing to enquire about ... | Just a quick note to say ... |
@@ -882,7 +1119,42 @@ F I look forward to + V-ing :: I look forward to hearing from you. :: Tôi mong 
 G g-cond :: I would be grateful **if you could** + động từ là câu nhờ lịch sự nhất. :: I would be grateful **if you could** reply soon.
 G g-tense :: Kể chuyện đã xảy ra dùng quá khứ đơn. Việc xảy ra trước nữa dùng had + V3. :: I **chose** your hotel because I **had read** good reviews.
 G g-link :: Nối vấn đề với hậu quả bằng so, therefore, which meant that. :: It was noisy, **so** I could not sleep.
-= Viết từng đoạn
+= Skeleton
+Skeleton là **khung bài có sẵn**. Thay chữ trong ô màu bằng nội dung của đề là thành bài.
+K Lời chào và lý do viết
+k Dear Sir or Madam,
+k I am writing to [complain about / ask for information about / apply for] [việc cần nói].
+K Đoạn 1 (yêu cầu 1: chuyện gì xảy ra)
+k On [ngày], I [việc đã làm] at [nơi]. Unfortunately, [vấn đề xảy ra].
+K Đoạn 2 (yêu cầu 2: chi tiết hoặc ảnh hưởng)
+k As a result, [hậu quả]. This was particularly [disappointing / inconvenient] because [lý do].
+K Đoạn 3 (yêu cầu 3: muốn người nhận làm gì)
+k I would therefore be grateful if you could [việc muốn họ làm]. I would also like to know whether [câu hỏi].
+K Kết thư
+k I look forward to hearing from you.
+k Yours faithfully,
+k [Tên của bạn]
+## Đổi câu cho đỡ rập khuôn
+| Thay cho | Thư thân mật viết |
+| Dear Sir or Madam, | Hi [tên], |
+| I am writing to | Just a quick note to |
+| I would be grateful if you could | Could you ...? |
+| I look forward to hearing from you. | Can't wait to hear from you! |
+| Yours faithfully, | Best wishes, |
+! Mẹo: nhớ **thứ tự ý** quan trọng hơn thuộc từng chữ. Giám khảo nhận ra bài học thuộc, nên hãy đổi vài cụm theo bảng trên.
+= Đề mẫu
+Bây giờ áp dụng các bước trên vào một đề thật. Đọc đề trước.
+Q You recently stayed at a hotel and had several problems. Write a letter to the hotel manager. In your letter: give details of your stay; describe the problems you had; say what you would like the manager to do.
+## Đọc đề
+Đề này viết cho quản lý khách sạn, không biết tên, nên dùng giọng **trang trọng**.
+## Tìm ý
+Với mỗi yêu cầu, tự nghĩ ra 2 hoặc 3 chi tiết. Được phép tưởng tượng.
+| Yêu cầu của đề | Chi tiết tự nghĩ |
+| Kể về lần ở | phòng 214, ba đêm, đi dự hội nghị |
+| Vấn đề gặp phải | máy lạnh kêu to, không ai sửa, mạng không dùng được |
+| Muốn quản lý làm gì | hoàn tiền một đêm, kiểm tra máy lạnh |
+! Mẹo: thêm một câu nói **hậu quả** (không ngủ được, phải ra quán làm việc). Thư sẽ thuyết phục hơn.
+= Hướng dẫn viết
 W Lời chào :: Không biết tên: Dear Sir or Madam,
 s Lời chào :: Dear Sir or Madam, :: Kính gửi ông/bà,
 W Lý do viết :: I am writing to + mục đích.
