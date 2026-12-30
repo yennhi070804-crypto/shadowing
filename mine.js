@@ -1,7 +1,7 @@
 // Danh sách đề Listening hoặc Reading của người học: file chỉ nằm trong IndexedDB của trình duyệt này
-import {get,keys,put,drop} from './lib.js?v=2612301642';
+import {get,keys,put,drop} from './lib.js?v=2612301654';
 const $=i=>document.getElementById(i),RD=new URLSearchParams(location.search).get('s')==='reading';
-document.body.dataset.s=RD?'r':'l';document.title=$('h').textContent=RD?'Reading':'Listening';$(RD?'nr':'nl').setAttribute('aria-current','page');
+document.body.dataset.s=RD?'r':'l';$('h').textContent=RD?'Reading':'Listening';document.title=$('h').textContent+' - IELTS';$(RD?'nr':'nl').setAttribute('aria-current','page');
 $('dt').textContent=RD?'Kéo thả file PDF của đề đọc vào đây':'Kéo thả PDF và MP3 của đề nghe vào đây';$('pick').accept=RD?'.pdf,application/pdf':'.pdf,.mp3,.m4a,.wav,application/pdf,audio/*';
 $('ol').innerHTML=RD?'<li>Mỗi passage là một file PDF có cả bài đọc, câu hỏi và đáp án.</li><li>Tên file có chữ Passage 1, 2, 3 thì trang ghép 3 file thành một đề 60 phút.</li><li>Chữ trong PDF phải bôi đen được. Bản chụp ảnh thì trang không đọc được.</li>'
  :'<li>Chọn file PDF của đề và các file MP3 cùng lúc (giữ Cmd hoặc Ctrl để chọn nhiều file). Mỗi lần một đề là dễ nhất.</li><li>Tên MP3 có số Section thì trang xếp theo số đó, không có thì xếp theo thứ tự tên.</li><li>Thiếu file nghe thì bấm “Thêm file nghe” ở đúng đề đó.</li><li>Chữ trong PDF phải bôi đen được. Bản chụp ảnh thì trang không đọc được.</li>';
