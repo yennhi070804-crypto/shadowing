@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IELTS</title>
-<meta name="description" content="Tự học IELTS: thi thử Listening, Reading với đề của bạn, luyện shadowing và chép chính tả.">
+<meta name="description" content="Tự học IELTS: thi thử Listening, Reading với đề của bạn, luyện shadowing, chép chính tả và học cách viết Writing.">
 <script>if(/^#import=/.test(location.hash))location.replace('shadowing.html'+location.hash)</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css?v=2612301654">
+<link rel="stylesheet" href="site.css?v=2612301709">
 </head>
 <body class="home">
-<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><button id="dark" type="button"></button></nav>
+<nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><a href="writing.html">Writing</a><button id="dark" type="button"></button></nav>
 <main class="in page">
 <h1>Hôm nay bạn học gì?</h1>
 <a class="btn fill" id="cont" href="tests.html" hidden></a>
@@ -19,13 +19,14 @@
 <li data-s="r"><a class="test" href="tests.html?s=reading"><span><b>Reading</b><small>Đọc và trả lời câu hỏi</small></span><span id="pr"></span></a></li>
 <li data-s="s"><a class="test" href="shadowing.html"><span><b>Shadowing</b><small>Nói theo từng câu của video YouTube</small></span><span id="ps"></span></a></li>
 <li data-s="d"><a class="test" href="dictation.html"><span><b>Dictation</b><small>Nghe rồi gõ lại từng câu</small></span><span id="pd"></span></a></li>
+<li data-s="w"><a class="test" href="writing.html"><span><b>Writing</b><small>Cách viết Task 1, Task 2 và ngữ pháp</small></span><span id="pw"></span></a></li>
 </ul>
 <footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js?v=2612301654"></script>
+<script src="site.js?v=2612301709"></script>
 <script>
 {const $=i=>document.getElementById(i),R=store(),own=(read('shadowing').own||[]).filter(l=>!String(l.a||'').startsWith('audio/'));if(own.length)$('ps').textContent=own.length+' bài';
- const nd=Object.entries(read('shadowing').db||{}).filter(([k,x])=>x>=80&&own.some(l=>k.startsWith(l.id+':'))).length;if(nd)$('pd').textContent=nd+' câu đúng';
+ const nd=Object.entries(read('shadowing').db||{}).filter(([k,x])=>x>=80&&own.some(l=>k.startsWith(l.id+':'))).length;if(nd)$('pd').textContent=nd+' câu đúng';const nw=Object.keys(read('writing').done||{}).length;if(nw)$('pw').textContent=nw+' bài đã học';
  // Đếm đề đã thêm; tạo kho nếu chưa có, giống lib.js
  const q=indexedDB.open('ielts',1);q.onupgradeneeded=()=>q.result.createObjectStore('files');
  q.onsuccess=()=>{const k=q.result.transaction('files').objectStore('files').getAllKeys();k.onsuccess=()=>{
@@ -33,6 +34,6 @@
   $('pl').textContent=l?l+' đề':'Thêm đề';$('pr').textContent=r?r+' đề':'Thêm đề';
   const x=T.find(t=>R['my:'+t]?.mode&&!R['my:'+t].done);if(x){$('cont').href='exam.html?id='+encodeURIComponent(x);$('cont').textContent='Làm tiếp: '+x;$('cont').hidden=false}}}}
 </script>
-<script src="update.js?v=2612301654"></script>
+<script src="update.js?v=2612301709"></script>
 </body>
 </html>
