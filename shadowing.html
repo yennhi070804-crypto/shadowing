@@ -84,6 +84,7 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}summary::af
 body[data-view=study][data-tab=dict]{--pink:var(--d);--tint:var(--dt)}body[data-view=study][data-tab=listen]{--pink:var(--l);--tint:var(--lt)}
 body[data-tab=dict] #sent{font-size:clamp(20px,2.2vw,28px);gap:8px .35em;margin:4px 0 8px}body[data-tab=dict] #sent small{font-size:14px;margin-top:2px}body[data-tab=dict] .eyes{margin-top:4px}
 body[data-tab=dict] #talk{padding:8px 0 16px;gap:8px}body[data-tab=dict] #msg{order:-1;display:block;min-height:36px;width:100%;max-width:none;text-align:left;color:var(--ink);scroll-margin:16px}body[data-tab=dict] #msg b{display:inline;font-size:22px;margin-right:6px}body[data-tab=dict] #msg.top{color:var(--ok)}
+body[data-tab=dict] #mid{order:1;margin-block:0}body[data-tab=dict] #ctl{order:2;position:static;margin-top:0;border:0;padding:0}body[data-tab=dict] #talk{order:3;padding:0 0 96px}body[data-tab=dict] #tip:not(.on){display:none}body[data-tab=dict] #work{gap:6px}
 #scrub{flex:1 0 100%;display:flex;align-items:center;gap:12px;max-width:820px;margin-inline:auto}#scrub input{flex:1}#posT{font-variant-numeric:tabular-nums;font-size:14px;color:var(--dim);white-space:nowrap}#back2{white-space:nowrap}body[data-tab=listen] #scrub{display:none}#ctl{padding-top:4px}
 /* Thư viện */
 .in{max-width:var(--w);margin-inline:auto;padding-inline:16px}
@@ -158,7 +159,7 @@ form.g{display:grid;gap:12px}
     <div id="talk">
       <button id="rec" class="sh" aria-labelledby="recT"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
       <p id="recT" class="sh"></p><canvas id="wave" hidden aria-hidden="true"></canvas>
-      <form id="df" class="g di"><label>Nghe rồi gõ lại câu<textarea id="dt" rows="2" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label><div class="row"><button class="fill">Kiểm tra</button><button type="button" id="h1">Gợi ý 1 chữ cái</button><button type="button" id="h2">Gợi ý cả từ</button><button type="button" class="q" id="ds">Hiện đáp án</button></div></form>
+      <form id="df" class="g di"><label>Nghe rồi gõ lại câu<textarea id="dt" rows="2" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label><div class="row"><button class="fill">Kiểm tra (Enter)</button><button type="button" id="h1">Gợi ý 1 chữ cái</button><button type="button" id="h2">Gợi ý cả từ</button><button type="button" class="q" id="ds">Hiện đáp án</button></div></form>
       <div class="sh" id="chips" lang="en" aria-hidden="true"></div>
       <p id="msg" role="status"></p>
       <div class="row sh"><button id="mine" hidden>Nghe lại tôi</button><button id="both" hidden>So với mẫu</button></div>
@@ -201,9 +202,11 @@ const all=()=>S.own,les=()=>S.own.find(l=>l.id===S.les)||S.own[0]||NONE,cur=()=>
 const plain=s=>s.replace(/ \/ /g,' '),key=i=>les().id+':'+i;
 const FN=new Set("a an the and or but if so as at by for from in of on to with than that is am are was were be been do does did has have had can could will would should shall may might must i you he she it we they me him her us them my your his its our their there i'm i'll i'd i've you're you'll it's it'll he's she's we're we'll we've they're let's there's since".split(' '));
 const norm=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'');
-const NUM='zero one two three four five six seven eight nine ten eleven twelve'.split(' ');
+// Bảng tra không có thuộc tính sẵn: nếu dùng mảng thường thì các từ at, with, some, find… trỏ nhầm vào hàm của mảng
+const table=o=>Object.assign(Object.create(null),o),NUM=table('zero one two three four five six seven eight nine ten eleven twelve'.split(' '));
+const SAME=table({"can't":'can not',cannot:'can not',"won't":'will not',gonna:'going to',wanna:'want to',kinda:'kind of',"let's":'lets'});
 const toks=w=>{w=norm(w);if(NUM[w])w=NUM[w];
- return ({"can't":'can not',cannot:'can not',"won't":'will not',gonna:'going to',wanna:'want to',kinda:'kind of',"let's":'lets'}[w]||w.replace(/n't$/,' not').replace(/'m$/,' am').replace(/'re$/,' are').replace(/'ll$/,' will').replace(/'ve$/,' have').replace(/'d$/,' would').replace(/'s$/,' is')).replace(/'/g,'').split(' ').filter(Boolean)};
+ return (SAME[w]||w.replace(/n't$/,' not').replace(/'m$/,' am').replace(/'re$/,' are').replace(/'ll$/,' will').replace(/'ve$/,' have').replace(/'d$/,' would').replace(/'s$/,' is')).replace(/'/g,'').split(' ').filter(Boolean)};
 // So khớp bằng dãy con chung dài nhất, trả về từng từ có được nghe ra không
 function score(text,heard){
  const ws=text.split(/\s+/),a=ws.flatMap((w,i)=>toks(w).map(t=>[t,i])),b=heard.split(/\s+/).flatMap(toks),n=a.length,m=b.length;
@@ -226,7 +229,7 @@ let cmu=null;
 const PH={AA:'ɑː',AE:'æ',AH:'ʌ',AO:'ɔː',AW:'aʊ',AY:'aɪ',EH:'e',ER:'ɜːr',EY:'eɪ',IH:'ɪ',IY:'iː',OW:'oʊ',OY:'ɔɪ',UH:'ʊ',UW:'uː',B:'b',CH:'tʃ',D:'d',DH:'ð',F:'f',G:'ɡ',HH:'h',JH:'dʒ',K:'k',L:'l',M:'m',N:'n',NG:'ŋ',P:'p',R:'r',S:'s',SH:'ʃ',T:'t',TH:'θ',V:'v',W:'w',Y:'j',Z:'z',ZH:'ʒ'};
 const ONS=new Set('P R,P L,P Y,T R,T W,K R,K L,K W,K Y,B R,B L,B Y,D R,D W,G R,G L,G W,F R,F L,F Y,V Y,TH R,SH R,S P,S T,S K,S M,S N,S L,S W,M Y,HH Y,S P R,S P L,S T R,S K R,S K W'.split(','));
 function ipa(w){
- const p=cmu?.[norm(w)];if(!p)return'';const a=p.split(' '),isV=x=>/\d/.test(x),many=a.filter(isV).length>1,mk=[];
+ const p=cmu?.[norm(w)];if(typeof p!=='string')return'';const a=p.split(' '),isV=x=>/\d/.test(x),many=a.filter(isV).length>1,mk=[];
  a.forEach((x,i)=>{if(many&&/[12]$/.test(x)){let j=i;while(j>0&&!isV(a[j-1])&&a[j-1]!=='NG'&&(j===i||ONS.has(a.slice(j-1,i).join(' '))))j--;mk[j]=x.endsWith('1')?'ˈ':'ˌ'}});
  return a.map((x,i)=>(mk[i]||'')+(x==='AH0'?'ə':x==='ER0'?'ər':x==='IY0'?'i':PH[x.replace(/\d/,'')])).join('')}
 const loadIpa=()=>{if(cmu||!S.ipa)return;cmu={};import('https://cdn.jsdelivr.net/npm/cmu-pronouncing-dictionary@3.0.0/index.js').then(m=>{cmu=m.dictionary;if(busy!=='play'&&busy!=='rec')sent()},()=>{cmu=null})};
@@ -270,7 +273,7 @@ function draw(){
  document.querySelectorAll('[data-tab]').forEach(b=>b.tagName==='BUTTON'&&b.setAttribute('aria-pressed',b.dataset.tab===S.tab));
  document.querySelectorAll('[data-eye]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.eye==='hideT'?!S.hideT:!!S[b.dataset.eye]));
  $('where').textContent=`Câu ${S.i+1}/${N}`+(cur()[0]?`, ${words().length} từ`:'');
- $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').textContent=cur()[2]||(cur()[0]?S.tab==='dict'&&!dShow?`${words().length} từ, ${words().reduce((n,w)=>n+letters(w),0)} chữ cái. Bấm vào một từ để nghe riêng từ đó.`:'Bấm vào từng từ để nghe và tra.':'Bài này chưa có lời thoại.');
+ $('vi').textContent=S.showV?cur()[1]||'':'';$('tip').className=!cur()[0]||dShow?'on':'';$('tip').textContent=cur()[2]||(cur()[0]?S.tab==='dict'&&!dShow?`${words().length} từ, ${words().reduce((n,w)=>n+letters(w),0)} chữ cái. Bấm vào một từ để nghe riêng từ đó.`:'Bấm vào từng từ để nghe và tra.':'Bài này chưa có lời thoại.');
  $('prev').disabled=!S.i;$('next').disabled=S.i>=N-1;$('lt').textContent=L.t;$('nud').hidden=!L.v;$('getx').hidden=!L.v||L.s.some(x=>x[0]);
  $('tr').hidden=!S.own.includes(L)||!L.s.some(x=>x[0]&&!x[1]);
  const sc=L.s.map((_,i)=>(S.tab==='dict'?S.db:S.best)[key(i)]),dn=L.s.filter((_,i)=>sc[i]>=80||S.self[key(i)]).length,g=sc.filter(x=>x!=null);
@@ -345,7 +348,7 @@ function player0(id){
 async function video(){
  const v=les().v;$('vid').hidden=!v;$('tv').className=v?'tv v':'tv';if(!v)return;
  if(yt&&ytId===v)return;if(yt)halt();
- try{await player0(v)}catch{ytErr='Không tải được YouTube. Kiểm tra mạng rồi thử lại.';return say(ytErr)}
+ try{await player0(v)}catch{ytErr='Không tải được YouTube. Kiểm tra mạng rồi thử lại.';if(!$('msg').textContent)say(ytErr);return}
  const w=les().v;if(w&&ytId!==w){ytErr='';ytId=w;yt.cueVideoById(w)}}
 function known(){ // khi video đã chạy: lấy tên thật, và chỉnh số đoạn 5 giây theo độ dài thật
  const l=les();let ch=0;const n=yt.getVideoData?.()?.title,d=yt.getDuration?.();
@@ -579,21 +582,25 @@ $('df').onsubmit=e=>{e.preventDefault();
  if(dTold&&dOk?.every(Boolean)&&S.i<les().s.length-1)return jump(S.i+1);
  if(!cur()[0]){tell('Video này chưa có lời thoại nên trang chưa chấm được. '+(les().v?'<button type="button" class="fill" id="addx">Thêm lời thoại</button>':''));if($('addx'))$('addx').onclick=()=>$('getx').click();return}
  if(!$('dt').value.trim()){tell('Bạn chưa gõ gì. Nghe câu này rồi gõ lại vào ô bên dưới.');return $('dt').focus()}
+ const VN=/[ăâđêôơưàảãáạằẳẵắặầẩẫấậèẻẽéẹềểễếệìỉĩíịòỏõóọồổỗốộờởỡớợùủũúụừửữứựỳỷỹýỵ]/i,vn=VN.test($('dt').value.normalize('NFC'))&&!VN.test(cur()[0]);
  const q=score(plain(cur()[0]),$('dt').value),ws=words(),told=ws.filter((w,i)=>(dHint[i]||0)>=letters(w)&&letters(w)).length;dOk=q.ok;dTold=true;
  const all=q.ok.every(Boolean),pct=told?Math.min(q.pct,Math.round(100*q.ok.filter((k,i)=>k&&(dHint[i]||0)<letters(ws[i])).length/ws.length)):q.pct;if(!dShow)mark(pct);draw();
- tell(`<b>${pct}%</b> ${all?told?'Đúng hết, trong đó '+told+' từ được gợi ý nên không tính điểm.':S.i<les().s.length-1?'Đúng hết. Bấm Enter lần nữa để sang câu sau.':'Đúng hết. Đây là câu cuối của bài.':'Từ gạch đỏ là từ còn thiếu hoặc sai. Nghe lại, hoặc bấm gợi ý.'}`)};
+ tell(`<b>${pct}%</b> ${all?told?'Đúng hết, trong đó '+told+' từ được gợi ý nên không tính điểm.':S.i<les().s.length-1?'Đúng hết. Bấm Enter lần nữa để sang câu sau.':'Đúng hết. Đây là câu cuối của bài.':vn?'Bộ gõ tiếng Việt đang bật nên chữ bị thêm dấu. Hãy chuyển sang tiếng Anh rồi gõ lại từ gạch đỏ.':'Từ gạch đỏ là từ còn thiếu hoặc sai. Nghe lại, hoặc bấm gợi ý.'}`)};
 // Gõ đúng từ nào thì từ đó hiện ra ngay
 $('dt').addEventListener('input',()=>{if(!cur()[0]||S.tab!=='dict')return;dTold=false;dOk=$('dt').value.trim()?score(plain(cur()[0]),$('dt').value).ok:null;sent()});
 // Gợi ý cho từ đầu tiên chưa ra
 function hint(full){if(!cur()[0]||dShow)return;const ws=words(),i=ws.findIndex((w,i)=>!dOk?.[i]&&(dHint[i]||0)<letters(w));
  if(i<0)return say('Không còn từ nào cần gợi ý.');dHint[i]=full?letters(ws[i]):(dHint[i]||0)+1;sent();say(`Từ thứ ${i+1}, ${letters(ws[i])} chữ cái: <b class="hw">${esc(mask(ws[i],dHint[i]))}</b>`);$('dt').focus()}
 $('h1').onclick=()=>hint();$('h2').onclick=()=>hint(true);
-$('ds').onclick=()=>{dShow=true;sent();$('tip').textContent='Bấm vào từng từ để nghe và tra.'};
+$('ds').onclick=()=>{dShow=true;sent();$('tip').className='on';$('tip').textContent='Bấm vào từng từ để nghe và tra.'};
 function shut(){document.querySelectorAll('dialog[open]').forEach(d=>d.close())}
 $('set').onclick=()=>$('dSet').showModal();
 $('edit').onclick=()=>{if(!idle())return;$('efm').textContent='';editor();$('dEdit').showModal()};
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close],#all,#done'))d.close()}));
-$('dt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('df').requestSubmit()}};
+$('dt').onkeydown=e=>{if(e.key!=='Enter'&&e.keyCode!==13&&e.code!=='Enter'||e.shiftKey)return;
+ // Bộ gõ tiếng Việt giữ chữ đang gõ: chờ nó chốt chữ rồi mới chấm
+ if(e.isComposing){const go=()=>{clearTimeout(t);$('dt').removeEventListener('compositionend',go);setTimeout(()=>$('df').requestSubmit(),0)},t=setTimeout(go,80);return $('dt').addEventListener('compositionend',go)}
+ e.preventDefault();$('df').requestSubmit()};
 // Dịch ngay trên máy bằng bộ dịch có sẵn của Chrome, không gửi lời thoại đi đâu
 $('tr').onclick=async()=>{
  if(!('Translator'in self))return say('Trình duyệt này chưa có bộ dịch. Dùng Chrome mới nhất trên máy tính, hoặc tự gõ nghĩa ở “Chỉnh câu”.');
