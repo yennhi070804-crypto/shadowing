@@ -3,3 +3,4 @@
 v=${1:-$(date +%y%m%d%H%M)}
 sed -i -E "s#((href|src)=\"[a-z]+\.(css|js))(\?v=[0-9]+)?\"#\1?v=$v\"#g" *.html
 sed -i -E "s#(from '\./[a-z]+\.js)(\?v=[0-9]+)?'#\1?v=$v'#g" *.js
+echo "$v" > version.txt

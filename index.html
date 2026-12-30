@@ -7,7 +7,7 @@
 <meta name="description" content="Tự học IELTS: thi thử Listening, Reading với đề của bạn, luyện shadowing và chép chính tả.">
 <script>if(/^#import=/.test(location.hash))location.replace('shadowing.html'+location.hash)</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css?v=2612300548">
+<link rel="stylesheet" href="site.css?v=2612300551">
 </head>
 <body class="home">
 <nav class="nav" aria-label="Các phần"><a href="./" aria-current="page"><b>Học IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html">Dictation</a><button id="dark" type="button"></button></nav>
@@ -22,7 +22,7 @@
 </ul>
 <footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js?v=2612300548"></script>
+<script src="site.js?v=2612300551"></script>
 <script>
 {const $=i=>document.getElementById(i),R=store(),own=(read('shadowing').own||[]).filter(l=>!String(l.a||'').startsWith('audio/'));if(own.length)$('ps').textContent=own.length+' bài';
  const nd=Object.entries(read('shadowing').db||{}).filter(([k,x])=>x>=80&&own.some(l=>k.startsWith(l.id+':'))).length;if(nd)$('pd').textContent=nd+' câu đúng';
@@ -33,5 +33,6 @@
   $('pl').textContent=l?l+' đề':'Thêm đề';$('pr').textContent=r?r+' đề':'Thêm đề';
   const x=T.find(t=>R['my:'+t]?.mode&&!R['my:'+t].done);if(x){$('cont').href='exam.html?id='+encodeURIComponent(x);$('cont').textContent='Làm tiếp: '+x;$('cont').hidden=false}}}}
 </script>
+<script src="update.js?v=2612300551"></script>
 </body>
 </html>
