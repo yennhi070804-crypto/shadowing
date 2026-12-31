@@ -20,4 +20,10 @@ self.diary=(()=>{
  // Đếm giờ: chỉ khi trang đang mở và có thao tác trong 3 phút gần nhất, hoặc đang phát tiếng
  let last=Date.now(),sec=()=>'',busy=()=>false;for(const e of['pointerdown','keydown','scroll','input'])addEventListener(e,()=>last=Date.now(),{passive:true,capture:true});
  setInterval(()=>{const s=sec();if(!s||document.hidden||Date.now()-last>18e4&&!busy())return;const P=load(),d=day();(P.time[d]??={})[s]=(P.time[d][s]||0)+15;save(P)},15e3);
- return{band,load,save,day,test,sent,essay,on:(f,b)=>{sec=f;if(b)busy=b}}})();
+ // Gộp nhật ký N (từ file hoặc tài khoản) vào P, trả về số kết quả mới
+ const merge=(P,N)=>{const num=x=>Number.isFinite(x),ok=e=>e&&num(e.t)&&(e.k==='l'||e.k==='r'?typeof e.id==='string'&&num(e.n)&&num(e.of)&&e.of>0:e.k==='w'?num(e.b0)&&num(e.n)&&e.n>0:e.k==='d'||e.k==='s'?num(e.p)&&num(e.c)&&e.c>0:e.k==='x'&&num(e.v)&&typeof e.sec==='string');
+  if(!Array.isArray(P.log))P.log=[];P.time??={};const id=e=>[e.k,e.id||e.sec||'',e.t].join('|'),has=new Map(P.log.map(e=>[id(e),e]));let n=0;
+  for(const e of N.log||[])if(ok(e)){const o=has.get(id(e));if(!o){P.log.push(e);n++}else if(e.c>o.c)Object.assign(o,e)}
+  for(const d in N.time||{})if(/^\d{4}-\d\d-\d\d$/.test(d))for(const s of'lrsdw')if(num(N.time[d]?.[s]))(P.time[d]??={})[s]=Math.max(P.time[d][s]||0,N.time[d][s]);
+  return n};
+ return{merge,band,load,save,day,test,sent,essay,on:(f,b)=>{sec=f;if(b)busy=b}}})();

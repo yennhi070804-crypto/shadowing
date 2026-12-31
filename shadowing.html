@@ -77,8 +77,8 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .chk label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
 .nav{display:flex;flex-wrap:wrap;gap:0 24px;background:var(--tint);padding:4px max(16px,calc((100vw - var(--w))/2 + 16px))}
 .nav a,.nav button{display:flex;align-items:center;min-height:48px;padding:0;color:var(--ink);text-decoration:none;font-weight:500;background:none;border:0;border-radius:4px;white-space:nowrap}
-.nav b{font-weight:800;font-size:18px;color:var(--ink)}.nav a:hover,.nav button:hover{color:var(--pink)}.nav [aria-current]:not(:first-child){color:var(--pink);font-weight:700}.nav button{margin-left:auto}
-@media(max-width:720px){.nav{gap:0}.nav a:first-child{flex:1 0 calc(100% - 86px)}.nav a:nth-of-type(n+2){order:2;font-size:min(15px,3.7vw);min-height:44px}.nav a:nth-of-type(n+3){margin-left:auto}.nav button{order:1;width:86px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}.nav a:first-child{flex-basis:calc(100% - 170px)}.nav a.pr{order:1;width:84px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}}
+.nav b{font-weight:800;font-size:18px;color:var(--ink)}.nav a:hover,.nav button:hover{color:var(--pink)}.nav [aria-current]:not(:first-child){color:var(--pink);font-weight:700}.nav button{margin-left:auto}.nav a.ac{margin-left:auto}.nav a.ac:not([hidden])+button{margin-left:0}
+@media(max-width:720px){.nav{gap:0}.nav a:first-child{flex:1 0 calc(100% - 86px)}.nav a:nth-of-type(n+2){order:2;font-size:min(15px,3.7vw);min-height:44px}.nav a:nth-of-type(n+3){margin-left:auto}.nav button{order:1;width:86px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}.nav a:first-child{flex-basis:calc(100% - 170px)}.nav a.pr{order:1;width:84px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}.nav:has(.ac:not([hidden])) a:first-child{flex-basis:calc(100% - 228px)}.nav:has(.ac:not([hidden])) a.pr{width:66px}.nav a.ac{order:1;width:86px;margin:0;justify-content:flex-end;font-size:14px;min-height:48px}.nav a.ac:not([hidden])+button{width:76px}}
 summary{list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";margin-left:10px;font-size:22px;line-height:1;color:var(--pink)}[open]>summary::after{content:"−"}
 @media(max-width:600px){#sent{font-size:22px;gap:8px .3em;margin:4px 0 8px}.eyes{margin-top:6px}.eyes .q{padding-inline:8px}#tip{margin-top:4px}#talk{padding:12px 0}#tv{gap:8px;padding-top:8px}}
 body[data-view=study][data-tab=dict]{--pink:var(--d);--tint:var(--dt)}body[data-view=study][data-tab=listen]{--pink:var(--l);--tint:var(--lt)}
@@ -127,7 +127,7 @@ form.g{display:grid;gap:12px}
 <header id="bar"><button class="sq" id="back" aria-label="Về danh sách bài"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg></button><h1 id="lt"></h1>
   <div class="tabs"><button data-tab="shadow">Shadowing</button><button data-tab="dict">Chép chính tả</button><button data-tab="listen">Nghe</button></div></header>
 <main>
-<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="dictation.html">Dictation</a><a href="writing.html">Writing</a><a class="pr" href="progress.html">Tiến độ</a><button id="nd" type="button"></button></nav><div class="in page"><h1>Shadowing</h1><p id="stat"></p>
+<div id="home"><nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening">Listening</a><a href="tests.html?s=reading">Reading</a><a href="shadowing.html" aria-current="page">Shadowing</a><a href="dictation.html">Dictation</a><a href="writing.html">Writing</a><a class="pr" href="progress.html">Tiến độ</a><a class="ac" href="account.html" hidden>Đăng nhập</a><button id="nd" type="button"></button></nav><div class="in page"><h1>Shadowing</h1><p id="stat"></p>
   <div class="add"><form class="link" id="yl"><input type="text" id="yu" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube vào đây"><button class="fill">Thêm video</button></form>
   <div class="sp" style="margin-top:6px"><p id="ylMsg" role="status"></p></div>
   <div id="panel" class="card" hidden>
@@ -195,7 +195,7 @@ form.g{display:grid;gap:12px}
   <section id="side"><div class="sp"><b id="pg"></b><span id="acc" style="color:var(--dim)"></span></div><div class="bar"><i id="pb"></i></div><ol id="list"></ol></section>
 </div>
 </main>
-<script src="track.js?v=2612301756"></script><script src="vocab.js?v=2612301756"></script>
+<script src="track.js?v=2612310433"></script><script src="vocab.js?v=2612310433"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),wait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -662,6 +662,6 @@ view(S.own.length?S.view:'home');draw();takeImport();takeLink();
 if(location.protocol==='file:')$('ylMsg').textContent='Bạn đang mở trực tiếp từ file nên YouTube sẽ không phát. Xem HUONG-DAN.txt để đưa trang lên mạng.';
 }
 </script>
-<script src="update.js?v=2612301756"></script>
+<script src="config.js?v=2612310433"></script><script src="update.js?v=2612310433"></script>
 </body>
 </html>
