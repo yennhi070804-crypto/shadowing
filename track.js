@@ -1,5 +1,5 @@
 // Nhật ký học: mỗi lần nộp đề, soát bài viết, chép câu, nói câu và số phút học. Chỉ lưu trong trình duyệt
-// localStorage "progress": {v, log:[{k,t,...}], time:{ngày:{l,r,s,d,w: giây}}}
+// localStorage "progress": {v, log:[{k,t,...}], time:{ngày:{l,r,s,d,w,k: giây}, k là Speaking}}
 // k: l Listening, r Reading (n đúng, of, m kiểu làm, q dạng câu); w Writing (n từ, e lỗi, b0 là lần soát đầu); d, s mỗi ngày một dòng (c câu, p tổng %)
 // x: điểm tự nhập ở trang Tiến độ (sec, v)
 self.diary=(()=>{
@@ -24,6 +24,6 @@ self.diary=(()=>{
  const merge=(P,N)=>{const num=x=>Number.isFinite(x),ok=e=>e&&num(e.t)&&(e.k==='l'||e.k==='r'?typeof e.id==='string'&&num(e.n)&&num(e.of)&&e.of>0:e.k==='w'?num(e.b0)&&num(e.n)&&e.n>0:e.k==='d'||e.k==='s'?num(e.p)&&num(e.c)&&e.c>0:e.k==='x'&&num(e.v)&&typeof e.sec==='string');
   if(!Array.isArray(P.log))P.log=[];P.time??={};const id=e=>[e.k,e.id||e.sec||'',e.t].join('|'),has=new Map(P.log.map(e=>[id(e),e]));let n=0;
   for(const e of N.log||[])if(ok(e)){const o=has.get(id(e));if(!o){P.log.push(e);n++}else if(e.c>o.c)Object.assign(o,e)}
-  for(const d in N.time||{})if(/^\d{4}-\d\d-\d\d$/.test(d))for(const s of'lrsdw')if(num(N.time[d]?.[s]))(P.time[d]??={})[s]=Math.max(P.time[d][s]||0,N.time[d][s]);
+  for(const d in N.time||{})if(/^\d{4}-\d\d-\d\d$/.test(d))for(const s of'lrsdwk')if(num(N.time[d]?.[s]))(P.time[d]??={})[s]=Math.max(P.time[d][s]||0,N.time[d][s]);
   return n};
  return{merge,band,load,save,day,test,sent,essay,on:(f,b)=>{sec=f;if(b)busy=b}}})();

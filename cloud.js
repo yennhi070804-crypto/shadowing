@@ -3,10 +3,10 @@
 import * as F from './vendor/firebase/firebase.js';
 const {emu,...cfg}=self.FB,app=F.initializeApp(cfg),auth=F.getAuth(app),db=F.getFirestore(app);auth.languageCode='vi';
 if(emu){F.connectAuthEmulator(auth,emu[0],{disableWarnings:true});F.connectFirestoreEmulator(db,...emu[1])}
-const KEYS=['ielts','shadowing','writing','progress'],ACC=document.body.dataset.page==='account';
+const KEYS=['ielts','shadowing','writing','speaking','progress'],ACC=document.body.dataset.page==='account';
 const J=s=>{try{return JSON.parse(s)||{}}catch{return{}}},st=()=>J(localStorage.getItem('sync')),put=s=>localStorage.setItem('sync',JSON.stringify(s)),loc=k=>localStorage.getItem(k)||'';
 // Chỉ so phần dữ liệu học, để mở trang hay đổi cài đặt không bị tính là thay đổi
-const PART={shadowing:['own','best','db','self','note','log','know'],writing:['done','d','own','n'],progress:['log','time']};
+const PART={shadowing:['own','best','db','self','note','log','know'],writing:['done','d','own','n'],speaking:['done','d','n','c'],progress:['log','time']};
 function hash(k,s){if(!s)return'';let o=J(s);if(PART[k])o=PART[k].map(x=>o[x]&&Object.keys(o[x]).length?o[x]:0);if(!Object.values(o).some(Boolean))return'';s=JSON.stringify(o);let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return s.length+'.'+(a>>>0).toString(36)+(b>>>0).toString(36)}
 const pipe=async(b,T)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(T)).arrayBuffer());
 const pack=async s=>self.CompressionStream?{z:F.Bytes.fromUint8Array(await pipe(new TextEncoder().encode(s),new CompressionStream('gzip')))}:{s};
@@ -20,6 +20,7 @@ const MERGE={
   for(const f of['best','db','self','note','mean'])o[f]={...a[f]};
   for(const f of['best','db','self','note'])for(const k in b[f]||{}){const id=k.slice(0,k.lastIndexOf(':'));if(mine.has(id)&&la[id]!==lb[id])continue;const x=o[f][k],y=b[f][k];o[f][k]=typeof y==='number'?Math.max(x??0,y):x||y}
   o.mean={...b.mean,...a.mean};o.know=[...new Set([...a.know||[],...b.know||[]])];o.log={...a.log};for(const d in b.log||{})o.log[d]=Math.max(o.log[d]||0,b.log[d]);return o}};
+MERGE.speaking=MERGE.writing;
 let used=false;for(const e of['pointerdown','keydown'])addEventListener(e,()=>used=true,{once:true,capture:true});
 const ref=(u,k)=>F.doc(db,'users',u,'data',k),mark=(u,k,rev,s)=>{const x=st();if(x.uid!==u)return;(x.k??={})[k]={rev,h:hash(k,s)};put(x)};
 async function push(u,k,s,base){const rev=Date.now().toString(36)+Math.random().toString(36).slice(2,8),body=await pack(s);

@@ -6,8 +6,8 @@ const TASK={line:'Biểu đồ đường',bar:'Biểu đồ cột',pie:'Biểu �
 // need: số lần cần có; thr: chênh bao nhiêu mới coi là thay đổi; low: càng thấp càng tốt
 const M=[{k:'l',s:'l',t:'Listening',u:'câu đúng trên 40',thr:()=>2,max:40,one:'đề'},{k:'r',s:'r',t:'Reading',u:'câu đúng trên 40',thr:()=>2,max:40,one:'đề'},
  {k:'we',s:'w',t:'Writing, lỗi máy tìm thấy',u:'lỗi trên 100 từ',thr:b=>Math.max(.5,b*.2),low:1,one:'bài'},{k:'wb',s:'w',t:'Writing, giáo viên chấm',u:'band',thr:()=>.25,max:9,one:'bài'},
- {k:'d',s:'d',t:'Dictation',u:'% từ đúng ở lần gõ đầu',thr:()=>5,max:100,one:'ngày'},{k:'s',s:'s',t:'Shadowing',u:'% từ đúng ở lần nói đầu',thr:()=>5,max:100,one:'ngày'},{k:'sb',s:'s',t:'Speaking',u:'band',thr:()=>.25,max:9,one:'bài'}];
-const NEED=4,HREF={l:'tests.html?s=listening',r:'tests.html?s=reading',w:'writing.html#phong',d:'dictation.html',s:'shadowing.html'},NAME={l:'Listening',r:'Reading',w:'Writing',d:'Dictation',s:'Shadowing'};
+ {k:'d',s:'d',t:'Dictation',u:'% từ đúng ở lần gõ đầu',thr:()=>5,max:100,one:'ngày'},{k:'s',s:'s',t:'Shadowing',u:'% từ đúng ở lần nói đầu',thr:()=>5,max:100,one:'ngày'},{k:'sb',s:'k',t:'Speaking',u:'band',thr:()=>.25,max:9,one:'bài'}];
+const NEED=4,HREF={l:'tests.html?s=listening',r:'tests.html?s=reading',w:'writing.html#phong',d:'dictation.html',s:'shadowing.html',k:'speaking.html#phong'},NAME={l:'Listening',r:'Reading',w:'Writing',d:'Dictation',s:'Shadowing',k:'Speaking'};
 // Điểm của từng kỹ năng. Đề làm lại không tính vì đã biết đáp án
 function points(P){const o={},seen=new Set();for(const m of M)o[m.k]=[];
  for(const e of[...P.log].sort((a,b)=>a.t-b.t)){

@@ -5,7 +5,7 @@ service cloud.firestore {
     match /users/{uid}/data/{key} {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
       allow create, update: if request.auth != null && request.auth.uid == uid
-        && key in ['ielts', 'shadowing', 'writing', 'progress']
+        && key in ['ielts', 'shadowing', 'writing', 'speaking', 'progress']
         && request.resource.data.keys().hasOnly(['rev', 'z', 's', 'at'])
         && request.resource.data.rev is string && request.resource.data.at == request.time;
     }

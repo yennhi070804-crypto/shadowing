@@ -1,4 +1,5 @@
-/* Trang Writing. Bài học viết trong wone.js, wtwo.js, wgram.js bằng ký hiệu đơn giản, mỗi dòng một khối:
+/* Khung bài học, dùng chung cho trang Writing và trang Speaking (speaking.js đặt self.PG để đổi tên, tab và phòng luyện).
+ Bài học viết trong wone.js, wtwo.js, wgram.js, sone.js, stwo.js, sthree.js bằng ký hiệu đơn giản, mỗi dòng một khối:
  # mã :: nhóm :: tên :: mô tả   bắt đầu bài mới       ## đề mục
  - ý      1. bước      | cột | cột |  bảng, dòng đầu là tiêu đề
  > tiếng Anh :: ghi chú        x câu sai => câu đúng :: vì sao
@@ -8,11 +9,12 @@
  V từ :: nghĩa :: ví dụ     F công thức :: câu ví dụ :: nghĩa
  W đoạn :: công thức, rồi các dòng  s vai trò :: câu tiếng Anh :: dịch   (bước Bài mẫu tự ghép từ các câu này)
  B bước :: số phút :: việc làm :: ví dụ     T id :: nhãn (ô tự viết), rồi các dòng  A bài mẫu     N câu hỏi :: đáp án (thẻ ghi nhớ)
+ R câu hỏi :: câu trả lời mẫu :: dịch   (Speaking; phòng nói lấy câu hỏi từ đây)     Q có ;; thì xuống dòng
  M tên     đoạn mẫu ngắn, các dòng sau là "tên đoạn|đoạn văn", {…} là cụm đáng học   **đậm** */
-{const $=i=>document.getElementById(i),W=Object.assign({done:{},d:{},own:{}},read('writing')),_v=(W.v===3||(W.done={},delete W.st,delete W.last,W.v=3)),save=()=>{try{localStorage.setItem('writing',JSON.stringify(W))}catch{}};
-const GR={1:'Task 1',2:'Task 2',g:'Ngữ pháp',v:'Từ vựng'},LS=[];
+{const $=i=>document.getElementById(i),X=self.PG||{key:'writing',name:'Writing',room:'Phòng viết',d:'w',GR:{1:'Task 1',2:'Task 2',g:'Ngữ pháp',v:'Từ vựng'},kind:'Từng dạng đề',do:'viết'},W=Object.assign({done:{},d:{},own:{}},read(X.key)),_v=(W.v===3||(W.done={},delete W.st,delete W.last,W.v=3)),save=()=>{try{localStorage.setItem(X.key,JSON.stringify(W))}catch{}};
+const GR=X.GR,LS=[];
 for(const f of self.WR)for(const p of f.split(/^# /m).slice(1)){const[h,...r]=p.split('\n'),[id,g,t,s]=h.split(' :: ');const x=r.join('\n').split(/^= /m),st=x.slice(1).map(y=>{const k=y.indexOf('\n');return{t:y.slice(0,k),b:y.slice(k+1).split('\n')}}),k=st.findIndex(y=>y.b.some(l=>l.startsWith('W ')));if(k>=0)st.splice(k+1,0,{t:'Bài mẫu',b:['E'],w:st[k].b});const dm=st.findIndex(y=>y.t==='Đề mẫu');LS.push({id,g,t,s,dm,b:dm<0?x[0].split('\n'):st[dm].b.filter(l=>/^[QC] /.test(l)),st})}
-const by=id=>LS.find(l=>l.id===id),QS=self.WQ.trim().split('\n').map((l,i)=>{const[k,q,h,c]=l.split(' :: ');return{i:String(i),k,q,h:h.split(';;'),c:c?c.trim().split(','):[],t:by(k).g}});
+const by=id=>LS.find(l=>l.id===id),QS=(self.WQ||'').trim().split('\n').filter(Boolean).map((l,i)=>{const[k,q,h,c]=l.split(' :: ');return{i:String(i),k,q,h:h.split(';;'),c:c?c.trim().split(','):[],t:by(k).g}});
 const cnt=s=>(s.match(/[\p{L}\p{N}]+(?:[’'.,-][\p{L}\p{N}]+)*/gu)||[]).length,md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().replace(/[.,!?]+$/,'');
 // ---------- Dựng bài học
@@ -27,9 +29,10 @@ function body(L){const o=[],b=L.b;let i=0,sec=0,qn=0;const group=(re,f)=>{const 
   else if(l.startsWith('N '))group(/^N /,a=>`<div class="cards">${a.map(x=>{const[q,v]=x.slice(2).split(' :: ');return`<details><summary>${esc(q)}</summary><p>${esc(v)}</p></details>`}).join('')}</div>`);
   else if(l.startsWith('T ')){const[id,t]=l.slice(2).split(' :: '),k=L.id+'-'+id,v=(W.n||{})[k]||'';i++;const a=[];while(i<b.length&&b[i].startsWith('A '))a.push(b[i++].slice(2));o.push(`<div class="mini"><label for="${k}"><b>${esc(t)}</b></label><textarea id="${k}" data-n="${k}" rows="8" spellcheck="false">${esc(v)}</textarea><p class="dim">${cnt(v)} từ. Tự lưu trong trình duyệt này.</p><details class="ask"><summary>Xem bài mẫu</summary>${a.map(x=>`<p>${md(x)}</p>`).join('')}</details></div>`)}
   else if(l.startsWith('B '))group(/^B /,a=>`<ol class="bs">${a.map(x=>{const[t,m,w,e]=x.slice(2).split(' :: ');return`<li><p class="bt"><b>${esc(t)}</b><span>${esc(m)}</span></p><p>${md(w)}</p><p class="be"><b>Ví dụ:</b> ${md(e)}</p></li>`}).join('')}</ol>`);
-  else if(l.startsWith('W ')){if(!o.length)o.push('<p>Mỗi câu dưới đây có ba phần: <b>nhiệm vụ của câu</b>, câu tiếng Anh, và nghĩa. Đọc hết một lượt, sau đó che câu tiếng Anh và tự viết lại.</p><div><button type="button" id="cover">Che câu tiếng Anh</button></div>');const[h,f]=l.slice(2).split(' :: ');i++;const a=[];while(i<b.length&&b[i].startsWith('s '))a.push(b[i++].slice(2).split(' :: '));o.push(`<section class="para"><h2>${esc(h)}</h2><p class="dim">Công thức: ${esc(f)}</p><ol>${a.map(([k,e,v])=>`<li><b>${esc(k)}</b><p class="en" lang="en">${hi(e)}</p><small>${esc(v)}</small></li>`).join('')}</ol></section>`)}
+  else if(l.startsWith('W ')){if(!o.length)o.push('<p>Mỗi câu dưới đây có ba phần: <b>nhiệm vụ của câu</b>, câu tiếng Anh, và nghĩa. Đọc hết một lượt, sau đó che câu tiếng Anh và tự '+X.do+' lại.</p><div><button type="button" id="cover">Che câu tiếng Anh</button></div>');const[h,f]=l.slice(2).split(' :: ');i++;const a=[];while(i<b.length&&b[i].startsWith('s '))a.push(b[i++].slice(2).split(' :: '));o.push(`<section class="para"><h2>${esc(h)}</h2><p class="dim">Công thức: ${esc(f)}</p><ol>${a.map(([k,e,v])=>`<li><b>${esc(k)}</b><p class="en" lang="en">${hi(e)}</p><small>${esc(v)}</small></li>`).join('')}</ol></section>`)}
   else if(l==='E'){const P=[];for(const x of L.w)if(x.startsWith('W '))P.push([x.slice(2).split(' :: ')[0],[],[]]);else if(x.startsWith('s ')){const[,e,v]=x.slice(2).split(' :: ');P.at(-1)[1].push(e);P.at(-1)[2].push(v)}
-   o.push(`<div><button type="button" id="vi" aria-pressed="false">Hiện bản dịch</button></div><div class="model">${P.map(([h,e,v])=>`<div><b>${esc(h)}</b><p lang="en">${hi(e.join(' '))}</p><p class="tr" hidden>${esc(v.join(' '))}</p></div>`).join('')}<p class="dim">${cnt(P.map(x=>x[1].join(' ')).join(' '))} từ. Phần tô màu là cụm nên học thuộc và dùng lại.</p></div><h2>Tập với bài mẫu</h2><ol class="num1"><li>Đọc to cả bài một lần.</li><li>Quay lại bước Hướng dẫn viết, che câu tiếng Anh và tự viết.</li><li>Sang bước Luyện tập, làm bài tập rồi viết một đề khác cùng dạng.</li></ol>`);i++}
+   o.push(`<div><button type="button" id="vi" aria-pressed="false">Hiện bản dịch</button></div><div class="model">${P.map(([h,e,v])=>`<div><b>${esc(h)}</b>${self.PG?`<button type="button" class="hear" data-say="${esc(e.join(' ').replace(/[{}]/g,''))}">Nghe</button>`:''}<p lang="en">${hi(e.join(' '))}</p><p class="tr" hidden>${esc(v.join(' '))}</p></div>`).join('')}<p class="dim">${cnt(P.map(x=>x[1].join(' ')).join(' '))} từ. Phần tô màu là cụm nên học thuộc và dùng lại.</p></div>${self.PG?X.drill:`<h2>Tập với bài mẫu</h2><ol class="num1"><li>Đọc to cả bài một lần.</li><li>Quay lại bước Hướng dẫn viết, che câu tiếng Anh và tự viết.</li><li>Sang bước Luyện tập, làm bài tập rồi viết một đề khác cùng dạng.</li></ol>`}`);i++}
+  else if(l.startsWith('R '))group(/^R /,a=>`<ol class="qa">${a.map(x=>{const[q,e,v]=x.slice(2).split(' :: '),p=e.replace(/[{}]/g,'');return`<li><p class="qq" lang="en">${esc(q)}</p><div class="row"><button type="button" class="hear" data-say="${esc(q)}">Nghe câu hỏi</button></div><details class="ask"><summary>Xem câu trả lời mẫu</summary><p lang="en">${hi(e)}</p><p class="dim">${esc(v)}</p><button type="button" class="hear" data-say="${esc(p)}">Nghe câu trả lời</button></details></li>`}).join('')}</ol>`)
   else if(l.startsWith('- '))group(/^- /,a=>`<ul class="dot">${a.map(x=>`<li>${md(x.slice(2))}</li>`).join('')}</ul>`);
   else if(/^\d+\. /.test(l))group(/^\d+\. /,a=>`<ol class="num1">${a.map(x=>`<li>${md(x.replace(/^\d+\. /,''))}</li>`).join('')}</ol>`);
   else if(l.startsWith('| '))group(/^\| /,a=>{const r=a.map(x=>x.trim().split('|').slice(1,-1).map(y=>y.trim()));return`<div class="tw"><table><thead><tr>${r[0].map(x=>`<th scope="col">${md(x)}</th>`).join('')}</tr></thead><tbody>${r.slice(1).map(x=>`<tr>${x.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`});
@@ -37,8 +40,9 @@ function body(L){const o=[],b=L.b;let i=0,sec=0,qn=0;const group=(re,f)=>{const 
   else if(l.startsWith('x '))group(/^x /,a=>`<ul class="fix">${a.map(x=>{const[w,r]=x.slice(2).split(' => '),[c,y]=r.split(' :: ');return`<li><p class="bad" lang="en"><span>Sai</span>${md(w)}</p><p class="good" lang="en"><span>Đúng</span>${md(c)}</p>${y?`<small>${md(y)}</small>`:''}</li>`}).join('')}</ul>`);
   else if(/^\?/.test(l))group(/^\?/,a=>`<ol class="quiz">${a.map(x=>{const k=qn++;if(x.startsWith('?? ')){const[q,c,y]=x.slice(3).split(' :: ');return`<li data-y="${esc(y)}"><p>${md(q)}</p><div class="opt" lang="en">${c.split(';;').map(v=>`<button type="button" data-ok="${v[0]==='*'?1:''}">${md(v.replace(/^\*/,''))}</button>`).join('')}</div><p class="why" role="status"></p></li>`}
    const[q,c,y]=x.slice(2).split(' :: ');return`<li data-y="${esc(y||'')}" data-a="${esc(c)}"><form><label for="q${k}">${md(q)}</label><div class="row"><input id="q${k}" type="text" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Câu trả lời"><button>Kiểm tra</button><button type="button" class="see">Xem đáp án</button></div><p class="why" role="status"></p></form></li>`}).join('')}</ol>`);
-  else if(l.startsWith('Q ')){o.push(`<blockquote lang="en">${esc(l.slice(2))}</blockquote>`);i++}
+  else if(l.startsWith('Q ')){o.push(`<blockquote lang="en">${esc(l.slice(2)).replace(/;;/g,'<br>')}</blockquote>`);i++}
   else if(l.startsWith('C ')){o.push(`<div class="chart" data-c="${l.slice(2).trim()}"></div>`);i++}
+  else if(l.startsWith('P ')&&self.PG){o.push(X.link(l.slice(2).trim()));i++}
   else if(l.startsWith('P ')){o.push(`<div class="go"><a class="btn fill" href="#viet=${QS.find(q=>q.k===l.slice(2).trim()).i}">Tự viết đề này</a><a class="btn" href="#phong=${l.slice(2).trim()}">Đề khác cùng dạng</a></div>`);i++}
   else if(/^M( |$)/.test(l)){const t=l.slice(2);i++;const a=[];while(i<b.length&&b[i].trim())a.push(b[i++].split('|'));const n=cnt(a.map(x=>x[1]).join(' '));
    o.push(`<div class="model">${t?`<p class="dim">${esc(t)}</p>`:''}${a.map(([h,p])=>`<div><b>${esc(h)}</b><p lang="en">${esc(p).replace(/\{(.+?)\}/g,'<mark>$1</mark>')}</p></div>`).join('')}<p class="dim">${n} từ. Phần tô màu là cụm nên học thuộc và dùng lại.</p></div>`)}
@@ -46,17 +50,17 @@ function body(L){const o=[],b=L.b;let i=0,sec=0,qn=0;const group=(re,f)=>{const 
   else{o.push(`<p>${md(l)}</p>`);i++}}
  return o.join('')}
 // ---------- Danh sách
-const tabs=k=>`<div class="wt" role="navigation" aria-label="Phần Writing">${Object.entries(GR).map(([g,t])=>`<a href="#${g}" ${g===k?'aria-current="page"':''}>${t}</a>`).join('')}<a href="#phong" ${k==='p'?'aria-current="page"':''}>Phòng viết</a></div>`;
-const INTRO={1:'Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',2:'Bài luận ít nhất 250 từ. Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',g:'Yếu ngữ pháp thì học phần Nền tảng trước. Sau đó học các bài dùng trong Writing, mỗi bài gồm lý thuyết, cấu trúc, cách dùng trong bài viết, lỗi hay gặp và luyện tập.',v:'Học theo cụm, không học từ lẻ.'};
+const tabs=k=>`<div class="wt" role="navigation" aria-label="Phần ${X.name}">${Object.entries(GR).map(([g,t])=>`<a href="#${g}" ${g===k?'aria-current="page"':''}>${t}</a>`).join('')}<a href="#phong" ${k==='p'?'aria-current="page"':''}>${X.room}</a></div>`;
+const INTRO=X.INTRO||{1:'Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',2:'Bài luận ít nhất 250 từ. Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',g:'Yếu ngữ pháp thì học phần Nền tảng trước. Sau đó học các bài dùng trong Writing, mỗi bài gồm lý thuyết, cấu trúc, cách dùng trong bài viết, lỗi hay gặp và luyện tập.',v:'Học theo cụm, không học từ lẻ.'};
 function list(g){const a=LS.filter(l=>l.g===g);
 const row=(l,i)=>`<li><a class="test" href="#${l.id}"><span><b>${i?i+'. ':''}${esc(l.t)}</b><small>${esc(l.s)}</small></span><span class="${W.done[l.id]?'got':''}">${W.done[l.id]?'Đã học':'Mở'}</span></a></li>`,T=g!=='v',F=/^(t\d|b)-/,A=a.filter(l=>F.test(l.id)),B=a.filter(l=>!F.test(l.id));
- return`<h1>Writing</h1>${tabs(g)}<p class="lead">${INTRO[g]}</p>${T?`<h2 class="sec">${g==='g'?'Nền tảng':'Học trước'}</h2><ul class="rows" style="margin-bottom:28px">${A.map(l=>row(l)).join('')}</ul><h2 class="sec">${g==='g'?'Ngữ pháp dùng trong Writing':'Từng dạng đề'}</h2><ul class="rows">${B.map((l,i)=>row(l,i+1)).join('')}</ul>`:`<ul class="rows">${a.map((l,i)=>row(l,i+1)).join('')}</ul>`}`}
+ return`<h1>${X.name}</h1>${tabs(g)}<p class="lead">${INTRO[g]}</p>${T?`<h2 class="sec">${g==='g'?'Nền tảng':'Học trước'}</h2><ul class="rows" style="margin-bottom:28px">${A.map(l=>row(l)).join('')}</ul><h2 class="sec">${g==='g'?'Ngữ pháp dùng trong Writing':X.kind}</h2><ul class="rows">${B.map((l,i)=>row(l,i+1)).join('')}</ul>`:`<ul class="rows">${a.map((l,i)=>row(l,i+1)).join('')}</ul>`}`}
 const next=L=>{const a=LS.filter(l=>l.g===L.g);return a[a.indexOf(L)+1]},fin=L=>{const nx=next(L);const d=!!W.done[L.id];return`<button type="button" id="fin" data-id="${L.id}" aria-pressed="${d}">${d?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button><a class="btn fill" href="#${nx?nx.id:L.g}">${nx?'Bài tiếp theo: '+esc(nx.t.replace(/ \(.*/,'')):'Về danh sách bài'}</a>`};
 function lesson(L,k){const hd=`<h1><a class="back" href="#${L.g}">${GR[L.g]}</a>${esc(L.t)}</h1>`;
  if(!L.st.length){const u=L.b.find(l=>l.startsWith('Dùng cho: ')),b=u?[u,...L.b.filter(l=>l!==u)]:L.b;return hd+`<p class="lead">${esc(L.s)}</p><article>${body({b})}</article><div class="go end">${fin(L)}</div>`}
  k=Math.min(Math.max(+k||1,1),L.st.length);const S=L.st[k-1],q=L.b.some(l=>l.trim())&&k-1>L.dm,nx=L.st[k],vo=S.b.some(l=>l.startsWith('V '));at=k;
  return hd+`<nav class="stp" aria-label="Các phần của bài">${L.st.map((s,i)=>`<a href="#${L.id}/${i+1}" ${i===k-1?'aria-current="step"':''}><i>${i+1}</i>${esc(s.t)}</a>`).join('')}</nav>
- ${q&&S.t!=='Bài mẫu 2'?`<details class="ask" ${S.t==='Hướng dẫn viết'?'open':''}><summary>Đề bài${L.b.some(l=>l.startsWith('C '))?' và hình':''}</summary>${body(L)}</details>`:''}
+ ${q&&S.t!=='Bài mẫu 2'?`<details class="ask" ${S.t==='Hướng dẫn '+X.do?'open':''}><summary>Đề bài${L.b.some(l=>l.startsWith('C '))?' và hình':''}</summary>${body(L)}</details>`:''}
  <h2 class="sh">${k}. ${esc(S.t)}</h2><article>${vo?'<p>Bấm vào từ tiếng Anh để nghe đọc. Học xong, luyện 10 từ ở cuối trang.</p>':''}${body({...S,id:L.id})}${vo?'<h2>Luyện nhớ từ</h2><div id="drill"></div>':''}</article>
  <div class="go end">${k>1?`<a class="btn" href="#${L.id}/${k-1}">Quay lại</a>`:''}${nx?`<a class="btn fill" href="#${L.id}/${k+1}">Tiếp theo: ${esc(nx.t)}</a>`:fin(L)}</div>`}
 // Luyện nhớ từ: chọn từ tiếng Anh đúng nghĩa, lấy ngẫu nhiên từ danh sách từ của bài
@@ -106,9 +110,10 @@ function report(q,t){const r=check(q,t),lk=a=>a.map(g=>`<a href="#${g[0]}">${g[1
  <h3>Đã làm được</h3><ul class="dot">${r.ok.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Bạn đã bắt đầu viết.</li>'}${r.has.length?`<li>Đã dùng: ${lk(r.has)}.</li>`:''}</ul>${r.miss.length?`<h3>Ngữ pháp nên thử thêm</h3><p>${lk(r.miss)}</p>`:''}`}
 // ---------- Điều hướng
 let cur='',at=1;
-function go(){clearInterval(tm);tm=null;const h=decodeURIComponent(location.hash.slice(1))||W.tab||'1',m=$('main');const[hid,stp]=h.split('/');let t='Writing',L=by(hid),q;cur='';
- if(h.startsWith('viet=')&&(q=getQ(h.slice(5)))){m.innerHTML=desk(q);cur=q;wire(q);t='Phòng viết'}
- else if(h==='phong'||h.startsWith('phong=')){m.innerHTML=room(h.slice(6));t='Phòng viết'}
+function go(){clearInterval(tm);tm=null;X.stop?.();self.speechSynthesis?.cancel();const h=decodeURIComponent(location.hash.slice(1))||W.tab||'1',m=$('main');const[hid,stp]=h.split('/');let t=X.name,L=by(hid),q;cur='';
+ if(X.route&&(q=X.route(h,m,{LS,W,save,tabs,talk,cnt,hi})))t=q;
+ else if(!X.route&&h.startsWith('viet=')&&(q=getQ(h.slice(5)))){m.innerHTML=desk(q);cur=q;wire(q);t='Phòng viết'}
+ else if(!X.route&&h==='phong'||!X.route&&h.startsWith('phong=')){m.innerHTML=room(h.slice(6));t='Phòng viết'}
  else if(L){m.innerHTML=lesson(L,stp);if($('drill'))drill(L,at);t=L.t;W.tab=L.g;save()}
  else{const g=GR[h]?h:'1';m.innerHTML=list(g);W.tab=g;save()}
  document.title=t+' - IELTS';document.body.classList.toggle('wide',!!cur);m.querySelectorAll('.chart').forEach(e=>wchart(e,e.dataset.c));scrollTo(0,0)}
@@ -132,4 +137,4 @@ $('main').addEventListener('click',e=>{const g=e.target.closest('[data-go]'),o=e
 const tell=(li,ok)=>{const w=li.querySelector('.why');w.className='why '+(ok?'yes':'no');w.innerHTML=ok?`Đúng. ${md(li.dataset.y)}`:'Chưa đúng. Thử lại nhé.'};
 $('main').addEventListener('submit',e=>{e.preventDefault();const li=e.target.closest('li'),v=norm(e.target.querySelector('input').value);if(!v){const w=li.querySelector('.why');w.className='why';w.textContent='Gõ câu trả lời trước đã.';return}tell(li,li.dataset.a.split('/').some(a=>norm(a)===v))});
 $('main').addEventListener('input',e=>{const k=e.target.dataset.n;if(!k||e.target.tagName!=='TEXTAREA')return;(W.n??={})[k]=e.target.value;save();e.target.nextElementSibling.textContent=cnt(e.target.value)+' từ. Tự lưu trong trình duyệt này.'});
-diary.on(()=>'w');addEventListener('hashchange',go);go()}
+diary.on(()=>X.d,X.busy);addEventListener('hashchange',go);go()}

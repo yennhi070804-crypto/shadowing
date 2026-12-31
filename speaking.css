@@ -1,0 +1,8 @@
+/* Trang Speaking, dùng chung kiểu với writing.css */
+.hear{min-height:40px;padding:6px 14px;font-size:15px;color:var(--pink)}.model .hear{margin-block:4px 6px;display:flex}
+.qa{display:grid;gap:22px;max-width:760px}.qa li{display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:20px}.qq{font-size:18px;font-weight:700}.qa .ask p[lang]{font-size:17px;line-height:1.7}.qa .ask{margin-top:4px}
+.cue{display:grid;gap:8px;border-radius:12px;background:var(--tint)}.cue b{font-size:20px;line-height:1.35}.cue button{justify-self:start}
+.say0,.stage{display:grid;gap:16px;padding-top:24px;max-width:680px}.say0>button{justify-self:start;min-width:160px;min-height:52px}
+.ck{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding-block:8px;cursor:pointer}.ck input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--pink)}.ck small{display:block;color:var(--dim);font-size:14.5px}
+.clock{font-size:52px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}.clock.enough{color:var(--ok)}.clock.late{color:var(--red)}.clock:empty{display:none}#nt label{display:block;margin-bottom:6px}
+.res{display:grid;gap:28px;max-width:760px;margin-bottom:32px}.res>li{display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:24px}.res .why{margin:0}.res audio{width:100%}.res label{font-size:15px;color:var(--dim)}.self{max-width:680px}#cm{margin-top:12px}

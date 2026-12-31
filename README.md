@@ -10,6 +10,7 @@ Trang tĩnh, không cần build. Chạy tại https://yennhi070804-crypto.github
 - `vocab.js`: cụm từ, từ mới và nghĩa cho phần "Từ hay trong câu"
 - `dictation.html`: danh sách bài chép chính tả, phần chép nằm trong `shadowing.html`
 - `writing.html`, `writing.js`, `writing.css`: trang Writing. Nội dung: `wone.js` (Task 1), `wtwo.js` (Task 2), `wbase.js`, `wgram.js` (ngữ pháp, từ vựng), `wtest.js` (đề cho phòng viết), `wchart.js` (biểu đồ). Cách ghi nội dung nằm ở đầu `writing.js`
+- `speaking.html`, `speaking.js`, `speaking.css`: trang Speaking, dùng khung bài học của `writing.js`. Nội dung: `sone.js` (Part 1), `stwo.js` (Part 2 và thẻ đề), `sthree.js` (Part 3). Phòng nói thu giọng trong bộ nhớ của trang, không lưu
 - `progress.html`, `progress.js`, `progress.css`: trang Tiến độ. `track.js` ghi nhật ký học (nộp đề, soát bài viết, chép câu, nói câu, số phút học) vào localStorage `progress`; so trung bình các lần gần nhất với các lần trước đó, đề làm lại không tính
 - `account.html`, `account.js`, `account.css`: đăng nhập, đăng ký, quên mật khẩu, xóa tài khoản. `cloud.js`: đồng bộ localStorage với Firestore, hai máy cùng đổi thì gộp. `vendor/firebase/firebase.js`: Firebase JS SDK, giấy phép Apache 2.0
 - `config.js`: chỗ dán `firebaseConfig`. Còn `null` thì nút Đăng nhập ẩn và trang chạy như cũ. `firestore.rules`: dán vào Firestore, mục Rules

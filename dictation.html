@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dictation - IELTS</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="site.css?v=2612310433">
+<link rel="stylesheet" href="site.css?v=2612310724">
 </head>
 <body data-s="d">
-<nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="shadowing.html">Shadowing</a><a href="dictation.html" aria-current="page">Dictation</a><a href="writing.html">Writing</a><a class="pr" href="progress.html">Tiến độ</a><a class="ac" href="account.html" hidden>Đăng nhập</a><button id="dark" type="button"></button></nav>
+<nav class="nav" aria-label="Các phần"><a href="./"><b>IELTS</b></a><a href="tests.html?s=listening" id="nl">Listening</a><a href="tests.html?s=reading" id="nr">Reading</a><a href="writing.html">Writing</a><a href="speaking.html">Speaking</a><a href="shadowing.html">Shadowing</a><a href="dictation.html" aria-current="page">Dictation</a><a class="pr" href="progress.html">Tiến độ</a><a class="ac" href="account.html" hidden>Đăng nhập</a><button id="dark" type="button"></button></nav>
 <main class="in page">
 <h1>Dictation</h1>
 <section class="yt"><form id="yt"><input type="text" inputmode="url" aria-label="Link video YouTube" placeholder="Dán link YouTube để chép" required><button class="fill">Thêm video</button></form></section>
@@ -16,7 +16,7 @@
 <ul id="items" class="rows"></ul>
 <footer>Trang này độc lập, không thuộc các đơn vị tổ chức thi IELTS. Bài, đề và điểm chỉ lưu trong trình duyệt này.</footer>
 </main>
-<script src="site.js?v=2612310433"></script><script src="track.js?v=2612310433"></script>
+<script src="site.js?v=2612310724"></script><script src="track.js?v=2612310724"></script>
 <script>
 {const S=read('shadowing'),db=S.db||{},own=(S.own||[]).filter(l=>!String(l.a||'').startsWith('audio/')&&l.s.some(x=>x[0]));
  const row=(id,t,sub,n)=>{const k=Object.keys(db).filter(x=>x.startsWith(id+':')&&db[x]>=80).length;return`<li><a class="test" href="shadowing.html#dict=${encodeURIComponent(id)}"><span><b lang="en">${esc(t)}</b><small>${sub}, ${n} câu</small></span><span class="${k?'got':''}">${k?k+'/'+n:'Bắt đầu'}</span></a></li>`};
@@ -24,6 +24,6 @@
  show();
  document.getElementById('yt').onsubmit=e=>{e.preventDefault();location.href='shadowing.html#dyt='+encodeURIComponent(e.target.elements[0].value.trim())}}
 </script>
-<script src="config.js?v=2612310433"></script><script src="update.js?v=2612310433"></script>
+<script src="config.js?v=2612310724"></script><script src="update.js?v=2612310724"></script>
 </body>
 </html>
