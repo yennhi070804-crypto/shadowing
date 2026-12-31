@@ -10,3 +10,6 @@
 .hint2{margin:0;display:grid;gap:2px}.hint2 dt{color:var(--dim);font-size:15px}.hint2 dd{margin:0 0 8px;font-weight:600}
 .say0 label{display:block;margin-bottom:6px}.say0 label small{display:block;color:var(--dim);font-size:14.5px}
 .grp{border-top:1px solid var(--line);margin-bottom:28px}.grp details{border-bottom:1px solid var(--line)}.grp summary{display:flex;justify-content:space-between;align-items:center;min-height:60px;cursor:pointer}.grp small{color:var(--dim);font-size:15px;margin-left:6px}.grp .rows{border-top:0;padding-left:14px;margin-bottom:10px!important}
+.lnk{border-left:3px solid var(--tint);padding-left:12px;font-size:17px}
+.mixb{display:grid;gap:10px;border:1px solid var(--line);border-radius:12px;padding:16px 20px}.mixb h2{font-size:18px}.use2{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:10px}.use2 span{overflow-wrap:anywhere}.use2 button{flex:none}
+.kho{display:grid;gap:32px;max-width:680px}.kho section{display:grid;gap:12px}.kho h2{color:var(--pink);font-size:22px}.kho label{display:block;font-weight:600;margin-bottom:4px}.kho input{width:100%;min-height:46px;border:1px solid var(--edge);border-radius:8px;background:var(--card);padding:10px 14px}

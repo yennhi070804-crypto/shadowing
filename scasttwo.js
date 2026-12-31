@@ -1,12 +1,12 @@
-// Speaking Part 2 theo forecast tháng 1 đến tháng 4/2027, học theo module. Mỗi module có một câu chuyện gốc dùng cho nhiều đề
-// Dòng K mã: danh sách thẻ đề của module, speaking.js dựng từ self.SC
+// Speaking Part 2 theo forecast tháng 1 đến tháng 4/2027, các chủ đề dự phòng khi 5 chủ đề mẫu trong smodel.js không hợp đề. Mỗi bài có một câu chuyện dùng cho nhiều đề
+// Dòng K mã: danh sách thẻ đề của bài, speaking.js dựng từ self.SC
 (self.WR??=[]).push(String.raw`
-# f-skill :: 2 :: Người giỏi và chăm chỉ :: 10 đề: kinh doanh, vượt khó, ngăn nắp, lối sống khoẻ, khéo tay, được yêu quý
+# f-skill :: 2 :: Hard-working People :: 10 đề: kinh doanh, vượt khó, ngăn nắp, lối sống khoẻ, khéo tay, được yêu quý
 Q Describe a person you know about who runs a successful business.;;You should say:;;- who this person is;;- what the business is;;- how it started;;and explain why you think it is successful.
-= Các đề
+= Cue cards
 Chỉ cần chuẩn bị một người: chị họ mở tiệm bánh. Cả 10 đề dưới đây đều kể về chị ấy được, chỉ đổi phần nhấn mạnh.
 K f-skill
-= Từ vựng
+= Vocabulary
 V run a business :: điều hành việc kinh doanh :: She runs a small bakery.
 V start from scratch :: bắt đầu từ con số không :: She started from scratch.
 V take a risk :: mạo hiểm :: Quitting her job was a big risk.
@@ -19,7 +19,7 @@ V keep going :: tiếp tục cố gắng :: She kept going when things were hard
 V pay off :: được đền đáp :: Her hard work paid off.
 V look on the bright side :: nhìn mặt tích cực :: She always looks on the bright side.
 V know every detail by heart :: thuộc từng chi tiết :: She knows every recipe by heart.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu và hoàn cảnh :: Người này là ai, việc kinh doanh là gì.
 s Giới thiệu :: {I'd like to tell you about} my cousin Mai, who runs a small bakery near my house. :: Tôi muốn kể về chị họ tôi tên Mai, chị có một tiệm bánh nhỏ gần nhà tôi.
 s Mô tả :: She's thirty-two, and {she makes everything by hand}, from birthday cakes to simple bread rolls. :: Chị ba mươi hai tuổi và tự tay làm mọi thứ, từ bánh sinh nhật đến bánh mì nhỏ.
@@ -33,7 +33,7 @@ s Kết quả :: {Now there's a queue outside} almost every morning, and she has
 s Lý do 1 :: {I think there are two reasons} for that. First, she's incredibly organised. She writes down every order and never forgets one. :: Tôi nghĩ có hai lý do. Thứ nhất, chị cực kỳ ngăn nắp. Chị ghi mọi đơn hàng và không bao giờ quên.
 s Lý do 2 :: Second, {she really cares about people}. She knows what her regular customers like, and she always has time for a chat. :: Thứ hai, chị thật lòng quan tâm mọi người. Chị biết khách quen thích gì và luôn có thời gian trò chuyện.
 s Kết :: {So whenever I feel like giving up on something}, I think about Mai and that broken oven, and I keep going. :: Nên mỗi khi muốn bỏ cuộc, tôi nghĩ đến chị Mai và cái lò hỏng, rồi lại cố tiếp.
-= Đổi sang đề khác
+= Other cue cards
 Giữ nguyên chuyện chị Mai. Thay câu mở và thêm một câu nhấn đúng chữ khoá của đề.
 > The hardest thing she ever did was **leave a safe job** and start again from nothing. :: Đề người làm được việc khó: dành nhiều thời gian cho năm đầu tiên
 > She has a notebook for everything, and **every shelf in her kitchen has a label**. :: Đề người ngăn nắp: thêm ví dụ về sổ tay và kệ bếp
@@ -42,19 +42,19 @@ Giữ nguyên chuyện chị Mai. Thay câu mở và thêm một câu nhấn đ�
 > When my aunt had health problems, **Mai changed the recipes and took her for a walk every evening**. :: Đề giúp người khác khoẻ hơn: kể trước và sau khi dì đổi thói quen
 > She's six years older than me, and **I've looked up to her since I was a child**. :: Đề người lớn tuổi hơn mà bạn ngưỡng mộ
 ! Chuyện mẫu chỉ để thấy cách dùng. Hãy chọn một người thật trong đời bạn, rồi nhờ AI giúp lên dàn ý ở nút dưới mỗi đề.
-= Luyện tập
+= Practice
 ? She started ___ scratch. :: from :: start from scratch.
 ? Her hard work paid ___. :: off :: pay off = được đền đáp.
 ? She's very good ___ her hands. :: with :: good with her hands = khéo tay.
 ? She had worked in an office ___ six years. :: for :: for + khoảng thời gian.
 x She is success because she works hard. => She is successful because she works hard. :: success là danh từ, successful là tính từ.
 P f-skill
-# f-hobby :: 2 :: Người có đam mê :: 6 đề: chụp ảnh, lịch sử, trồng cây, ngoại ngữ, ngành y, bạn thời nhỏ
+# f-hobby :: 2 :: People with a Passion :: 6 đề: chụp ảnh, lịch sử, trồng cây, ngoại ngữ, ngành y, bạn thời nhỏ
 Q Describe a person in your life who really likes taking photos.;;You should say:;;- who this person is;;- how you know this person;;- what photos this person takes;;and explain why this person likes taking photos.
-= Các đề
+= Cue cards
 Đây là các đề về người say mê một việc. Khung giống hệt nhau: người đó là ai, bắt đầu từ khi nào, làm việc đó ra sao, một chuyện đáng nhớ, vì sao họ thích.
 K f-hobby
-= Từ vựng
+= Vocabulary
 V be passionate about :: say mê :: He's passionate about photography.
 V be into :: thích, mê :: She's really into history.
 V get into :: bắt đầu thích :: He got into it at school.
@@ -65,7 +65,7 @@ V wherever he goes :: đi đâu cũng vậy :: He takes his camera wherever he g
 V pick up a language :: học lỏm được ngôn ngữ :: She picked up Korean from films.
 V look after plants :: chăm cây :: She looks after thirty plants.
 V a wise choice :: lựa chọn khôn ngoan :: It was a wise choice for her.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Ai, quen thế nào.
 s Giới thiệu :: {The person I want to talk about is} Nam, a friend I've known since we were six. :: Người tôi muốn kể là Nam, bạn tôi quen từ năm sáu tuổi.
 s Quen thế nào :: {We grew up on the same street}, and we used to walk to school together every day. :: Chúng tôi lớn lên cùng phố và ngày nào cũng đi bộ đến trường cùng nhau.
@@ -81,26 +81,26 @@ W Vì sao họ thích :: Lời người đó nói, rồi cảm nghĩ của bạn
 s Lý do :: {He once told me that} photos stop time, and that people forget small moments too quickly. :: Có lần cậu ấy bảo ảnh giữ thời gian lại, còn con người quên những khoảnh khắc nhỏ quá nhanh.
 s Cảm nghĩ :: {I think that's why his photos feel so real}. He isn't trying to impress anybody. :: Tôi nghĩ vì thế ảnh của cậu ấy rất thật. Cậu ấy không cố gây ấn tượng với ai.
 s Kết :: {Thanks to him}, I've started noticing little things that I used to walk straight past. :: Nhờ cậu ấy, tôi bắt đầu để ý những điều nhỏ mà trước đây tôi đi lướt qua.
-= Đổi sang đề khác
+= Other cue cards
 Thay đam mê, giữ khung. Mỗi đề cần một cách làm và một chuyện riêng.
 > He can **look at an old building and tell you who lived there** a hundred years ago. :: Đề người thích lịch sử: thay máy ảnh bằng bảo tàng và nhà cổ
 > Her balcony is **like a small jungle**, and she talks to her plants every morning. :: Đề người thích trồng cây: tả ban công, kể lần cứu một cây sắp chết
 > She **learned Korean from films and Spanish from songs**, and she isn't afraid of making mistakes. :: Đề người giỏi ngoại ngữ: kể lần người đó giúp một du khách
 > She decided to become a nurse **after spending two weeks in hospital with her father**. :: Đề người muốn làm ngành y: kể lý do và việc đang chuẩn bị
 > **What I remember most is** walking to school with him and sharing one ice cream. :: Đề bạn thời nhỏ: kể nhiều kỷ niệm, ít nói về ảnh
-= Luyện tập
+= Practice
 ? He's passionate ___ photography. :: about :: passionate about.
 ? She spends hours ___ (edit) photos. :: editing :: spend time + V-ing.
 ? We grew ___ on the same street. :: up :: grow up = lớn lên.
 ? He got ___ photography at school. :: into :: get into = bắt đầu thích.
 x I know him since we were six. => I've known him since we were six. :: Có since thì dùng hiện tại hoàn thành.
 P f-hobby
-# f-famous :: 2 :: Người nổi tiếng và người mới gặp :: 6 đề: gặp một lần, người nổi tiếng địa phương, phỏng vấn, vận động viên, quảng cáo, trận đấu
+# f-famous :: 2 :: Famous and New People :: 6 đề: gặp một lần, người nổi tiếng địa phương, phỏng vấn, vận động viên, quảng cáo, trận đấu
 Q Describe a person you only met once recently and want to know more about.;;You should say:;;- who this person is;;- when you met this person;;- why you want to know more;;and explain how you feel about this person.
-= Các đề
+= Cue cards
 Một nhân vật dùng cho cả sáu đề: chú Long, vận động viên chạy bộ nổi tiếng trong vùng mà bạn gặp một lần khi làm bài phỏng vấn cho câu lạc bộ.
 K f-famous
-= Từ vựng
+= Vocabulary
 V a local celebrity :: người nổi tiếng trong vùng :: He's a local celebrity.
 V make a good impression :: gây ấn tượng tốt :: He made a good impression on me.
 V at first sight :: ngay lần đầu gặp :: At first sight, he looked very serious.
@@ -111,7 +111,7 @@ V train hard :: tập luyện chăm chỉ :: They train hard all year.
 V cheer for :: cổ vũ :: We cheered for our team.
 V appear in an advert :: xuất hiện trong quảng cáo :: She appears in a lot of adverts.
 V inspire someone to + V :: truyền cảm hứng :: He inspired me to start running.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Người đó là ai, gặp khi nào.
 s Giới thiệu :: {I'm going to talk about} a man called Mr Long, who I met only once, about two months ago. :: Tôi sẽ kể về một người tên là chú Long, tôi chỉ gặp một lần cách đây khoảng hai tháng.
 s Vì sao nổi tiếng :: He's in his sixties, and {he's a bit of a local celebrity}, because he has run more than fifty marathons. :: Chú ngoài sáu mươi và khá nổi tiếng trong vùng vì đã chạy hơn năm mươi giải marathon.
@@ -125,26 +125,26 @@ s Muốn biết thêm :: {We only had twenty minutes}, so there's a lot I still 
 s Cảm nghĩ :: {What impressed me most was} how modest he was. He has a box full of medals, but he never mentioned it until I asked. :: Điều tôi ấn tượng nhất là sự khiêm tốn. Chú có cả hộp huy chương nhưng tôi hỏi mới nói.
 s Ảnh hưởng :: {He also teaches} a free running class every Sunday, and he inspired me to try it. :: Chú còn dạy lớp chạy miễn phí mỗi chủ nhật và chú truyền cảm hứng để tôi thử.
 s Kết :: {I can only run two kilometres so far}, but I'm hoping to meet him there again one day. :: Đến giờ tôi mới chạy được hai cây số, nhưng tôi mong một ngày gặp lại chú ở đó.
-= Đổi sang đề khác
+= Other cue cards
 > **Everybody in my area knows him**, because he waves to people when he runs past in the morning. :: Đề người nổi tiếng ở địa phương: kể việc người đó làm cho khu phố
 > I asked him **three questions: why he started, what keeps him going and what he eats before a race**. :: Đề phỏng vấn người nổi tiếng: kể câu hỏi và câu trả lời
 > **She came back from an injury and won gold** in front of her home crowd. :: Đề vận động viên: chọn một người thật bạn biết rõ và một giải cụ thể
 > In the advert, he's running in the rain, and **he doesn't say a word until the very end**. :: Đề quảng cáo có người nổi tiếng: tả quảng cáo theo thứ tự hình ảnh
 > **The whole crowd went silent**, and then everybody jumped up at the same time. :: Đề trận đấu xem trực tiếp: tả không khí, tỉ số, phút quyết định
 ! Nói về vận động viên hay quảng cáo có thật thì chọn thông tin bạn chắc chắn. Không nhớ số liệu thì nói khoảng, ví dụ around 2020.
-= Luyện tập
+= Practice
 ? He made a good impression ___ me. :: on :: make an impression on.
 ? He inspired me ___ start running. :: to :: inspire someone to do.
 ? We cheered ___ our team. :: for :: cheer for.
 ? I'd never ___ (interview) anyone before. :: interviewed :: had never + V3.
 x I have met him two months ago. => I met him two months ago. :: Có ago thì dùng quá khứ đơn.
 P f-famous
-# f-place :: 2 :: Nơi yêu thích :: 5 đề: thành phố yêu thích, nơi đáng sống, thiên nhiên, kỳ nghỉ, công trình công cộng
+# f-place :: 2 :: Favourite Places :: 5 đề: thành phố yêu thích, nơi đáng sống, thiên nhiên, kỳ nghỉ, công trình công cộng
 Q Describe your favourite city that you have visited.;;You should say:;;- where the city is;;- when you went there;;- what you did there;;and explain why it is your favourite city.
-= Các đề
+= Cue cards
 Một chuyến đi thành phố biển dùng cho cả năm đề. Đề nào hỏi gì thì tả kỹ phần đó: đường phố, bãi biển, thư viện, hay cuộc sống ở đó.
 K f-place
-= Từ vựng
+= Vocabulary
 V a coastal city :: thành phố biển :: It's a coastal city.
 V a three-hour train ride :: ba tiếng đi tàu :: It's a three-hour train ride away.
 V stroll along :: đi dạo dọc theo :: We strolled along the beach.
@@ -155,7 +155,7 @@ V local food :: món địa phương :: The local food is amazing.
 V affordable :: giá vừa phải :: Rent is quite affordable.
 V a good balance between :: cân bằng giữa :: It has a good balance between city and nature.
 V be open to the public :: mở cửa cho mọi người :: The library is open to the public.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Thành phố nào, ở đâu, đi khi nào.
 s Giới thiệu :: {My favourite city is} Da Nang, which is a coastal city in the middle of Vietnam. :: Thành phố tôi thích nhất là Đà Nẵng, một thành phố biển ở miền Trung Việt Nam.
 s Khi nào :: {I went there last summer} with two friends, and we stayed for five days. :: Tôi đến đó hè năm ngoái với hai người bạn và ở năm ngày.
@@ -168,24 +168,24 @@ W Vì sao thích nhất :: So sánh với nơi khác, rồi lý do.
 s Lý do 1 :: {What I love about the city is that} it has a good balance. You can work in a modern office and be on the beach ten minutes later. :: Điều tôi thích là sự cân bằng. Bạn có thể làm ở văn phòng hiện đại rồi mười phút sau ra biển.
 s Lý do 2 :: {Compared with bigger cities}, it's cleaner and easier to get around, and people seem to have more time for each other. :: So với các thành phố lớn hơn, nơi đây sạch, dễ đi lại và mọi người dường như có thời gian cho nhau hơn.
 s Kết :: {I've been to busier and richer places}, but this is the only one where I started looking at flats to rent. :: Tôi từng đến những nơi đông vui và giàu hơn, nhưng đây là nơi duy nhất khiến tôi xem thử nhà thuê.
-= Đổi sang đề khác
+= Other cue cards
 > **I could really see myself living there**, because rent is affordable and there are good schools nearby. :: Đề nơi đáng sống: nói về tiền nhà, việc làm, trường, bệnh viện
 > It's **a green mountain right next to the sea**, and you might even see monkeys on the road. :: Đề thiên nhiên: tả màu, âm thanh, con vật
 > **We didn't plan much**, and that was the best part of the holiday. :: Đề kỳ nghỉ: kể theo ngày, thêm người đi cùng
 > I haven't been inside yet, but **I've heard the new library has a reading room with a sea view**. :: Đề công trình công cộng muốn đến: dùng I've heard, I'd like to, it would be
-= Luyện tập
+= Practice
 ? It's a three-hour train ___ away. :: ride/journey :: a three-hour ride, hour không có s.
 ? The city is easy to get ___. :: around :: get around = đi lại.
 ? Compared ___ bigger cities, it's cleaner. :: with/to :: compared with.
 ? I could see myself ___ (live) there. :: living :: see myself + V-ing.
 x The beach in there is very beautiful. => The beach there is very beautiful. :: there không đi với in.
 P f-place
-# f-badplace :: 2 :: Nơi và chuyện không thích :: 7 đề: ồn, đông, chán, nhà cao tầng, nhà không muốn ở, chuyến đi ngắn, nghe chuyện chán
+# f-badplace :: 2 :: Places You Dislike :: 7 đề: ồn, đông, chán, nhà cao tầng, nhà không muốn ở, chuyến đi ngắn, nghe chuyện chán
 Q Describe a place that you think is noisy.;;You should say:;;- where this place is;;- when you go there;;- why it is noisy;;and explain how you feel about this place.
-= Các đề
+= Cue cards
 Đề tiêu cực thường bị bí vì chỉ biết nói I don't like it. Mẹo: tả bằng giác quan, thêm một chút hài hước, rồi kết bằng một điều tích cực. Câu chuyện gốc ở đây là bến xe buýt.
 K f-badplace
-= Từ vựng
+= Vocabulary
 V packed :: chật cứng :: The bus was packed.
 V a constant noise :: tiếng ồn liên tục :: There's a constant noise from the road.
 V get on my nerves :: làm tôi bực :: The noise gets on my nerves.
@@ -196,7 +196,7 @@ V be stuck :: bị kẹt :: I was stuck there for two hours.
 V an eyesore :: công trình chướng mắt :: Some people call it an eyesore.
 V in the middle of nowhere :: nơi hẻo lánh :: Her house is in the middle of nowhere.
 V to be fair :: công bằng mà nói :: To be fair, the staff are kind.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Nơi nào, khi nào phải đến.
 s Giới thiệu :: {The noisiest place I can think of is} the main bus station in my city. :: Nơi ồn nhất tôi nghĩ ra là bến xe chính ở thành phố tôi.
 s Khi nào đến :: {I have to go there about twice a month}, because that's where I catch the bus to visit my family. :: Khoảng hai lần một tháng tôi phải đến đó để bắt xe về thăm nhà.
@@ -212,26 +212,26 @@ W Cảm nghĩ :: Không thích vì sao, rồi một điều tích cực.
 s Không thích :: {Generally speaking}, I can't stand the place. I always leave with a headache. :: Nói chung tôi không chịu nổi chỗ đó. Lúc nào rời đi cũng đau đầu.
 s Tích cực :: {To be fair}, though, I've met some of the kindest people there, and it's always the start of a trip home. :: Nhưng công bằng mà nói, tôi đã gặp những người tốt bụng nhất ở đó, và đó luôn là lúc bắt đầu về nhà.
 s Kết :: {So I put up with it}, but I never forget my headphones now. :: Nên tôi chịu đựng được, nhưng giờ không bao giờ quên tai nghe.
-= Đổi sang đề khác
+= Other cue cards
 > **It took me ten minutes to walk fifty metres.** :: Đề nơi đông người: nói về người nhiều hơn tiếng ồn
 > There was nothing to look at **except a clock, and I'm sure it was going backwards**. :: Đề nơi buồn chán: tả thời gian trôi chậm
 > It's only a forty-minute ride, but **it feels like three hours**. :: Đề chuyến đi ngắn không thích: kể từ lúc lên xe đến lúc xuống
 > **I had no idea what he was talking about**, but I didn't want to hurt his feelings. :: Đề nghe chuyện mình không quan tâm: kể kỹ đoạn chú câu cá
 > Her house is lovely for a weekend, but **the nearest shop is half an hour away**. :: Đề nhà thích đến chơi nhưng không muốn ở: tả điểm đẹp trước, rồi bất tiện
 > **It blocks the light**, and it looks as if somebody dropped it there by accident. :: Đề nhà cao tầng: chọn thích hoặc không thích, đừng nói cả hai như nhau
-= Luyện tập
+= Practice
 ? The noise gets ___ my nerves. :: on :: get on my nerves.
 ? I can't stand ___ (wait). :: waiting :: can't stand + V-ing.
 ? It was ___ packed that I couldn't move. :: so :: so + tính từ + that.
 ? I just put ___ with it. :: up :: put up with = chịu đựng.
 x The bus station is very noise. => The bus station is very noisy. :: noise là danh từ, noisy là tính từ.
 P f-badplace
-# f-decide :: 2 :: Quyết định, mục tiêu, tiền bạc :: 8 đề: đổi ý, quyết định, thay đổi quan điểm, để dành tiền, ước mơ, chờ đợi, quà, dịch vụ tốt
+# f-decide :: 2 :: Decisions, Goals and Money :: 8 đề: đổi ý, quyết định, thay đổi quan điểm, để dành tiền, ước mơ, chờ đợi, quà, dịch vụ tốt
 Q Describe a situation where you changed your mind and made a significant decision.;;You should say:;;- what the situation was;;- what you first planned to do;;- why you changed your mind;;and explain how you feel about the decision.
-= Các đề
+= Cue cards
 Một chuyện gốc: để dành tiền mua điện thoại mới, cuối cùng đổi ý lấy tiền học tiếng Anh. Chuyện này có đủ tiết kiệm, đổi ý, quyết định, mục tiêu.
 K f-decide
-= Từ vựng
+= Vocabulary
 V change my mind :: đổi ý :: I changed my mind at the last minute.
 V make a decision :: ra quyết định :: It was hard to make a decision.
 V save up :: để dành tiền :: I saved up for eight months.
@@ -243,7 +243,7 @@ V have no regrets :: không hối hận :: I have no regrets.
 V see things differently :: nhìn nhận khác đi :: Now I see things differently.
 V can't wait to + V :: nóng lòng :: I couldn't wait to open it.
 V be worth the wait :: đáng chờ đợi :: It was worth the wait.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Tình huống và kế hoạch ban đầu.
 s Giới thiệu :: {I'd like to talk about a time when} I changed my mind about how to spend my savings. :: Tôi muốn kể lần tôi đổi ý về cách tiêu tiền tiết kiệm.
 s Kế hoạch đầu :: Two years ago, {I was saving up for} a new phone. All my friends had one, and I felt a bit left out. :: Hai năm trước tôi để dành mua điện thoại mới. Bạn bè ai cũng có và tôi thấy hơi lạc lõng.
@@ -257,7 +257,7 @@ W Cảm nghĩ :: Lúc đầu, bây giờ, bài học.
 s Lúc đầu :: {To be honest, I wasn't sure at first}, especially when my friends showed me their new photos. :: Thật lòng lúc đầu tôi cũng không chắc, nhất là khi bạn bè khoe ảnh mới.
 s Bây giờ :: But {looking back, it was one of the best decisions I've ever made}. A phone lasts three years, but this will stay with me. :: Nhưng nhìn lại, đó là một trong những quyết định đúng nhất của tôi. Điện thoại dùng ba năm, còn cái này theo tôi mãi.
 s Kết :: {And the funny thing is}, I'm still using the same old phone today. :: Và buồn cười là đến giờ tôi vẫn dùng chiếc điện thoại cũ đó.
-= Đổi sang đề khác
+= Other cue cards
 > **I kept the money in an old biscuit tin**, and I counted it every Sunday. :: Đề để dành tiền: kể kỹ cách tiết kiệm. Nói luôn là đã mua khoá học
 > **I weighed up the pros and cons**, and in the end it wasn't a difficult choice. :: Đề quyết định quan trọng, hài lòng: bỏ phần do dự, thêm kết quả tốt
 > I used to think that **you could only learn a language if you were talented**. :: Đề đổi quan điểm: trước nghĩ gì, chuyện gì làm bạn đổi, giờ nghĩ gì
@@ -265,19 +265,19 @@ s Kết :: {And the funny thing is}, I'm still using the same old phone today. :
 > **I checked my email every ten minutes** on the day of the results. :: Đề chờ một điều đặc biệt: chờ kết quả cuối khoá học
 > She's always taking notes, so **I'd like to get her a leather notebook with her name on it**. :: Đề quà cho bạn: kể người bạn, món quà, vì sao hợp
 > **She could have sold me the most expensive one**, but she told me the truth. :: Đề dịch vụ tốt: kể cô bán hàng khuyên bạn sửa máy cũ thay vì mua mới
-= Luyện tập
+= Practice
 ? I changed my ___ at the last minute. :: mind :: change my mind = đổi ý.
 ? It ___ me eight months to save the money. :: took :: It takes someone + thời gian + to V.
 ? It's one of the best decisions I've ever ___. :: made :: make a decision, V3 là made.
 ? I couldn't stop ___ (think) about it. :: thinking :: stop + V-ing = ngừng làm.
 x I did a decision to study English. => I made a decision to study English. :: make a decision, không dùng do.
 P f-decide
-# f-people :: 2 :: Kỷ niệm với bạn bè :: 7 đề: buổi tối vui, tiệc, làm nhóm, giúp người khác, bạn không trả lời tin, dậy sớm, món ngày lễ
+# f-people :: 2 :: Memories with Friends :: 7 đề: buổi tối vui, tiệc, làm nhóm, giúp người khác, bạn không trả lời tin, dậy sớm, món ngày lễ
 Q Describe an enjoyable evening with your friends.;;You should say:;;- when and where it was;;- who you were with;;- what you did;;and explain why you enjoyed it.
-= Các đề
+= Cue cards
 Chuyện gốc: cả nhóm bí mật tổ chức tiệc chia tay cho một người bạn sắp đi xa. Trong đó có làm nhóm, tiệc, giúp đỡ, dậy sớm nấu ăn và cả chuyện không trả lời tin nhắn.
 K f-people
-= Từ vựng
+= Vocabulary
 V throw a party :: tổ chức tiệc :: We threw a party for her.
 V keep it a secret :: giữ bí mật :: It was hard to keep it a secret.
 V a farewell party :: tiệc chia tay :: It was a farewell party.
@@ -289,7 +289,7 @@ V lose track of time :: quên cả thời gian :: We lost track of time.
 V give someone a hand :: giúp một tay :: I gave him a hand.
 V reply to a message :: trả lời tin nhắn :: He didn't reply to my message.
 V bring people together :: gắn kết mọi người :: Food brings people together.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Khi nào, ở đâu, với ai, dịp gì.
 s Giới thiệu :: {The evening I'd like to describe was} a surprise party last August, at my friend Linh's flat. :: Buổi tối tôi muốn kể là bữa tiệc bất ngờ hồi tháng Tám, ở căn hộ của bạn tôi tên Linh.
 s Dịp gì :: There were six of us, and {the party was for Huy}, who was moving abroad the following week. :: Chúng tôi có sáu người, tiệc là để dành cho Huy, tuần sau cậu ấy ra nước ngoài.
@@ -305,26 +305,26 @@ W Vì sao vui :: Lý do, cảm xúc sau này.
 s Lý do :: {I think I enjoyed it so much because} nobody was looking at their phone. We were all really there. :: Tôi nghĩ mình thích buổi đó vì không ai nhìn điện thoại. Tất cả đều thật sự có mặt.
 s Ý nghĩa :: {It wasn't expensive or fancy}, but it showed me that good friends make an effort for each other. :: Không tốn kém hay cầu kỳ, nhưng nó cho tôi thấy bạn tốt sẽ cố gắng vì nhau.
 s Kết :: Huy lives far away now, but {he still has that video on his phone}. :: Giờ Huy ở xa, nhưng vẫn giữ đoạn video đó trong điện thoại.
-= Đổi sang đề khác
+= Other cue cards
 > **It was a farewell party**, so everybody was happy and sad at the same time. :: Đề bữa tiệc: tả trang trí, món ăn, người đến
 > **Each of us did what we were good at**, and that's why it worked. :: Đề làm việc nhóm: kể phần chia việc và một bất đồng nhỏ
 > He didn't know how to pack for a cold country, so **we made a list and went shopping together**. :: Đề giúp người khác: kể vấn đề của Huy và cách cả nhóm giúp
 > **I sent him three messages, and all I got was silence.** :: Đề bạn không trả lời tin: kể theo phía Huy, tức là bạn là người bị im lặng
 > **My alarm went off at four thirty**, and I had to be at the market before it got busy. :: Đề dậy sớm: kể buổi sáng đi chợ mua đồ cho tiệc
 > **We always make spring rolls** when somebody is leaving or coming home. :: Đề món ăn dịp đặc biệt: tả cách làm, ai cùng làm, ý nghĩa
-= Luyện tập
+= Practice
 ? We lost track ___ time. :: of :: lose track of time.
 ? He didn't reply ___ my message. :: to :: reply to.
 ? She burst ___ tears. :: into :: burst into tears.
 ? We took turns ___ (cook). :: cooking :: take turns + V-ing.
 x We were very enjoy the party. => We really enjoyed the party. :: enjoy là động từ, không đi với were.
 P f-people
-# f-learn :: 2 :: Học tập và công nghệ :: 6 đề: khoá học, sinh học, kỹ năng hồi nhỏ, sự cố công nghệ, việc tốn thời gian, luật mới
+# f-learn :: 2 :: Learning and Technology :: 6 đề: khoá học, sinh học, kỹ năng hồi nhỏ, sự cố công nghệ, việc tốn thời gian, luật mới
 Q Describe a course that impressed you a lot.;;You should say:;;- what the course was about;;- where you took it;;- what you did during it;;and explain why it impressed you a lot.
-= Các đề
+= Cue cards
 Chuyện gốc: khoá sơ cứu hai ngày. Nó dùng được cho đề khoá học, điều thú vị về sinh học và cả đề luật mới. Ba đề còn lại có dàn ý riêng.
 K f-learn
-= Từ vựng
+= Vocabulary
 V sign up for :: đăng ký :: I signed up for a course.
 V hands-on :: thực hành trực tiếp :: The course was very hands-on.
 V first aid :: sơ cứu :: Everyone should learn first aid.
@@ -336,7 +336,7 @@ V crash :: bị treo, hỏng (máy) :: My laptop crashed.
 V back up files :: sao lưu tệp :: Always back up your files.
 V a waste of time :: phí thời gian :: It's a waste of time.
 V get the hang of :: quen tay :: I soon got the hang of it.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Khoá gì, học ở đâu, vì sao đăng ký.
 s Giới thiệu :: {The course I want to talk about was} a two-day first aid course that I took last year. :: Khoá tôi muốn kể là khoá sơ cứu hai ngày tôi học năm ngoái.
 s Ở đâu :: It was held at a community centre, and {I only signed up because} it was free. :: Khoá học ở một trung tâm cộng đồng, tôi đăng ký chỉ vì miễn phí.
@@ -350,25 +350,25 @@ W Vì sao ấn tượng :: Hai lý do, rồi liên hệ rộng hơn.
 s Lý do 1 :: {It impressed me because} it was so hands-on. I've forgotten most of my school lessons, but I still remember every step of this. :: Tôi ấn tượng vì khoá rất thực hành. Bài ở trường tôi quên gần hết, nhưng khoá này bước nào tôi cũng nhớ.
 s Lý do 2 :: {It also changed the way I see myself}. I used to think that only doctors could save a life. :: Nó cũng thay đổi cách tôi nhìn bản thân. Trước đây tôi nghĩ chỉ bác sĩ mới cứu được người.
 s Kết :: {If it were up to me}, every student would take this course before leaving school. :: Nếu tôi được quyết định, học sinh nào cũng sẽ học khoá này trước khi ra trường.
-= Đổi sang đề khác
+= Other cue cards
 > **I'd never realised how fragile the brain is** until somebody explained it to me. :: Đề điều thú vị về sinh học: nói kỹ về tim, não, ô-xy
 > **I'd like to introduce a law that** makes first aid compulsory in every secondary school. :: Đề luật mới: luật là gì, ai áp dụng, lợi ích, người ta có ủng hộ không
 > **I fell off again and again**, but by the end of the week I'd got the hang of it. :: Đề kỹ năng hồi nhỏ: đạp xe, bơi, nấu cơm. Đổi hết sang chuyện hồi nhỏ
 > **The screen went black the night before my deadline**, and I hadn't backed up anything. :: Đề sự cố công nghệ: lúc nào, đã thử gì, ai giúp, bài học
 > I pick up my phone to check one message, and **half an hour later I'm watching a video about cats**. :: Đề việc làm hằng ngày mà phí thời gian: vì sao vẫn làm
-= Luyện tập
+= Practice
 ? I signed up ___ a first aid course. :: for :: sign up for.
 ? I soon got the hang ___ it. :: of :: get the hang of.
 ? If it ___ up to me, everyone would learn it. :: were/was :: Điều kiện loại 2.
 ? My laptop ___ (crash) the night before my deadline. :: crashed :: Chuyện đã qua dùng quá khứ đơn.
 x I learned a course about first aid. => I took a course in first aid. :: take a course, không dùng learn a course.
 P f-learn
-# f-media :: 2 :: Sách, phim, video, tin tức :: 5 đề: sách hấp dẫn, chuyện có con vật, phim không thích, video thú vị, tin địa phương
+# f-media :: 2 :: Books, Films and News :: 5 đề: sách hấp dẫn, chuyện có con vật, phim không thích, video thú vị, tin địa phương
 Q Describe an exciting book you have read.;;You should say:;;- what the book is;;- what it is about;;- why you read it;;and explain why you think it is exciting.
-= Các đề
+= Cue cards
 Chuyện gốc: cuốn The Call of the Wild kể về một chú chó. Một cuốn dùng cho đề sách, đề chuyện có con vật, và bản phim dùng cho đề phim không thích.
 K f-media
-= Từ vựng
+= Vocabulary
 V be set in :: lấy bối cảnh ở :: The story is set in Canada.
 V the main character :: nhân vật chính :: The main character is a dog.
 V a page-turner :: cuốn sách cuốn hút :: It's a real page-turner.
@@ -380,7 +380,7 @@ V computer effects :: kỹ xảo máy tính :: There were too many computer effe
 V a let-down :: điều gây thất vọng :: The film was a let-down.
 V go viral :: lan truyền mạnh :: The video went viral.
 V make the headlines :: lên trang nhất :: The story made the local headlines.
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Sách gì, của ai, vì sao đọc.
 s Giới thiệu :: {A book I found really exciting is} The Call of the Wild, by the American writer Jack London. :: Một cuốn tôi thấy rất hấp dẫn là The Call of the Wild của nhà văn Mỹ Jack London.
 s Vì sao đọc :: {To be honest}, I only picked it up because it was short, and I wanted to practise reading in English. :: Thật lòng tôi chọn chỉ vì sách mỏng và tôi muốn tập đọc tiếng Anh.
@@ -395,13 +395,13 @@ W Vì sao hấp dẫn :: Hai lý do, cảm nghĩ.
 s Lý do 1 :: {What makes it so exciting is that} you never feel safe. Every time Buck finds a friend, something goes wrong. :: Điều làm nó hấp dẫn là bạn không bao giờ thấy yên tâm. Mỗi lần Buck có bạn thì lại có chuyện.
 s Lý do 2 :: {It's also written from the dog's point of view}, so you feel cold, hungry and scared with him. :: Truyện còn kể theo góc nhìn của chú chó nên bạn thấy lạnh, đói và sợ cùng nó.
 s Kết :: {It's more than a hundred years old}, but it's still a real page-turner, and I'd recommend it to anyone who loves animals. :: Sách đã hơn trăm năm nhưng vẫn cuốn hút, và tôi giới thiệu cho ai yêu động vật.
-= Đổi sang đề khác
+= Other cue cards
 > **It's a story about a dog**, but it taught me a lot about people. :: Đề chuyện có con vật: tả con vật và quan hệ với chủ
 > **I'd loved the book, so I had high hopes for the film**, but the dog was made by a computer and I could tell. :: Đề phim không thích: nói bản phim năm 2020, chú chó làm bằng kỹ xảo
 > It's a ten-minute video about **how a guide dog learns to say no to its owner**. :: Đề video thú vị: xem ở đâu, nội dung, điều học được
 > **The story made the local headlines** because a street dog led people to a lost child. :: Đề tin địa phương: đây là ví dụ, hãy thay bằng một tin thật ở nơi bạn sống
 ! Kể nội dung sách, phim thì dùng hiện tại đơn: Buck pulls, he learns. Kể chuyện của bạn thì dùng quá khứ: I missed my stop.
-= Luyện tập
+= Practice
 ? The story is set ___ Canada. :: in :: be set in.
 ? I couldn't put the book ___. :: down :: couldn't put it down = không rời tay được.
 ? The film is based ___ a book. :: on :: be based on.
@@ -409,7 +409,7 @@ s Kết :: {It's more than a hundred years old}, but it's still a real page-turn
 x The film was very disappointed. => The film was very disappointing. :: Phim gây thất vọng: disappointing. Người thấy thất vọng: disappointed.
 P f-media
 `);
-// Thẻ đề: module :: đề :: gợi ý :: câu hỏi thêm :: bài Part 3 :: n mới, c còn dùng :: dàn ý theo từng gợi ý
+// Thẻ đề: bài :: đề :: gợi ý :: câu hỏi thêm :: bài Part 3 :: n mới, c còn dùng :: dàn ý theo từng gợi ý
 self.SC+=String.raw`
 f-skill :: Describe a person you know about who runs a successful business. :: who this person is;;what the business is;;how it started;;and explain why you think it is successful. :: Would you like to have your own business? :: p3-city :: c :: cousin Mai, 32;;small bakery, everything handmade;;quit office job, one oven in parents' kitchen, up at 4;;organised + remembers customers, queue every morning
 f-skill :: Describe a person you know who did something difficult and succeeded. :: who this person is;;what they did;;why it was difficult;;and explain how you feel about their success. :: Do you enjoy difficult tasks? :: p3-edu :: c :: cousin Mai, former office worker;;opened a bakery from scratch;;no money, 10 cakes a day, broken oven before a wedding;;proud, reminds me not to give up

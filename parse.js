@@ -1,5 +1,5 @@
 // Dựng lại đề thi từ file PDF: bài đọc, nhóm câu hỏi, ô điền và hình
-import {pdfjs,lines,answers} from './lib.js?v=2612310928';
+import {pdfjs,lines,answers} from './lib.js?v=2612310939';
 const HEAD=/^Questions?\s+(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*$/i,BL='[….·_]{3,}[.…\\s]*',ANS=/^(answers?( ?keys?)?|solutions?|đáp án)\s*:?$/i;
 const INS=/^(complete|write|choose|do the following|in boxes|answer the|label|identify|nb\b|which (paragraph|chapter|section|three|two)|use the|using|the (reading|flow)|reading passage|please|look at)/i;
 const one=s=>s.replace(/\s+/g,' ').trim();

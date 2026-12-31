@@ -6,7 +6,7 @@ if(emu){F.connectAuthEmulator(auth,emu[0],{disableWarnings:true});F.connectFires
 const KEYS=['ielts','shadowing','writing','speaking','progress'],ACC=document.body.dataset.page==='account';
 const J=s=>{try{return JSON.parse(s)||{}}catch{return{}}},st=()=>J(localStorage.getItem('sync')),put=s=>localStorage.setItem('sync',JSON.stringify(s)),loc=k=>localStorage.getItem(k)||'';
 // Chỉ so phần dữ liệu học, để mở trang hay đổi cài đặt không bị tính là thay đổi
-const PART={shadowing:['own','best','db','self','note','log','know'],writing:['done','d','own','n'],speaking:['done','d','n','c','o'],progress:['log','time']};
+const PART={shadowing:['own','best','db','self','note','log','know'],writing:['done','d','own','n'],speaking:['done','d','n','c','o','m'],progress:['log','time']};
 function hash(k,s){if(!s)return'';let o=J(s);if(PART[k])o=PART[k].map(x=>o[x]&&Object.keys(o[x]).length?o[x]:0);if(!Object.values(o).some(Boolean))return'';s=JSON.stringify(o);let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return s.length+'.'+(a>>>0).toString(36)+(b>>>0).toString(36)}
 const pipe=async(b,T)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(T)).arrayBuffer());
 const pack=async s=>self.CompressionStream?{z:F.Bytes.fromUint8Array(await pipe(new TextEncoder().encode(s),new CompressionStream('gzip')))}:{s};
@@ -15,7 +15,7 @@ const unpack=async d=>d.z?new TextDecoder().decode(await pipe(d.z.toUint8Array()
 const MERGE={
  progress(a,b){diary.merge(a,b);a.log.sort((x,y)=>x.t-y.t);return a},
  ielts(a,b){for(const k in b){const x=a[k],y=b[k];if(!x){a[k]=y;continue}if(!y||typeof x!=='object')continue;const n=r=>Object.keys(r.ans||{}).length,mine=x.mode&&!x.done||(x.done||0)>(y.done||0)||(x.done||0)===(y.done||0)&&n(x)>=n(y),best=Math.max(x.best??-1,y.best??-1);a[k]=mine?x:y;if(best>=0){a[k].best=best;a[k].of??=x.of??y.of}}return a},
- writing(a,b){a.done={...b.done,...a.done};for(const f of['d','own','n','o']){const o=a[f]={...a[f]};for(const k in b[f]||{})if((o[k]||'').length<String(b[f][k]).length)o[k]=b[f][k]}return{...b,...a}},
+ writing(a,b){a.done={...b.done,...a.done};for(const f of['d','own','n','o','m']){const o=a[f]={...a[f]};for(const k in b[f]||{})if((o[k]||'').length<String(b[f][k]).length)o[k]=b[f][k]}return{...b,...a}},
  shadowing(a,b){const o={...b,...a},mine=new Set((a.own||[]).map(l=>l.id));o.own=[...a.own||[],...(b.own||[]).filter(l=>!mine.has(l.id))];const len=x=>Object.fromEntries((x.own||[]).map(l=>[l.id,l.s?.length])),la=len(a),lb=len(b);
   for(const f of['best','db','self','note','mean'])o[f]={...a[f]};
   for(const f of['best','db','self','note'])for(const k in b[f]||{}){const id=k.slice(0,k.lastIndexOf(':'));if(mine.has(id)&&la[id]!==lb[id])continue;const x=o[f][k],y=b[f][k];o[f][k]=typeof y==='number'?Math.max(x??0,y):x||y}

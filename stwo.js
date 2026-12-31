@@ -1,7 +1,7 @@
 // Bài học Speaking Part 2 và các thẻ đề cho phòng nói. Đề và bài mẫu đều tự soạn
 (self.WR??=[]).push(String.raw`
-# t2-start :: 2 :: Bắt đầu với Part 2 :: Thẻ đề, 1 phút chuẩn bị, khung nói 2 phút, một câu chuyện dùng nhiều đề
-= Part 2 là gì
+# t2-start :: 2 :: Getting started with Part 2 :: Thẻ đề, 1 phút chuẩn bị, khung nói 2 phút, một câu chuyện dùng nhiều đề
+= What is Part 2
 Giám khảo đưa một tấm thẻ, giấy và bút. Bạn có 1 phút chuẩn bị, sau đó nói 1 đến 2 phút. Giám khảo không nói gì trong lúc bạn nói, và sẽ ra hiệu khi hết giờ.
 Q Describe a person you admire.;;You should say:;;- who this person is;;- how you know this person;;- what this person is like;;and explain why you admire this person.
 | Dòng trên thẻ | Ý nghĩa |
@@ -9,13 +9,13 @@ Q Describe a person you admire.;;You should say:;;- who this person is;;- how yo
 | who, how, what | Gợi ý để bạn có ý nói. Nên nói đủ, theo thứ tự |
 | and explain why ... | Phần quan trọng nhất. Dành ít nhất 30 giây |
 Nói xong, giám khảo có thể hỏi thêm một câu ngắn, trả lời 1 đến 2 câu là đủ.
-= Dùng 1 phút chuẩn bị
+= One-minute preparation
 B Chọn người, nơi hoặc chuyện :: 10 giây :: Chọn cái nghĩ ra đầu tiên mà bạn có nhiều thứ để kể. Không cần thật ấn tượng. :: **my grandfather**
 B Ghi từ khoá cho từng gợi ý :: 35 giây :: Mỗi gợi ý 2 đến 3 từ. Không viết cả câu, sẽ không kịp. :: **grandpa, 75, retired postman / grew up together / patient, funny**
 B Ghi một chuyện cụ thể :: 10 giây :: Một lần cụ thể có thời gian, nơi chốn. Phần này giúp nói đủ 2 phút. :: **taught me to ride a bike, fell 10 times**
 B Ghi câu kết :: 5 giây :: Một lý do cho phần explain. :: **never gives up on people**
 ! Viết từ khoá bằng tiếng Anh. Viết tiếng Việt thì lúc nói phải dịch, dễ bị khựng.
-= Khung nói 2 phút
+= Two-minute frame
 | Đoạn | Thời gian | Câu mở đầu |
 | Mở đầu | 10 giây | I'd like to talk about ... |
 | Gợi ý 1 và 2 | 35 giây | I first met / went / got it when ... |
@@ -28,7 +28,7 @@ F Another thing I should mention is that + S + V :: Another thing I should menti
 F If I compare ... with ..., + S + V :: If I compare him with other people his age, he's much more active. :: So với người cùng tuổi, ông năng động hơn nhiều.
 F Looking back, I + V :: Looking back, I realise how lucky I was. :: Nhìn lại, tôi thấy mình thật may mắn.
 F In the future, I'd like to + V :: In the future, I'd like to take him back to his hometown. :: Sau này tôi muốn đưa ông về quê.
-= Một câu chuyện, nhiều đề
+= One story, many cards
 Có hàng chục thẻ đề nhưng chỉ xoay quanh sáu nhóm: người, nơi chốn, đồ vật, sự kiện, hoạt động, sách phim và ứng dụng. Chuẩn bị kỹ một câu chuyện thật cho mỗi nhóm, rồi đổi góc kể.
 | Câu chuyện | Đề dùng được | Đổi góc kể |
 | Chuyến đi biển với bạn | Nơi muốn quay lại | Tả nơi đó nhiều hơn |
@@ -36,7 +36,7 @@ Có hàng chục thẻ đề nhưng chỉ xoay quanh sáu nhóm: người, nơi 
 | Chuyến đi biển với bạn | Người bạn thích đi cùng | Tả tính cách người bạn |
 | Chuyến đi biển với bạn | Bức ảnh bạn thích | Bắt đầu từ tấm ảnh chụp ở bãi biển |
 ! Đừng học thuộc bài mẫu từng chữ. Giám khảo nhận ra bài thuộc lòng và sẽ hạ điểm. Hãy học cụm từ và khung, còn chuyện là của bạn.
-= Luyện tập
+= Practice
 ?? Trong 1 phút chuẩn bị nên ghi gì? :: Cả đoạn mở đầu;;*Từ khoá cho từng gợi ý;;Không cần ghi :: Viết cả câu sẽ không kịp.
 ?? Phần nào nên nói lâu nhất? :: Câu mở đầu;;*Kể chuyện và giải thích lý do;;Câu kết :: Hai phần này có nhiều ý và từ vựng nhất.
 ? I'd like to talk ___ my grandfather. :: about :: talk about.
@@ -46,13 +46,13 @@ Có hàng chục thẻ đề nhưng chỉ xoay quanh sáu nhóm: người, nơi 
 T key :: Chọn đề "Describe a person you admire". Đặt đồng hồ 1 phút và ghi từ khoá.
 A Who: grandpa, 75, retired postman. How: lived next door. Like: patient, funny, early riser. Story: bike lesson, fell 10 times, ice cream. Why: never gives up on people.
 # person :: 2 :: Describe a person :: Người ngưỡng mộ, bạn bè, thầy cô, người giúp đỡ bạn
-= Cách làm
+= How to answer
 B Nói người đó là ai :: 15 giây :: Tên hoặc quan hệ, tuổi, nghề. Dùng who để thêm thông tin. :: I'd like to talk about my grandfather, **who used to be a postman**.
 B Quen thế nào :: 20 giây :: Gặp khi nào, ở đâu, giờ có hay gặp không. :: **I've known him all my life**, but we became close when I was about seven.
 B Tính cách, mỗi tính từ kèm một bằng chứng :: 30 giây :: Hai tính từ là đủ. Nói tính từ mà không có ví dụ thì nghe trống rỗng. :: He's very patient. **He never raises his voice, even when we break something.**
 B Kể một lần cụ thể :: 30 giây :: Dùng quá khứ đơn. :: One summer, **he taught me** how to ride a bike.
 B Vì sao :: 25 giây :: Điều bạn học được từ người đó. :: **He taught me that** being kind is more important than being successful.
-= Từ vựng
+= Vocabulary
 V look up to :: ngưỡng mộ :: I've always looked up to him.
 V a role model :: tấm gương :: She's a role model for me.
 V patient :: kiên nhẫn :: He is patient with children.
@@ -65,13 +65,13 @@ V bring someone up :: nuôi lớn :: My grandparents brought me up.
 V be there for someone :: luôn ở bên :: She was there for me when I was ill.
 V have a big influence on :: ảnh hưởng lớn đến :: He has had a big influence on me.
 V never give up :: không bao giờ bỏ cuộc :: She never gives up.
-= Cấu trúc hay
+= Useful structures
 F ..., who + V :: My grandfather, who used to be a postman, knows everyone in town. :: Ông tôi, trước là người đưa thư, biết mọi người trong thị trấn.
 F What I admire most about him is + danh từ :: What I admire most about him is his patience. :: Điều tôi ngưỡng mộ nhất ở ông là sự kiên nhẫn.
 F He's the kind of person who + V :: He's the kind of person who remembers everyone's birthday. :: Ông là kiểu người nhớ sinh nhật mọi người.
 F Not only ... but he also + V :: He not only taught me to cycle, but he also taught me not to be afraid. :: Ông không chỉ dạy tôi đi xe mà còn dạy tôi không sợ.
 F If it weren't for him, I wouldn't + V :: If it weren't for him, I wouldn't be so confident. :: Nếu không có ông, tôi đã không tự tin như vậy.
-= Đề mẫu
+= Sample question
 Q Describe a person you admire.;;You should say:;;- who this person is;;- how you know this person;;- what this person is like;;and explain why you admire this person.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -80,7 +80,7 @@ Q Describe a person you admire.;;You should say:;;- who this person is;;- how yo
 | like | patient, funny, knows everyone |
 | chuyện | bike lesson, fell, ice cream |
 | why | kind, never gives up on people |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Nói là ai, thêm một chi tiết bằng who.
 s Giới thiệu :: {I'd like to talk about} my grandfather, who is seventy-five and used to be a postman in our town. :: Tôi muốn nói về ông tôi, bảy mươi lăm tuổi, trước là người đưa thư trong thị trấn.
 s Quen thế nào :: {I've known him all my life}, of course, but we became really close when I started primary school, because he lived next door and looked after me every afternoon. :: Tất nhiên tôi biết ông từ nhỏ, nhưng hai ông cháu thân hẳn khi tôi vào tiểu học, vì ông ở ngay bên cạnh và trông tôi mỗi chiều.
@@ -96,14 +96,14 @@ W Giải thích và kết :: Lý do chính, bài học, câu kết.
 s Lý do :: {The main reason I admire him is that} he never gives up on people. :: Lý do chính tôi ngưỡng mộ ông là ông không bao giờ bỏ mặc ai.
 s Bài học :: He isn't rich or famous, but {he has taught me that} being kind matters more than being successful. :: Ông không giàu hay nổi tiếng, nhưng ông dạy tôi rằng tử tế quan trọng hơn thành công.
 s Kết :: {So that's why} I look up to him, and I hope I can be as patient as he is one day. :: Vì vậy tôi ngưỡng mộ ông, và mong một ngày nào đó cũng kiên nhẫn được như ông.
-= Đổi sang đề khác
+= Other cue cards
 Vẫn câu chuyện về ông, chỉ cần đổi trọng tâm.
 | Đề | Đổi thế nào |
 | Describe an older person you enjoy talking to. | Kể những chuyến đi bộ, chuyện ông hay kể |
 | Describe someone who taught you something. | Kể buổi học xe đạp dài hơn, tả từng bước |
 | Describe someone who helped you. | Nhấn vào lúc bạn muốn bỏ cuộc |
 | Describe a person who is good at their job. | Kể nghề đưa thư, nhớ tên từng nhà |
-= Luyện tập
+= Practice
 ? I've always looked up ___ my grandmother. :: to :: look up to.
 ? He's in ___ seventies. :: his :: in his seventies, in her forties.
 ? She's the kind of person ___ remembers every birthday. :: who/that :: Người thì dùng who.
@@ -113,13 +113,13 @@ x My grandfather he is very kind. => My grandfather is very kind. :: Đã có ch
 x He very patient with me. => He is very patient with me. :: Trước tính từ cần is.
 P person
 # place :: 2 :: Describe a place :: Nơi muốn quay lại, thành phố, quán cà phê, nơi yên tĩnh
-= Cách làm
+= How to answer
 B Nói nơi đó ở đâu :: 15 giây :: Tên nơi, vị trí, một câu tả chung. :: I'd like to talk about Da Nang, **a coastal city in the centre of Vietnam**.
 B Đến khi nào, với ai :: 20 giây :: Dùng quá khứ đơn. :: **I went there last summer** with three friends.
 B Tả ba chi tiết :: 30 giây :: Mắt thấy, tai nghe, mũi ngửi. Ba chi tiết khác nhau thì bài sinh động. :: The beach was wide, **and you could smell grilled seafood everywhere**.
 B Kể một buổi cụ thể :: 30 giây :: Chọn một buổi sáng hoặc buổi tối. :: On the last night, **we watched the Dragon Bridge breathe fire**.
 B Vì sao :: 25 giây :: Cảm giác bạn có ở đó, và có muốn quay lại không. :: It's **peaceful but still modern**, so I'd go back any time.
-= Từ vựng
+= Vocabulary
 V coastal city :: thành phố ven biển :: Da Nang is a coastal city.
 V breathtaking :: đẹp ngoạn mục :: The view from the top was breathtaking.
 V peaceful :: yên bình :: It's a peaceful place in the morning.
@@ -132,13 +132,13 @@ V get away from :: thoát khỏi :: It helps me get away from the noise.
 V in the middle of nowhere :: nơi hẻo lánh :: The village is in the middle of nowhere.
 V surrounded by :: bao quanh bởi :: The lake is surrounded by trees.
 V tucked away :: nằm khuất :: The café is tucked away in a small street.
-= Cấu trúc hay
+= Useful structures
 F It's a + tính từ + nơi + where + S + V :: It's a small café where I go to study. :: Đó là quán cà phê nhỏ nơi tôi tới học.
 F What struck me first was + danh từ :: What struck me first was how clean the streets were. :: Điều đập vào mắt tôi đầu tiên là đường phố rất sạch.
 F The moment I + V (quá khứ), I + V (quá khứ) :: The moment I arrived, I felt relaxed. :: Vừa tới nơi tôi đã thấy thư giãn.
 F Compared with ..., it's much + so sánh hơn :: Compared with Hanoi, it's much quieter. :: So với Hà Nội, nơi đó yên tĩnh hơn nhiều.
 F If I had the chance, I'd + V :: If I had the chance, I'd live there for a year. :: Nếu có cơ hội tôi sẽ sống ở đó một năm.
-= Đề mẫu
+= Sample question
 Q Describe a place you would like to visit again.;;You should say:;;- where it is;;- when you went there;;- what you did there;;and explain why you would like to go back.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -147,7 +147,7 @@ Q Describe a place you would like to visit again.;;You should say:;;- where it i
 | what | swim 5 am, noodles, bridge fire |
 | chuyện | last night, got wet, laughed |
 | why | peaceful + modern, take parents |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Nơi nào, đi khi nào, với ai.
 s Giới thiệu :: {I'd like to talk about} Da Nang, which is a coastal city in the centre of Vietnam. :: Tôi muốn nói về Đà Nẵng, một thành phố ven biển ở miền Trung Việt Nam.
 s Khi nào, với ai :: {I went there last summer} with three close friends, right after our final exams, so we were all exhausted and needed a break. :: Tôi đến đó hè năm ngoái cùng ba người bạn thân, ngay sau kỳ thi cuối kỳ, nên ai cũng mệt và cần nghỉ.
@@ -163,13 +163,13 @@ W Giải thích và kết :: Vì sao muốn quay lại.
 s Lý do :: {The main reason I'd like to go back is that} the city is peaceful but still modern, so I never feel bored or stressed there. :: Lý do chính tôi muốn quay lại là thành phố yên bình mà vẫn hiện đại, nên tôi không thấy chán hay căng thẳng.
 s Dự định :: {Next time}, I'd love to take my parents, because they've never seen that part of the country. :: Lần tới tôi muốn đưa bố mẹ đi, vì bố mẹ chưa từng thấy vùng đó.
 s Kết :: {So if you ever visit Vietnam}, I'd definitely recommend spending a few days there. :: Nếu bạn có dịp đến Việt Nam, tôi rất khuyên nên ở đó vài ngày.
-= Đổi sang đề khác
+= Other cue cards
 | Đề | Đổi thế nào |
 | Describe a holiday you enjoyed. | Bớt tả thành phố, kể theo ngày: ngày đầu, ngày hai, đêm cuối |
 | Describe a trip you took with friends. | Tả từng người bạn, chuyện bị ướt ở cầu |
 | Describe a place near water. | Tả biển buổi sáng, sông Hàn buổi tối |
 | Describe a time you laughed a lot. | Bắt đầu từ đêm cuối, kể kỹ lúc bị ướt |
-= Luyện tập
+= Practice
 ? It's a small café ___ I go to study. :: where :: Nơi chốn dùng where.
 ? The village is surrounded ___ mountains. :: by :: surrounded by.
 ? It helps me get ___ from the noise. :: away :: get away from.
@@ -179,13 +179,13 @@ x The place that I went there last year. => The place that I went to last year. 
 x The view was very breathtaking. => The view was absolutely breathtaking. :: Tính từ mạnh dùng absolutely, không dùng very.
 P place
 # object :: 2 :: Describe an object :: Món quà, đồ dùng hằng ngày, đồ công nghệ, đồ muốn mua
-= Cách làm
+= How to answer
 B Nói đó là gì, trông thế nào :: 20 giây :: Màu, cỡ, chất liệu. Hai chi tiết là đủ. :: It's **a small silver laptop**, and it's quite light.
 B Có nó thế nào :: 20 giây :: Mua hay được tặng, khi nào. :: My parents gave it to me **when I started university**.
 B Dùng để làm gì :: 25 giây :: Hai đến ba việc cụ thể. :: I use it **to study, to edit photos and to call my family**.
 B Kể một lần nó quan trọng :: 30 giây :: Dùng quá khứ đơn. :: The night before a deadline, **it worked for eight hours without a problem**.
 B Vì sao :: 25 giây :: Giá trị sử dụng, rồi giá trị tình cảm. :: It **reminds me of my parents**.
-= Từ vựng
+= Vocabulary
 V lightweight :: nhẹ :: It's lightweight, so I carry it everywhere.
 V be made of :: làm bằng :: The box is made of wood.
 V brand new :: mới tinh :: It was brand new when I got it.
@@ -198,13 +198,13 @@ V last (v) :: dùng được lâu, kéo dài :: The battery lasts all day.
 V take good care of :: giữ gìn cẩn thận :: I take good care of it.
 V look for :: tìm :: I'd been looking for one like this.
 V remind me of :: làm tôi nhớ đến :: It reminds me of my grandmother.
-= Cấu trúc hay
+= Useful structures
 F It's a + kích cỡ + màu + danh từ :: It's a small silver laptop. :: Đó là chiếc laptop nhỏ màu bạc. Thứ tự: cỡ rồi đến màu.
 F It was given to me by + người :: It was given to me by my parents. :: Nó được bố mẹ tặng tôi.
 F I've had it for / since ... :: I've had it for three years. :: Tôi có nó được ba năm.
 F I use it for + V-ing / danh từ :: I use it for editing photos. :: Tôi dùng nó để sửa ảnh.
 F Without it, I wouldn't be able to + V :: Without it, I wouldn't be able to work from home. :: Không có nó tôi không thể làm việc ở nhà.
-= Đề mẫu
+= Sample question
 Q Describe a gift you received that was important to you.;;You should say:;;- what it was;;- who gave it to you;;- how you use it;;and explain why it was important to you.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -213,7 +213,7 @@ Q Describe a gift you received that was important to you.;;You should say:;;- wh
 | use | study, photos, video calls |
 | chuyện | deadline, 8 hours, 5 minutes left |
 | why | useful + reminds me of parents |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Món quà gì, trông thế nào.
 s Giới thiệu :: {I'd like to talk about} a laptop that my parents gave me when I started university. :: Tôi muốn nói về chiếc laptop bố mẹ tặng khi tôi vào đại học.
 s Tả :: {It's a small silver one}, and it's light enough to carry in my bag all day. :: Nó nhỏ, màu bạc, đủ nhẹ để mang trong túi cả ngày.
@@ -229,13 +229,13 @@ W Giải thích và kết :: Có ích và có ý nghĩa.
 s Lý do 1 :: {It's important to me partly because} it's so useful. Without it, I wouldn't be able to finish half of my work. :: Nó quan trọng một phần vì rất có ích. Không có nó tôi không làm xong được nửa việc.
 s Lý do 2 :: {But more than that}, it has a lot of sentimental value. Every time I open it, {it reminds me of} how much my parents did for me. :: Nhưng hơn thế, nó có giá trị tình cảm. Mỗi lần mở máy tôi lại nhớ bố mẹ đã làm bao nhiêu điều cho mình.
 s Kết :: {So even when I buy a new one}, I don't think I'll ever throw this one away. :: Vì vậy kể cả khi mua máy mới, tôi nghĩ sẽ không bao giờ bỏ chiếc này.
-= Đổi sang đề khác
+= Other cue cards
 | Đề | Đổi thế nào |
 | Describe a piece of technology you use every day. | Nói nhiều về ba việc dùng, bớt phần quà |
 | Describe something you own that is useful. | Nhấn vào đêm làm dự án |
 | Describe an object with sentimental value. | Nhấn vào buổi tối trước khi đi học xa |
 | Describe something you would like to buy. | Máy cũ chậm dần, tả chiếc mới bạn muốn |
-= Luyện tập
+= Practice
 ? The box is made ___ wood. :: of :: made of + chất liệu.
 ? I've had it ___ three years. :: for :: for + khoảng thời gian.
 ? It ___ given to me by my parents. :: was :: Bị động quá khứ.
@@ -245,13 +245,13 @@ x It's a silver small laptop. => It's a small silver laptop. :: Kích cỡ đứ
 x My parents gave for me a laptop. => My parents gave me a laptop. :: give someone something, không có for.
 P object
 # event :: 2 :: Describe an event or experience :: Lần đầu làm gì, lúc hồi hộp, dịp vui, chuyện đáng nhớ
-= Cách làm
+= How to answer
 B Nói đó là chuyện gì :: 15 giây :: Một câu, có thời gian. :: I'd like to talk about **my first day working in a café**.
 B Bối cảnh :: 20 giây :: Ở đâu, với ai, trước đó cảm thấy thế nào. :: **I was nineteen**, and I'd never had a job before.
 B Diễn biến theo thứ tự :: 45 giây :: Dùng at first, then, after that, in the end. :: **At first**, everything went wrong. **Then** ...
 B Cảm xúc :: 15 giây :: Trước và sau khác nhau thế nào. :: I **went from** being terrified **to** feeling proud.
 B Bài học :: 25 giây :: Vì sao còn nhớ tới giờ. :: It **taught me that** mistakes aren't the end of the world.
-= Từ vựng
+= Vocabulary
 V nervous :: hồi hộp, lo :: I was so nervous that my hands were shaking.
 V memorable :: đáng nhớ :: It was a memorable day.
 V to my surprise :: thật bất ngờ :: To my surprise, she smiled.
@@ -264,13 +264,13 @@ V at the last minute :: vào phút chót :: They changed the plan at the last mi
 V a valuable lesson :: bài học quý :: It was a valuable lesson.
 V look back on :: nhìn lại :: When I look back on that day, I smile.
 V relieved :: nhẹ cả người :: I was relieved when it was over.
-= Cấu trúc hay
+= Useful structures
 F I was so + tính từ + that + S + V :: I was so nervous that I forgot his order. :: Tôi hồi hộp đến mức quên món khách gọi.
 F I was + V-ing + when + S + V (quá khứ) :: I was carrying three cups when I slipped. :: Tôi đang bưng ba cốc thì trượt chân.
 F I had never + V3 + before :: I had never worked in a café before. :: Trước đó tôi chưa từng làm ở quán cà phê.
 F By the time + S + V (quá khứ), I had + V3 :: By the time we closed, I had made fifty coffees. :: Đến lúc đóng cửa tôi đã pha năm mươi cốc.
 F If I hadn't + V3, I wouldn't have + V3 :: If I hadn't taken that job, I wouldn't have met my best friend. :: Nếu không nhận việc đó tôi đã không gặp bạn thân.
-= Đề mẫu
+= Sample question
 Q Describe the first time you did something new.;;You should say:;;- what you did;;- when and where you did it;;- how it went;;and explain how you felt about it.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -279,7 +279,7 @@ Q Describe the first time you did something new.;;You should say:;;- what you di
 | how | wrong orders, spilt coffee, old lady laughed |
 | kết | 50 coffees, manager smiled |
 | felt | terrified, then proud |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Chuyện gì, khi nào, ở đâu.
 s Giới thiệu :: {I'd like to talk about} my first day working in a café, which was also my very first job. :: Tôi muốn kể ngày đầu làm ở quán cà phê, cũng là công việc đầu tiên của tôi.
 s Bối cảnh :: It was {the summer after my first year at university}, and the café was on a busy street near my flat. :: Đó là mùa hè sau năm nhất đại học, quán nằm trên một phố đông gần nhà tôi.
@@ -294,13 +294,13 @@ W Cảm xúc và bài học :: Trước và sau, rồi vì sao còn nhớ.
 s Cảm xúc :: {I went from} being terrified in the morning {to} feeling really proud of myself in the evening. :: Từ chỗ sợ hãi buổi sáng, tối đến tôi thấy rất tự hào.
 s Bài học :: {It taught me that} mistakes aren't the end of the world, and that most people are kinder than you expect. :: Nó dạy tôi rằng sai sót không phải là tận thế, và đa số mọi người tử tế hơn mình nghĩ.
 s Kết :: {When I look back on that day}, I still smile, and I'm always patient with new waiters now. :: Nhìn lại ngày đó tôi vẫn mỉm cười, và giờ tôi luôn kiên nhẫn với phục vụ mới.
-= Đổi sang đề khác
+= Other cue cards
 | Đề | Đổi thế nào |
 | Describe a time you made a mistake. | Bắt đầu từ lúc đổ cà phê |
 | Describe a time you were nervous. | Kể kỹ đêm trước và buổi sáng |
 | Describe a time someone was kind to you. | Nhấn vào bà cụ |
 | Describe a busy day. | Kể theo giờ, con số năm mươi cốc |
-= Luyện tập
+= Practice
 ? I was so nervous ___ I couldn't sleep. :: that :: so ... that.
 ? I was walking home when it ___ (start) to rain. :: started :: Việc xen vào dùng quá khứ đơn.
 ? I had never ___ (drive) a car before. :: driven :: had never + V3.
@@ -310,13 +310,13 @@ x Yesterday I go to the party and I meet my friend. => Yesterday I went to the p
 x I was very boring. => I was very bored. :: bored = thấy chán. boring = gây chán.
 P event
 # activity :: 2 :: Describe an activity or skill :: Kỹ năng mới học, thói quen tốt, việc làm để thư giãn
-= Cách làm
+= How to answer
 B Nói hoạt động gì :: 15 giây :: Dùng V-ing. :: I'd like to talk about **cooking**.
 B Bắt đầu khi nào, vì sao :: 25 giây :: Trước đó bạn thế nào, điều gì khiến bạn thử. :: I took it up **when I moved out of my parents' house**.
 B Làm thế nào :: 25 giây :: Tần suất, với ai, các bước chính. :: I cook **three or four times a week**.
 B Khó khăn và tiến bộ :: 30 giây :: Một thất bại vui, rồi hiện tại. :: Once **I put sugar in the soup instead of salt**.
 B Vì sao :: 25 giây :: Lợi ích, cảm giác. :: It **helps me switch off** after a long day.
-= Từ vựng
+= Vocabulary
 V take up :: bắt đầu một sở thích :: I took up cooking two years ago.
 V get the hang of :: dần quen tay :: It took me a month to get the hang of it.
 V from scratch :: từ đầu, tự làm hết :: I can make noodles from scratch.
@@ -329,13 +329,13 @@ V good for your health :: tốt cho sức khoẻ :: Walking is good for your hea
 V step by step :: từng bước :: I followed the video step by step.
 V keep at it :: kiên trì :: It's hard at first, but keep at it.
 V a disaster :: thảm hoạ, thất bại nặng :: My first cake was a disaster.
-= Cấu trúc hay
+= Useful structures
 F It took me + thời gian + to + V :: It took me a month to get the hang of it. :: Tôi mất một tháng để quen tay.
 F The more I + V, the more I + V :: The more I practised, the more I enjoyed it. :: Càng tập tôi càng thích.
 F I'm nowhere near as good as ..., but ... :: I'm nowhere near as good as my mum, but I'm improving. :: Tôi còn lâu mới giỏi bằng mẹ nhưng đang tiến bộ.
 F It's not just about + V-ing, it's about + V-ing :: It's not just about eating, it's about spending time together. :: Không chỉ là ăn mà là ở bên nhau.
 F I'd recommend it to anyone who + V :: I'd recommend it to anyone who wants to relax. :: Tôi khuyên ai muốn thư giãn nên thử.
-= Đề mẫu
+= Sample question
 Q Describe a new skill you learned.;;You should say:;;- what the skill is;;- when and how you learned it;;- how difficult it was;;and explain how you feel about this skill.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -344,7 +344,7 @@ Q Describe a new skill you learned.;;You should say:;;- what the skill is;;- whe
 | difficult | burnt rice, sugar in soup, 1 month |
 | nay | 3-4 times a week, friends come |
 | feel | relax, save money, proud |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Kỹ năng gì, bắt đầu khi nào.
 s Giới thiệu :: {I'd like to talk about} cooking, which is a skill {I took up} about two years ago. :: Tôi muốn nói về nấu ăn, một kỹ năng tôi bắt đầu khoảng hai năm trước.
 s Vì sao bắt đầu :: {Before that}, I lived with my parents, and my mum did all the cooking, so when I moved out, I lived on instant noodles for a month. :: Trước đó tôi ở với bố mẹ, mẹ nấu hết, nên khi ra ở riêng tôi sống bằng mì gói cả tháng.
@@ -360,13 +360,13 @@ W Cảm nhận và kết :: Lợi ích, rồi cảm xúc.
 s Lợi ích :: {I feel really good about it because} it saves me money and helps me switch off after a long day. :: Tôi thấy rất vui vì nó giúp tiết kiệm tiền và thư giãn sau một ngày dài.
 s Tự hào :: {I'm nowhere near as good as} my mum, but last month I cooked a whole meal for her birthday, and she asked for my recipe. :: Tôi còn lâu mới giỏi bằng mẹ, nhưng tháng trước tôi nấu cả bữa mừng sinh nhật mẹ, và mẹ hỏi xin công thức.
 s Kết :: {That was probably my proudest moment}, so I'm definitely going to keep at it. :: Có lẽ đó là lúc tôi tự hào nhất, nên chắc chắn tôi sẽ tiếp tục.
-= Đổi sang đề khác
+= Other cue cards
 | Đề | Đổi thế nào |
 | Describe a healthy habit you have. | So sánh mì gói trước đây và bữa ăn bây giờ |
 | Describe something you do to relax. | Tả một buổi tối nấu ăn sau giờ làm |
 | Describe something you learned from a family member. | Nhấn vào các cuộc gọi cho mẹ |
 | Describe a meal you enjoyed. | Kể bữa sinh nhật mẹ |
-= Luyện tập
+= Practice
 ? It took me a month to get the ___ of it. :: hang :: get the hang of = quen tay.
 ? The more I practised, the ___ I enjoyed it. :: more :: The more ..., the more ...
 ? I took ___ cooking two years ago. :: up :: take up.
@@ -376,13 +376,13 @@ x I learned cook from my mother. => I learned to cook from my mother. :: learn t
 x I have learned it since two years. => I have been learning it for two years. :: for + khoảng thời gian.
 P activity
 # media :: 2 :: Describe a book, film or app :: Sách, phim, ứng dụng, trang web, bài hát
-= Cách làm
+= How to answer
 B Nói tên và loại :: 15 giây :: Không nhớ tên tiếng Anh thì tả: a film about ... :: I'd like to talk about **a documentary about the ocean**.
 B Biết đến thế nào :: 20 giây :: Ai giới thiệu, xem khi nào. :: **A friend recommended it** to me last winter.
 B Nội dung :: 30 giây :: Kể nội dung phim, sách bằng hiện tại đơn. :: It **follows** a diver who **visits** the same place every day.
 B Đoạn bạn nhớ nhất :: 30 giây :: Một cảnh, một câu, hoặc một lần dùng. :: **The scene I remember most is** ...
 B Vì sao :: 25 giây :: Nó làm bạn nghĩ hoặc làm khác đi thế nào. :: It **made me realise** how much plastic I use.
-= Từ vựng
+= Vocabulary
 V a documentary :: phim tài liệu :: It's a documentary about the sea.
 V the main character :: nhân vật chính :: The main character is a young doctor.
 V the plot :: cốt truyện :: The plot is simple but moving.
@@ -395,13 +395,13 @@ V thought-provoking :: khiến phải suy nghĩ :: It's a thought-provoking film
 V keep track of :: theo dõi :: The app helps me keep track of my spending.
 V can't put it down :: đọc không dừng được :: I couldn't put it down.
 V an eye-opener :: thứ làm mình mở mắt :: The film was a real eye-opener.
-= Cấu trúc hay
+= Useful structures
 F It's about + người + who + V :: It's about a woman who sails around the world. :: Kể về một phụ nữ đi thuyền vòng quanh thế giới.
 F It tells the story of + danh từ :: It tells the story of two brothers. :: Phim kể chuyện hai anh em.
 F It made me realise that + S + V :: It made me realise that small things matter. :: Nó làm tôi nhận ra điều nhỏ cũng quan trọng.
 F I'm usually not a fan of ..., but ... :: I'm usually not a fan of documentaries, but this one was different. :: Tôi thường không thích phim tài liệu, nhưng phim này khác.
 F It's well worth + V-ing :: It's well worth watching. :: Rất đáng xem.
-= Đề mẫu
+= Sample question
 Q Describe a film or documentary that made you think.;;You should say:;;- what it was about;;- when and where you watched it;;- which part you remember most;;and explain why it made you think.
 ## Ghi chú trong 1 phút
 | Gợi ý | Từ khoá |
@@ -410,7 +410,7 @@ Q Describe a film or documentary that made you think.;;You should say:;;- what i
 | part | sea bird, bottle tops |
 | đổi gì | own bottle, no bags |
 | why | small choices |
-= Hướng dẫn nói
+= Guided speaking
 W Mở đầu :: Phim gì, xem khi nào.
 s Giới thiệu :: {I'd like to talk about} a documentary about plastic in the ocean. :: Tôi muốn nói về một phim tài liệu về rác nhựa ngoài đại dương.
 s Xem khi nào :: I watched it at home with my sister one rainy evening last winter. :: Tôi xem ở nhà với chị vào một tối mưa mùa đông năm ngoái.
@@ -426,13 +426,13 @@ s Nhận ra :: {It made me think because} I looked at our kitchen table and coun
 s Hiểu ra :: {Before that}, I thought pollution was caused by big factories, but {it made me realise that} ordinary people like me are part of the problem. :: Trước đó tôi nghĩ ô nhiễm do nhà máy lớn gây ra, nhưng phim làm tôi nhận ra người bình thường như mình cũng góp phần.
 s Thay đổi :: {Since then}, I've carried my own bottle and stopped taking plastic bags at the market. :: Từ đó tôi mang chai riêng và không lấy túi nhựa ở chợ nữa.
 s Kết :: {It's not a cheerful film}, but {it's well worth watching}, and I've already recommended it to all my friends. :: Phim không vui nhưng rất đáng xem, và tôi đã giới thiệu cho mọi người bạn.
-= Đổi sang đề khác
+= Other cue cards
 | Đề | Đổi thế nào |
 | Describe something you learned from TV or the internet. | Nhấn vào điều nhận ra về rác nhựa |
 | Describe a time you changed a habit. | Bắt đầu từ bàn bếp có sáu cái chai |
 | Describe a book you have read. | Giữ khung: ai giới thiệu, nội dung, đoạn nhớ nhất, vì sao |
 | Describe a useful app. | Thay nội dung bằng cách dùng, thay cảnh bằng một lần dùng |
-= Luyện tập
+= Practice
 ? The film is ___ on a true story. :: based :: based on.
 ? The story is set ___ Paris. :: in :: set in.
 ? It made me ___ (realise) how lucky I am. :: realise/realize :: make + người + động từ nguyên.
