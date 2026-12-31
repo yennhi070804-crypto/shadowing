@@ -9,6 +9,7 @@
  V từ :: nghĩa :: ví dụ     F công thức :: câu ví dụ :: nghĩa
  W đoạn :: công thức, rồi các dòng  s vai trò :: câu tiếng Anh :: dịch   (bước Bài mẫu tự ghép từ các câu này)
  B bước :: số phút :: việc làm :: ví dụ     T id :: nhãn (ô tự viết), rồi các dòng  A bài mẫu     N câu hỏi :: đáp án (thẻ ghi nhớ)
+ K mã   danh sách thẻ đề của một module Speaking (speaking.js dựng)
  R câu hỏi :: câu trả lời mẫu :: dịch   (Speaking; phòng nói lấy câu hỏi từ đây)     Q có ;; thì xuống dòng
  M tên     đoạn mẫu ngắn, các dòng sau là "tên đoạn|đoạn văn", {…} là cụm đáng học   **đậm** */
 {const $=i=>document.getElementById(i),X=self.PG||{key:'writing',name:'Writing',room:'Phòng viết',d:'w',GR:{1:'Task 1',2:'Task 2',g:'Ngữ pháp',v:'Từ vựng'},kind:'Từng dạng đề',do:'viết'},W=Object.assign({done:{},d:{},own:{}},read(X.key)),_v=(W.v===3||(W.done={},delete W.st,delete W.last,W.v=3)),save=()=>{try{localStorage.setItem(X.key,JSON.stringify(W))}catch{}};
@@ -42,6 +43,7 @@ function body(L){const o=[],b=L.b;let i=0,sec=0,qn=0;const group=(re,f)=>{const 
    const[q,c,y]=x.slice(2).split(' :: ');return`<li data-y="${esc(y||'')}" data-a="${esc(c)}"><form><label for="q${k}">${md(q)}</label><div class="row"><input id="q${k}" type="text" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Câu trả lời"><button>Kiểm tra</button><button type="button" class="see">Xem đáp án</button></div><p class="why" role="status"></p></form></li>`}).join('')}</ol>`);
   else if(l.startsWith('Q ')){o.push(`<blockquote lang="en">${esc(l.slice(2)).replace(/;;/g,'<br>')}</blockquote>`);i++}
   else if(l.startsWith('C ')){o.push(`<div class="chart" data-c="${l.slice(2).trim()}"></div>`);i++}
+  else if(l.startsWith('K ')&&X.cards){o.push(X.cards(l.slice(2).trim()));i++}
   else if(l.startsWith('P ')&&self.PG){o.push(X.link(l.slice(2).trim()));i++}
   else if(l.startsWith('P ')){o.push(`<div class="go"><a class="btn fill" href="#viet=${QS.find(q=>q.k===l.slice(2).trim()).i}">Tự viết đề này</a><a class="btn" href="#phong=${l.slice(2).trim()}">Đề khác cùng dạng</a></div>`);i++}
   else if(/^M( |$)/.test(l)){const t=l.slice(2);i++;const a=[];while(i<b.length&&b[i].trim())a.push(b[i++].split('|'));const n=cnt(a.map(x=>x[1]).join(' '));
@@ -54,14 +56,14 @@ const tabs=k=>`<div class="wt" role="navigation" aria-label="Phần ${X.name}">$
 const INTRO=X.INTRO||{1:'Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',2:'Bài luận ít nhất 250 từ. Mỗi dạng học theo thứ tự: cách làm, các bước, từ vựng, cấu trúc hay, rồi làm một đề mẫu có hướng dẫn viết từng câu.',g:'Yếu ngữ pháp thì học phần Nền tảng trước. Sau đó học các bài dùng trong Writing, mỗi bài gồm lý thuyết, cấu trúc, cách dùng trong bài viết, lỗi hay gặp và luyện tập.',v:'Học theo cụm, không học từ lẻ.'};
 function list(g){const a=LS.filter(l=>l.g===g);
 const row=(l,i)=>`<li><a class="test" href="#${l.id}"><span><b>${i?i+'. ':''}${esc(l.t)}</b><small>${esc(l.s)}</small></span><span class="${W.done[l.id]?'got':''}">${W.done[l.id]?'Đã học':'Mở'}</span></a></li>`,T=g!=='v',F=/^(t\d|b)-/,A=a.filter(l=>F.test(l.id)),B=a.filter(l=>!F.test(l.id));
- return`<h1>${X.name}</h1>${tabs(g)}<p class="lead">${INTRO[g]}</p>${T?`<h2 class="sec">${g==='g'?'Nền tảng':'Học trước'}</h2><ul class="rows" style="margin-bottom:28px">${A.map(l=>row(l)).join('')}</ul><h2 class="sec">${g==='g'?'Ngữ pháp dùng trong Writing':X.kind}</h2><ul class="rows">${B.map((l,i)=>row(l,i+1)).join('')}</ul>`:`<ul class="rows">${a.map((l,i)=>row(l,i+1)).join('')}</ul>`}`}
+ return`<h1>${X.name}</h1>${tabs(g)}<p class="lead">${INTRO[g]}</p>${T?`<h2 class="sec">${g==='g'?'Nền tảng':'Học trước'}</h2><ul class="rows" style="margin-bottom:28px">${A.map(l=>row(l)).join('')}</ul>${X.sects?.[g]?X.sects[g].map(([t,re,s])=>`<h2 class="sec">${t}</h2>${s?`<p class="dim" style="margin-bottom:10px">${s}</p>`:''}<ul class="rows" style="margin-bottom:28px">${B.filter(l=>re.test(l.id)).map((l,i)=>row(l,i+1)).join('')}</ul>`).join(''):`<h2 class="sec">${g==='g'?'Ngữ pháp dùng trong Writing':X.kind}</h2><ul class="rows">${B.map((l,i)=>row(l,i+1)).join('')}</ul>`}`:`<ul class="rows">${a.map((l,i)=>row(l,i+1)).join('')}</ul>`}`}
 const next=L=>{const a=LS.filter(l=>l.g===L.g);return a[a.indexOf(L)+1]},fin=L=>{const nx=next(L);const d=!!W.done[L.id];return`<button type="button" id="fin" data-id="${L.id}" aria-pressed="${d}">${d?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button><a class="btn fill" href="#${nx?nx.id:L.g}">${nx?'Bài tiếp theo: '+esc(nx.t.replace(/ \(.*/,'')):'Về danh sách bài'}</a>`};
 function lesson(L,k){const hd=`<h1><a class="back" href="#${L.g}">${GR[L.g]}</a>${esc(L.t)}</h1>`;
  if(!L.st.length){const u=L.b.find(l=>l.startsWith('Dùng cho: ')),b=u?[u,...L.b.filter(l=>l!==u)]:L.b;return hd+`<p class="lead">${esc(L.s)}</p><article>${body({b})}</article><div class="go end">${fin(L)}</div>`}
  k=Math.min(Math.max(+k||1,1),L.st.length);const S=L.st[k-1],q=L.b.some(l=>l.trim())&&k-1>L.dm,nx=L.st[k],vo=S.b.some(l=>l.startsWith('V '));at=k;
  return hd+`<nav class="stp" aria-label="Các phần của bài">${L.st.map((s,i)=>`<a href="#${L.id}/${i+1}" ${i===k-1?'aria-current="step"':''}><i>${i+1}</i>${esc(s.t)}</a>`).join('')}</nav>
  ${q&&S.t!=='Bài mẫu 2'?`<details class="ask" ${S.t==='Hướng dẫn '+X.do?'open':''}><summary>Đề bài${L.b.some(l=>l.startsWith('C '))?' và hình':''}</summary>${body(L)}</details>`:''}
- <h2 class="sh">${k}. ${esc(S.t)}</h2><article>${vo?'<p>Bấm vào từ tiếng Anh để nghe đọc. Học xong, luyện 10 từ ở cuối trang.</p>':''}${body({...S,id:L.id})}${vo?'<h2>Luyện nhớ từ</h2><div id="drill"></div>':''}</article>
+ <h2 class="sh">${k}. ${esc(S.t)}</h2><article>${vo?'<p>Bấm vào từ tiếng Anh để nghe đọc. Học xong, luyện 10 từ ở cuối trang.</p>':''}${body({...S,id:L.id})}${vo?'<h2>Luyện nhớ từ</h2><div id="drill"></div>':''}${X.after?X.after(L,k,S):''}</article>
  <div class="go end">${k>1?`<a class="btn" href="#${L.id}/${k-1}">Quay lại</a>`:''}${nx?`<a class="btn fill" href="#${L.id}/${k+1}">Tiếp theo: ${esc(nx.t)}</a>`:fin(L)}</div>`}
 // Luyện nhớ từ: chọn từ tiếng Anh đúng nghĩa, lấy ngẫu nhiên từ danh sách từ của bài
 const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};

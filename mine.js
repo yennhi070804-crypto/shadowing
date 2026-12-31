@@ -1,5 +1,5 @@
 // Danh sách đề Listening hoặc Reading của người học: file chỉ nằm trong IndexedDB của trình duyệt này
-import {get,keys,put,drop} from './lib.js?v=2612310724';
+import {get,keys,put,drop} from './lib.js?v=2612310928';
 const $=i=>document.getElementById(i),RD=new URLSearchParams(location.search).get('s')==='reading';
 document.body.dataset.s=RD?'r':'l';$('h').textContent=RD?'Reading':'Listening';document.title=$('h').textContent+' - IELTS';$(RD?'nr':'nl').setAttribute('aria-current','page');
 $('dt').textContent=RD?'Kéo thả file PDF của đề đọc vào đây':'Kéo thả PDF và MP3 của đề nghe vào đây';$('pick').accept=RD?'.pdf,application/pdf':'.pdf,.mp3,.m4a,.wav,application/pdf,audio/*';
